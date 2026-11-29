@@ -1,0 +1,8 @@
+{
+  "name": "LEOVONIX Official 4K & HD Servers",
+  "description": "Official 70+ High Speed Servers for LEOVONIX (Movies, Series, Anime & Live TV)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/plugins.json"
+  ]
+}
