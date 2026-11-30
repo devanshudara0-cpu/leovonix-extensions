@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml:2:13-83
+INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml:2:13-83
+	package
+		INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml
+	xmlns:android
+		ADDED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml:2:23-81
+uses-sdk
+INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml reason: use-sdk injection requested
+INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml
+INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml
+	android:targetSdkVersion
+		INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml
+	android:minSdkVersion
+		INJECTED from /root/leovonix-extensions/MoviesDrive/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17733274272116213720.xml
