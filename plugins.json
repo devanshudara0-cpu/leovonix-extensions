@@ -86,7 +86,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
-    "fileSize": 24511,
+    "fileSize": 24619,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -96,8 +96,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "fe43275f5d7b8619a04bf965e859c981f5ed5c33ef1ad7ca0303d50fa31b6049",
-    "fileHash": "sha256-fe43275f5d7b8619a04bf965e859c981f5ed5c33ef1ad7ca0303d50fa31b6049"
+    "sha256": "93327047603e551895f30ff856106f41a2cf7ed958d7d277f9e4c0f9d35830dd",
+    "fileHash": "sha256-93327047603e551895f30ff856106f41a2cf7ed958d7d277f9e4c0f9d35830dd"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -1762,7 +1762,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Multi-source Catalog & Embed Resolver (Cinemeta, VidSrc)",
-    "fileSize": 17757,
+    "fileSize": 17824,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1772,8 +1772,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
     "apiVersion": 1,
-    "sha256": "17a26240a7fb963a34d61ba3f59b0a99f2ba24e4dcf2e0a70decc319f863ad53",
-    "fileHash": "sha256-17a26240a7fb963a34d61ba3f59b0a99f2ba24e4dcf2e0a70decc319f863ad53"
+    "sha256": "c6a2d62b7c5c37cdfc4a3b099565ae1d6c99297452333ea717adef3b8e0a90f5",
+    "fileHash": "sha256-c6a2d62b7c5c37cdfc4a3b099565ae1d6c99297452333ea717adef3b8e0a90f5"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
@@ -1796,8 +1796,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
     "apiVersion": 1,
-    "sha256": "919b75c96cf520b5a145c52b142d5892ba45545b2067a81391d22f02fde3679f",
-    "fileHash": "sha256-919b75c96cf520b5a145c52b142d5892ba45545b2067a81391d22f02fde3679f"
+    "sha256": "15b9e173be754a35bcca78c0e9767b2e79068dd655ec4d0bc9a50dd8ac4df81d",
+    "fileHash": "sha256-15b9e173be754a35bcca78c0e9767b2e79068dd655ec4d0bc9a50dd8ac4df81d"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
@@ -1821,7 +1821,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "e0b29749b0251e0257a304e6e67bd19c2fe112003d5552fd391ed3e6f2af1eea",
-    "fileHash": "sha256-e0b29749b0251e0257a304e6e67bd19c2fe112003d5552fd391ed3e6f2af1eea"
+    "sha256": "e1abf53da5bce2a89ffe28bfb9bc8b7e29c60599feec391fdd523f2e5d88f01c",
+    "fileHash": "sha256-e1abf53da5bce2a89ffe28bfb9bc8b7e29c60599feec391fdd523f2e5d88f01c"
   }
 ]
