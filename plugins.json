@@ -1131,8 +1131,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "aae55e5d0e59931bffe9caff8ee73714457e1d530514caa4b1611f133056e6ae",
-    "fileHash": "sha256-aae55e5d0e59931bffe9caff8ee73714457e1d530514caa4b1611f133056e6ae"
+    "sha256": "44504a7d7629b208df938e0bbf1f1df935fb80f84b72d512c2c9e43b92a0d5e8",
+    "fileHash": "sha256-44504a7d7629b208df938e0bbf1f1df935fb80f84b72d512c2c9e43b92a0d5e8"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/CineStream.cs3",
@@ -1205,7 +1205,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "274faff0c5fa97e52177615859f8a25ba5669487c9583b31b4d81d37042cb0ae",
-    "fileHash": "sha256-274faff0c5fa97e52177615859f8a25ba5669487c9583b31b4d81d37042cb0ae"
+    "sha256": "97eb44f08a3c810bf1bd63786f58457ff57c7ca87b5fc9084cede16845c09379",
+    "fileHash": "sha256-97eb44f08a3c810bf1bd63786f58457ff57c7ca87b5fc9084cede16845c09379"
   }
 ]
