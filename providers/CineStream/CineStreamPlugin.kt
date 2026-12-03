@@ -1,17 +1,17 @@
 package com.leovonix.cinestream
 
 import android.content.Context
-import com.lagradost.api.Log
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
-import com.lagradost.cloudstream3.plugins.Plugin
-import com.lagradost.cloudstream3.utils.ExtractorLink
-import com.lagradost.cloudstream3.utils.loadExtractor
-import com.lagradost.cloudstream3.utils.newExtractorLink
+import com.leovonix.api.Log
+import com.leovonix.core.*
+import com.leovonix.core.plugins.LeoPlugin
+import com.leovonix.core.plugins.Plugin
+import com.leovonix.core.utils.ExtractorLink
+import com.leovonix.core.utils.loadExtractor
+import com.leovonix.core.utils.newExtractorLink
 import org.json.JSONObject
 import java.net.URLEncoder
 
-@CloudstreamPlugin
+@LeoPlugin
 class CineStreamPlugin : Plugin() {
     override fun load(context: Context) {
         registerMainAPI(CineStreamProvider())

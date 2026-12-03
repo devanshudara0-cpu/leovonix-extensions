@@ -11,7 +11,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes Rogmovies, GokuHD",
-    "fileSize": 148713,
+    "fileSize": 148746,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -22,8 +22,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/VegaMovies.jpg",
     "apiVersion": 1,
-    "sha256": "cc5d5e61b39dadb12f90bfdb435367a3a2f6b19f9892c5640f97ea89b374d9c6",
-    "fileHash": "sha256-cc5d5e61b39dadb12f90bfdb435367a3a2f6b19f9892c5640f97ea89b374d9c6"
+    "sha256": "10ff7379d9d6584538c89364a97947d5f950025ce58cba7924ea42024114c9d6",
+    "fileHash": "sha256-10ff7379d9d6584538c89364a97947d5f950025ce58cba7924ea42024114c9d6"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDhub4u.cs3",
@@ -37,7 +37,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD HDhub4u Server",
-    "fileSize": 156498,
+    "fileSize": 156425,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -47,8 +47,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/HDHUB.png",
     "apiVersion": 1,
-    "sha256": "a1b09dd363ac9edca029e5eb277468912489ebdef942805d99070e936cc84869",
-    "fileHash": "sha256-a1b09dd363ac9edca029e5eb277468912489ebdef942805d99070e936cc84869"
+    "sha256": "e08183718a9c8e4d0ad6501560af4128f38ac65a7712c2cd8fc06740ddd68765",
+    "fileHash": "sha256-e08183718a9c8e4d0ad6501560af4128f38ac65a7712c2cd8fc06740ddd68765"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Hindmoviez.cs3",
@@ -62,7 +62,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 128072,
+    "fileSize": 128090,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -71,8 +71,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/hindmoviez.png",
     "apiVersion": 1,
-    "sha256": "1be15fe290b1b7a33a68e22df4bfb3355dc47ef734e81f875f5a26fcaa63ed6f",
-    "fileHash": "sha256-1be15fe290b1b7a33a68e22df4bfb3355dc47ef734e81f875f5a26fcaa63ed6f"
+    "sha256": "e3fa6119b1eff813c1af84cb61c4ddbc89bb80ef26a03835c2203411bba4f8e5",
+    "fileHash": "sha256-e3fa6119b1eff813c1af84cb61c4ddbc89bb80ef26a03835c2203411bba4f8e5"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Bollyflix.cs3",
@@ -86,7 +86,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
-    "fileSize": 24619,
+    "fileSize": 21951,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -96,8 +96,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "9672cd6d8190b815def5e6659f10696b41d793691c99c72646941b41c29a5c26",
-    "fileHash": "sha256-9672cd6d8190b815def5e6659f10696b41d793691c99c72646941b41c29a5c26"
+    "sha256": "9f5c9f3395ea306035b6577158364438038f57376577477238ca3298ef593f1c",
+    "fileHash": "sha256-9f5c9f3395ea306035b6577158364438038f57376577477238ca3298ef593f1c"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -111,7 +111,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Quality Movies and TV Shows",
-    "fileSize": 147072,
+    "fileSize": 147035,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -122,8 +122,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/MoviesDrive.png",
     "apiVersion": 1,
-    "sha256": "e5ea61cc7824faaf714198a7557e2dbe15de7cf83d48483c54de6b443d1be164",
-    "fileHash": "sha256-e5ea61cc7824faaf714198a7557e2dbe15de7cf83d48483c54de6b443d1be164"
+    "sha256": "70d20e682fc9864ce6ad257c26bb2e9673ad0b2d01a2df64f525f6ea0cc27d14",
+    "fileHash": "sha256-70d20e682fc9864ce6ad257c26bb2e9673ad0b2d01a2df64f525f6ea0cc27d14"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Moviesmod.cs3",
@@ -137,7 +137,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes TopMovies",
-    "fileSize": 146822,
+    "fileSize": 146821,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -148,8 +148,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/Moviesmod.png",
     "apiVersion": 1,
-    "sha256": "d63e0bca423b7b9c398e82f23ce6314de88e2576de85e1435b81a2daaf9db2eb",
-    "fileHash": "sha256-d63e0bca423b7b9c398e82f23ce6314de88e2576de85e1435b81a2daaf9db2eb"
+    "sha256": "4a39210000faf955ea6f1a7516cfab29e96f583262e48dd1cd6f2c0770dd1c5d",
+    "fileHash": "sha256-4a39210000faf955ea6f1a7516cfab29e96f583262e48dd1cd6f2c0770dd1c5d"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Movies4u.cs3",
@@ -163,7 +163,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Movies4u",
-    "fileSize": 164906,
+    "fileSize": 164867,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -172,8 +172,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/movies4u.png",
     "apiVersion": 1,
-    "sha256": "73556d48d49dd89b8ac3b9db053619185b66ffed2569f507d098933d58735095",
-    "fileHash": "sha256-73556d48d49dd89b8ac3b9db053619185b66ffed2569f507d098933d58735095"
+    "sha256": "5387e2ed035539f46eb11a85be3e523f3539d3dffde84bd45cf2b78cb9f35026",
+    "fileHash": "sha256-5387e2ed035539f46eb11a85be3e523f3539d3dffde84bd45cf2b78cb9f35026"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MultiMoviesProvider.cs3",
@@ -187,7 +187,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Indian Multi-language HD Provider",
-    "fileSize": 185729,
+    "fileSize": 185617,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -197,8 +197,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
     "apiVersion": 1,
-    "sha256": "cdc27730eaf8d6f7504749170bc6be322a9913abcb532d420f44c55af0378fd4",
-    "fileHash": "sha256-cdc27730eaf8d6f7504749170bc6be322a9913abcb532d420f44c55af0378fd4"
+    "sha256": "a4cd66289fe20ec4c9be6117af30b0166ddebd613f9bd18f99b78c88d021c7d7",
+    "fileHash": "sha256-a4cd66289fe20ec4c9be6117af30b0166ddebd613f9bd18f99b78c88d021c7d7"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/UHDmoviesProvider.cs3",
@@ -212,7 +212,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 127891,
+    "fileSize": 127895,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -221,8 +221,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
     "apiVersion": 1,
-    "sha256": "0f78442baf95f31424edd7b0e414085c003de3511ba9bd53bae597f96e1c60a9",
-    "fileHash": "sha256-0f78442baf95f31424edd7b0e414085c003de3511ba9bd53bae597f96e1c60a9"
+    "sha256": "7be71396ec55a8d9d98da5fb6a0efb1c2048db4811e96ff6e310e6c9c4bbcaa1",
+    "fileHash": "sha256-7be71396ec55a8d9d98da5fb6a0efb1c2048db4811e96ff6e310e6c9c4bbcaa1"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Zinkmovies.cs3",
@@ -236,7 +236,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Zinkmovies Server",
-    "fileSize": 219195,
+    "fileSize": 219155,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -246,8 +246,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/zing.jpg",
     "apiVersion": 1,
-    "sha256": "f3cb1e19d1e9f58138b0b30179684a335170539b2671fba91703011cb7b55a3e",
-    "fileHash": "sha256-f3cb1e19d1e9f58138b0b30179684a335170539b2671fba91703011cb7b55a3e"
+    "sha256": "1573d0615023e66d804eee2f3a53ca3d41ddae836a068ef01ec66f3924c5b2b3",
+    "fileHash": "sha256-1573d0615023e66d804eee2f3a53ca3d41ddae836a068ef01ec66f3924c5b2b3"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/FourKHDHub.cs3",
@@ -261,7 +261,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 139910,
+    "fileSize": 139833,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -270,8 +270,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "sha256": "34358cf329ae6057efb2a25be8361b63e8d0c96d759ecfe1af991d78faa33d06",
-    "fileHash": "sha256-34358cf329ae6057efb2a25be8361b63e8d0c96d759ecfe1af991d78faa33d06"
+    "sha256": "1d71f277365dbd13262e8c1f91115fd139085167e4a0140d6f73b7a1dd9752da",
+    "fileHash": "sha256-1d71f277365dbd13262e8c1f91115fd139085167e4a0140d6f73b7a1dd9752da"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Hdmovie2.cs3",
@@ -285,7 +285,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Hdmovie2",
-    "fileSize": 122605,
+    "fileSize": 122593,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -294,8 +294,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/hdmovie2.png",
     "apiVersion": 1,
-    "sha256": "267adb3b6753e1b2bdab9fe535c807fc44ff3c48b268add2b6b9f2963ecca5be",
-    "fileHash": "sha256-267adb3b6753e1b2bdab9fe535c807fc44ff3c48b268add2b6b9f2963ecca5be"
+    "sha256": "69201801685697ca827893d792f6f389876560c9f67ca9f409d903d785966c6a",
+    "fileHash": "sha256-69201801685697ca827893d792f6f389876560c9f67ca9f409d903d785966c6a"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Desicinemas.cs3",
@@ -309,7 +309,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Contains BollyZone",
-    "fileSize": 111224,
+    "fileSize": 111193,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -318,8 +318,8 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://desicinemas.to&size=%size%",
     "apiVersion": 1,
-    "sha256": "fcc6efbc64fc66e366865aca2fa436f7ed1632ffe1f5693bb235f84ddc8a4309",
-    "fileHash": "sha256-fcc6efbc64fc66e366865aca2fa436f7ed1632ffe1f5693bb235f84ddc8a4309"
+    "sha256": "8db3e27db13ee378279ac05d8612a17cfdf6674bf3bd4a938db5aa4cc1c7bf14",
+    "fileHash": "sha256-8db3e27db13ee378279ac05d8612a17cfdf6674bf3bd4a938db5aa4cc1c7bf14"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/DudeFilms.cs3",
@@ -333,7 +333,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 147031,
+    "fileSize": 146932,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -342,8 +342,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/dudefilms.png",
     "apiVersion": 1,
-    "sha256": "95009738f4da89e42f9ef70d41864064dffed28ed9e79bed4d04bb2f27fa0129",
-    "fileHash": "sha256-95009738f4da89e42f9ef70d41864064dffed28ed9e79bed4d04bb2f27fa0129"
+    "sha256": "0fdddbebf978c4d8bcdbba83749235213cf006f7c0727607aa7bb819ac969d26",
+    "fileHash": "sha256-0fdddbebf978c4d8bcdbba83749235213cf006f7c0727607aa7bb819ac969d26"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AllMovieLandProvider.cs3",
@@ -357,7 +357,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-    "fileSize": 125754,
+    "fileSize": 125761,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -367,8 +367,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
     "apiVersion": 1,
-    "sha256": "edeb001b97f20b8b4dfd36b9866c904658935a75000d9331592efae0da8b848a",
-    "fileHash": "sha256-edeb001b97f20b8b4dfd36b9866c904658935a75000d9331592efae0da8b848a"
+    "sha256": "27246213ed386f1dd1ae28179ec905f068589ad4d00a984f1015b39839948279",
+    "fileHash": "sha256-27246213ed386f1dd1ae28179ec905f068589ad4d00a984f1015b39839948279"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MovieBoxProvider.cs3",
@@ -382,7 +382,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 270996,
+    "fileSize": 270959,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -391,8 +391,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/moviebox.png",
     "apiVersion": 1,
-    "sha256": "cd10d498fa5094a73349055df0ccc5a580b7800dd7dbf02eabcfe2e23be22652",
-    "fileHash": "sha256-cd10d498fa5094a73349055df0ccc5a580b7800dd7dbf02eabcfe2e23be22652"
+    "sha256": "719c181f97d6317c38b659b39348f060a3d8c4bf464c68bf9cda1bbe6319a841",
+    "fileHash": "sha256-719c181f97d6317c38b659b39348f060a3d8c4bf464c68bf9cda1bbe6319a841"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Tamilblasters.cs3",
@@ -406,7 +406,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Movies & Series",
-    "fileSize": 99618,
+    "fileSize": 99622,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "ta",
     "tvTypes": [
@@ -415,8 +415,8 @@
     ],
     "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
     "apiVersion": 1,
-    "sha256": "79cb853d1919dbef098656ffa67955e672f842dd9fac3e321cba669f413ab52a",
-    "fileHash": "sha256-79cb853d1919dbef098656ffa67955e672f842dd9fac3e321cba669f413ab52a"
+    "sha256": "d946f583afe4b49133a00e207d6c80d67895de47e7c9e433c1d87004915eba06",
+    "fileHash": "sha256-d946f583afe4b49133a00e207d6c80d67895de47e7c9e433c1d87004915eba06"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Fivemovierulz.cs3",
@@ -430,7 +430,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Movies & Series",
-    "fileSize": 100622,
+    "fileSize": 100586,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "ta",
     "tvTypes": [
@@ -439,8 +439,8 @@
     ],
     "iconUrl": "https://i.ibb.co/SwQRhsn/20241016-074942.jpg",
     "apiVersion": 1,
-    "sha256": "b12de3152408263672663c03d84fb6e239b2fe166fbd37fc8135fa89182fc586",
-    "fileHash": "sha256-b12de3152408263672663c03d84fb6e239b2fe166fbd37fc8135fa89182fc586"
+    "sha256": "ea94ccc9019ab22a9e2ede7a1d12a514b03ec8e1e4453162dbddef1c5e573281",
+    "fileHash": "sha256-ea94ccc9019ab22a9e2ede7a1d12a514b03ec8e1e4453162dbddef1c5e573281"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MassTamilanProvider.cs3",
@@ -454,7 +454,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Indian Multi-language Music Provider",
-    "fileSize": 85888,
+    "fileSize": 85861,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "ta",
     "tvTypes": [
@@ -463,8 +463,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
     "apiVersion": 1,
-    "sha256": "119bb555a85b5f10478051d9169ed65cbc455ff5f3735ecca63189801d6ff8bc",
-    "fileHash": "sha256-119bb555a85b5f10478051d9169ed65cbc455ff5f3735ecca63189801d6ff8bc"
+    "sha256": "da103b424bb9815be4abc73a0960949369e4a12c7312e1c5d47fdac3bb8e923f",
+    "fileHash": "sha256-da103b424bb9815be4abc73a0960949369e4a12c7312e1c5d47fdac3bb8e923f"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/ZDKSerials.cs3",
@@ -478,7 +478,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD ZDKSerials Server",
-    "fileSize": 90858,
+    "fileSize": 90827,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -486,8 +486,8 @@
     ],
     "iconUrl": "https://zdkserials.site/wp-content/uploads/2026/03/cropped-ZD-1-1-192x192.jpg",
     "apiVersion": 1,
-    "sha256": "0d832fe35de8fec832642bbf687ee9bb0b4440b9a93ccc88c7d1f2e23e69e204",
-    "fileHash": "sha256-0d832fe35de8fec832642bbf687ee9bb0b4440b9a93ccc88c7d1f2e23e69e204"
+    "sha256": "2adcbd5a57b67577d5ab5f23aec7cb0af11908adf4280a6ea3076aedb6ac9057",
+    "fileHash": "sha256-2adcbd5a57b67577d5ab5f23aec7cb0af11908adf4280a6ea3076aedb6ac9057"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/XonProvider.cs3",
@@ -501,7 +501,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Xon Provider for Anime and Cartoons - Tamil, Hindi, Telugu, English, Japanese",
-    "fileSize": 113442,
+    "fileSize": 113428,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -511,8 +511,8 @@
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
     "apiVersion": 1,
-    "sha256": "a7998e0ab206c1d1361c8531db11129c1ef834359d8966cea60d902b64b548f2",
-    "fileHash": "sha256-a7998e0ab206c1d1361c8531db11129c1ef834359d8966cea60d902b64b548f2"
+    "sha256": "d1be7fbde2d40f2035702e802b36516bac2e6523fab7a6ded86e2554d1bdc939",
+    "fileHash": "sha256-d1be7fbde2d40f2035702e802b36516bac2e6523fab7a6ded86e2554d1bdc939"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/BanglaPlex.cs3",
@@ -526,7 +526,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "BanglaPlex",
-    "fileSize": 91599,
+    "fileSize": 91535,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "bn",
     "tvTypes": [
@@ -535,8 +535,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=banglaplex.click&sz=%size%",
     "apiVersion": 1,
-    "sha256": "2d912b46908f37b7004fb24e26fb3c788f9a0b1fc61ce6f0728aee525b320705",
-    "fileHash": "sha256-2d912b46908f37b7004fb24e26fb3c788f9a0b1fc61ce6f0728aee525b320705"
+    "sha256": "af00211e4701bee4ee3cb31f66cba8aaaa054aeaa54fa5339a164684127a23d7",
+    "fileHash": "sha256-af00211e4701bee4ee3cb31f66cba8aaaa054aeaa54fa5339a164684127a23d7"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinefreak.cs3",
@@ -550,7 +550,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 287489,
+    "fileSize": 287404,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "bn",
     "tvTypes": [
@@ -560,8 +560,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/cinefreak.png",
     "apiVersion": 1,
-    "sha256": "b4d251d74ac0921e257f40f3fbdbdc87fadf7c7514d37df57e67d7f0bc278409",
-    "fileHash": "sha256-b4d251d74ac0921e257f40f3fbdbdc87fadf7c7514d37df57e67d7f0bc278409"
+    "sha256": "1c5d142da98b2928f1836484560fe4296a17759fe486fb1a8826d6c536df4c3f",
+    "fileHash": "sha256-1c5d142da98b2928f1836484560fe4296a17759fe486fb1a8826d6c536df4c3f"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Superstream.cs3",
@@ -575,7 +575,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Superstream Server",
-    "fileSize": 73878,
+    "fileSize": 73817,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -586,8 +586,8 @@
     ],
     "iconUrl": "https://cdn.discordapp.com/attachments/1109266606292488297/1196694385061003334/icon.png?ex=65efee7e&is=65dd797e&hm=18fa57323826d0cbf3cf5ce7d3f5705de640f2f8d08739d41f95882d2ae0a3e0&",
     "apiVersion": 1,
-    "sha256": "0becff8084e5ae944e259cfe805496409d63152fb4f1c88774575f69b7b11994",
-    "fileHash": "sha256-0becff8084e5ae944e259cfe805496409d63152fb4f1c88774575f69b7b11994"
+    "sha256": "1645837edfd5361042d5684ab246f32e28ae86fabcc76cca2e8ac175383c0e73",
+    "fileHash": "sha256-1645837edfd5361042d5684ab246f32e28ae86fabcc76cca2e8ac175383c0e73"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/SoraStream.cs3",
@@ -601,7 +601,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "#1 best extention based on MultiAPI",
-    "fileSize": 273144,
+    "fileSize": 272712,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -612,8 +612,8 @@
     ],
     "iconUrl": "https://cdn.discordapp.com/attachments/1109266606292488297/1193122096159674448/2-modified.png?ex=65ec2a0a&is=65d9b50a&hm=f1e0b0165e71101e5440b47592d9e15727a6c00cdeb3512108067bfbdbef1af7&",
     "apiVersion": 1,
-    "sha256": "9fa0022821fd864cf6db4f7506397296441cd6678d3dd64ac5ce88011a29c3b9",
-    "fileHash": "sha256-9fa0022821fd864cf6db4f7506397296441cd6678d3dd64ac5ce88011a29c3b9"
+    "sha256": "0165f41ad7403bf009a122784973c5e6b2b2ce33f24df95b4ae7bd6eed8206c5",
+    "fileHash": "sha256-0165f41ad7403bf009a122784973c5e6b2b2ce33f24df95b4ae7bd6eed8206c5"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StremioX.cs3",
@@ -627,7 +627,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "[!] Requires Setup \n- StremioX allows you to use stream addons \n- StremioC allows you to use catalog addons",
-    "fileSize": 290819,
+    "fileSize": 290727,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -636,8 +636,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/StremioX.png",
     "apiVersion": 1,
-    "sha256": "5bcbe97d4aebe65d707683938f9b7ea52a968f6dc1d246c2bdb38f58a424ea3d",
-    "fileHash": "sha256-5bcbe97d4aebe65d707683938f9b7ea52a968f6dc1d246c2bdb38f58a424ea3d"
+    "sha256": "3df86f3ccacb9376d2faad05d00a575e03a0201588fdfc31a1f3f77b06aae43f",
+    "fileHash": "sha256-3df86f3ccacb9376d2faad05d00a575e03a0201588fdfc31a1f3f77b06aae43f"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StremioAddon.cs3",
@@ -651,7 +651,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "[!] Requires Setup \n- Allows you to use any Stremio addon by pasting their manifest.json url",
-    "fileSize": 195646,
+    "fileSize": 195629,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -661,8 +661,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/ol63rm.png",
     "apiVersion": 1,
-    "sha256": "5fb3e2c03bce3c3035d3db880e85a36411a1634725b1aa88d3187f8a3f18cb54",
-    "fileHash": "sha256-5fb3e2c03bce3c3035d3db880e85a36411a1634725b1aa88d3187f8a3f18cb54"
+    "sha256": "99c614beed1130045a14d31f46709c8cda8536a7f2fe84499998d5a701f3e92d",
+    "fileHash": "sha256-99c614beed1130045a14d31f46709c8cda8536a7f2fe84499998d5a701f3e92d"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/ShowBox.cs3",
@@ -676,7 +676,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "ShowBox (Retrieve the cookie using Login with Google to properly utilize ShowBox.",
-    "fileSize": 233921,
+    "fileSize": 233823,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -687,8 +687,8 @@
     ],
     "iconUrl": "https://miro.medium.com/v2/1*DyU8bmnyyEiJbFROEXO2VA.png",
     "apiVersion": 1,
-    "sha256": "d0b05d95ef4301e09933d744b334cb689974906b1101e56ba2826d93be40b35c",
-    "fileHash": "sha256-d0b05d95ef4301e09933d744b334cb689974906b1101e56ba2826d93be40b35c"
+    "sha256": "6ad89d1df16f14418e7fde856fd2fa509f45458ca8335de17241baf84edcbbc9",
+    "fileHash": "sha256-6ad89d1df16f14418e7fde856fd2fa509f45458ca8335de17241baf84edcbbc9"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StreamPlay.cs3",
@@ -702,7 +702,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2250845,
+    "fileSize": 2251705,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -715,8 +715,8 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "sha256": "0b66ecbdd5410765a30bef00e16dc4281db05d265bb9400c06c83466e037b778",
-    "fileHash": "sha256-0b66ecbdd5410765a30bef00e16dc4281db05d265bb9400c06c83466e037b778"
+    "sha256": "85308ede36aebb0941493773f5ecc5312d283c1a2bce9d1f69f7e713c9eb2cb9",
+    "fileHash": "sha256-85308ede36aebb0941493773f5ecc5312d283c1a2bce9d1f69f7e713c9eb2cb9"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Goojara.cs3",
@@ -730,7 +730,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Movies and Series (Mostly 720p)",
-    "fileSize": 110960,
+    "fileSize": 110880,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -739,8 +739,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=goojara.to/&sz=%size%",
     "apiVersion": 1,
-    "sha256": "20dc079d92cf34c966b33817a63eeae9d678b011775d91574bf63afa8ba1699a",
-    "fileHash": "sha256-20dc079d92cf34c966b33817a63eeae9d678b011775d91574bf63afa8ba1699a"
+    "sha256": "05f9df8ad448bb93931fc964a3644c39fe1a666cff6f3f07022de87acfd5b584",
+    "fileHash": "sha256-05f9df8ad448bb93931fc964a3644c39fe1a666cff6f3f07022de87acfd5b584"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinemacity.cs3",
@@ -754,7 +754,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
-    "fileSize": 207897,
+    "fileSize": 207898,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -763,8 +763,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cinemacity.cc&sz=%size%",
     "apiVersion": 1,
-    "sha256": "1ff5fd3e189ff6e42a7910a1e87304ebdccd3db171d70a87da41b1580ea55f81",
-    "fileHash": "sha256-1ff5fd3e189ff6e42a7910a1e87304ebdccd3db171d70a87da41b1580ea55f81"
+    "sha256": "70cb6eab1ca2f0752c0bc4c35e04a682671dd6e6f8a59e41acfb5d61b4e3bb6c",
+    "fileHash": "sha256-70cb6eab1ca2f0752c0bc4c35e04a682671dd6e6f8a59e41acfb5d61b4e3bb6c"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TorraStream.cs3",
@@ -778,7 +778,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "#1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
-    "fileSize": 334878,
+    "fileSize": 334979,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -790,8 +790,8 @@
     ],
     "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
     "apiVersion": 1,
-    "sha256": "647f9839d9dcfa191f87fbfc77d3d9e3c62387092474743f3018d37997c298e3",
-    "fileHash": "sha256-647f9839d9dcfa191f87fbfc77d3d9e3c62387092474743f3018d37997c298e3"
+    "sha256": "97ac5a6ed9bf221c6343a2577cc68ae45e11cf132d0c981987a8113877f51834",
+    "fileHash": "sha256-97ac5a6ed9bf221c6343a2577cc68ae45e11cf132d0c981987a8113877f51834"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YTS.cs3",
@@ -805,7 +805,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "YTS Movies 4K Support (Torrent)",
-    "fileSize": 85501,
+    "fileSize": 85486,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -814,8 +814,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/yts.png",
     "apiVersion": 1,
-    "sha256": "854dca66a5ac42294a0070fc09932090e6b4588d10b5e1b44a0b00817289f06a",
-    "fileHash": "sha256-854dca66a5ac42294a0070fc09932090e6b4588d10b5e1b44a0b00817289f06a"
+    "sha256": "0ba65732a33510ff52c17485054e11fdd226088093364d37adead9abdbab96be",
+    "fileHash": "sha256-0ba65732a33510ff52c17485054e11fdd226088093364d37adead9abdbab96be"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/XDMovies.cs3",
@@ -829,7 +829,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Watch Latest Movies",
-    "fileSize": 242024,
+    "fileSize": 241988,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -842,8 +842,8 @@
     ],
     "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
     "apiVersion": 1,
-    "sha256": "8f453e02bec20a0f7e1328c7193af82464458644955414900a1c051d3acba8d4",
-    "fileHash": "sha256-8f453e02bec20a0f7e1328c7193af82464458644955414900a1c051d3acba8d4"
+    "sha256": "c78fe52072d17ecc05ebce2ce398144613c53d5cedcbe21643818798b2bdf17a",
+    "fileHash": "sha256-c78fe52072d17ecc05ebce2ce398144613c53d5cedcbe21643818798b2bdf17a"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YomoviesProvider.cs3",
@@ -857,7 +857,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes: Watchomovies(NS*W), Max resolution is 720p in both extensions.",
-    "fileSize": 15131,
+    "fileSize": 15076,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -866,8 +866,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=yomovies.rest&sz=%size%",
     "apiVersion": 1,
-    "sha256": "57475585ea408a4613eecd608b13abde8c27c57a099e1db13028301c50afb152",
-    "fileHash": "sha256-57475585ea408a4613eecd608b13abde8c27c57a099e1db13028301c50afb152"
+    "sha256": "80a748cd5fcc6772896b785e13240d16645a823f85ec06ce21dda98db3a0c3ee",
+    "fileHash": "sha256-80a748cd5fcc6772896b785e13240d16645a823f85ec06ce21dda98db3a0c3ee"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Movierulzhd.cs3",
@@ -881,7 +881,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes: Hdmovie2, Animesaga",
-    "fileSize": 26715,
+    "fileSize": 26658,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -890,8 +890,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=movierulzhd.best&sz=%size%",
     "apiVersion": 1,
-    "sha256": "068d61abd029eb21efb77987ff82a02cb98dbc2df49a75a738db39d002356e14",
-    "fileHash": "sha256-068d61abd029eb21efb77987ff82a02cb98dbc2df49a75a738db39d002356e14"
+    "sha256": "1b0f900210759cb65b8ba2fde587bf0e837b2ad3454531b7e8923391cb592dc9",
+    "fileHash": "sha256-1b0f900210759cb65b8ba2fde587bf0e837b2ad3454531b7e8923391cb592dc9"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/FilmPalast.cs3",
@@ -905,7 +905,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "German Filmpalast provider",
-    "fileSize": 10937,
+    "fileSize": 10918,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -914,8 +914,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmpalast.to&sz=%size%",
     "apiVersion": 1,
-    "sha256": "fea86f21f330cb560b48a3b709c692f75bc00df8ea5b6702e734af9173a5e00b",
-    "fileHash": "sha256-fea86f21f330cb560b48a3b709c692f75bc00df8ea5b6702e734af9173a5e00b"
+    "sha256": "95aecbb6673f2326de6b5c4f2727e7754f2276e688418d58dd8e1f150551d5ec",
+    "fileHash": "sha256-95aecbb6673f2326de6b5c4f2727e7754f2276e688418d58dd8e1f150551d5ec"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kinoger.cs3",
@@ -929,7 +929,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Kinoger Server",
-    "fileSize": 12753,
+    "fileSize": 12719,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "de",
     "tvTypes": [
@@ -938,8 +938,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kinoger.com&sz=%size%",
     "apiVersion": 1,
-    "sha256": "2b0fc7a94b837f7b31bc4778359468ea813557c74de4cc03a825995202b84e64",
-    "fileHash": "sha256-2b0fc7a94b837f7b31bc4778359468ea813557c74de4cc03a825995202b84e64"
+    "sha256": "ac592ab320c537a9c91943e36ce4ffde55ab056eb71464880d784e1ff90a6c62",
+    "fileHash": "sha256-ac592ab320c537a9c91943e36ce4ffde55ab056eb71464880d784e1ff90a6c62"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Loklok.cs3",
@@ -953,7 +953,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "#2 best extension based on Loklok API",
-    "fileSize": 33005,
+    "fileSize": 32946,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -964,8 +964,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=loklok.com&sz=%size%",
     "apiVersion": 1,
-    "sha256": "ee1f00a98869c34c03fab351ca9026d58cdc81f704c52ee610956d851f32aeea",
-    "fileHash": "sha256-ee1f00a98869c34c03fab351ca9026d58cdc81f704c52ee610956d851f32aeea"
+    "sha256": "adfc7d0dee5f03d8a053cfd14b377cd557e0ece252b024ed1ba7ac90552d6180",
+    "fileHash": "sha256-adfc7d0dee5f03d8a053cfd14b377cd557e0ece252b024ed1ba7ac90552d6180"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Moflix.cs3",
@@ -979,7 +979,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Include: Cineclix",
-    "fileSize": 36680,
+    "fileSize": 36601,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "de",
     "tvTypes": [
@@ -988,8 +988,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=moflix-stream.xyz&sz=%size%",
     "apiVersion": 1,
-    "sha256": "8df1b078a2e5c78a50619b0103549ec388c8add3e7f57894a981302b579fd086",
-    "fileHash": "sha256-8df1b078a2e5c78a50619b0103549ec388c8add3e7f57894a981302b579fd086"
+    "sha256": "44f48a77783d50ef4682a447b71013504ea43ee1061728753e054355069653ed",
+    "fileHash": "sha256-44f48a77783d50ef4682a447b71013504ea43ee1061728753e054355069653ed"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Moviehab.cs3",
@@ -1003,7 +1003,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Moviehab Server",
-    "fileSize": 17723,
+    "fileSize": 17683,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "tl",
     "tvTypes": [
@@ -1012,8 +1012,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=moviehab.com&sz=%size%",
     "apiVersion": 1,
-    "sha256": "73949cc22a182fed3970e13dd8a8f042a76737d3d32155e8650d3e990f1534da",
-    "fileHash": "sha256-73949cc22a182fed3970e13dd8a8f042a76737d3d32155e8650d3e990f1534da"
+    "sha256": "f583f8dbb76f97472d7b097426185f43e95c158da8c5b56fbf9f22838edcf01d",
+    "fileHash": "sha256-f583f8dbb76f97472d7b097426185f43e95c158da8c5b56fbf9f22838edcf01d"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/IdlixProvider.cs3",
@@ -1027,7 +1027,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Idlix Server",
-    "fileSize": 228369,
+    "fileSize": 228349,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "id",
     "tvTypes": [
@@ -1038,8 +1038,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/idlix.png",
     "apiVersion": 1,
-    "sha256": "9944d5179298fe88b518c8a28fbbb5002c2f850e21c3c1766b1c850973887cfb",
-    "fileHash": "sha256-9944d5179298fe88b518c8a28fbbb5002c2f850e21c3c1766b1c850973887cfb"
+    "sha256": "c80722970a0712586d892821e9dfc05d9fc7f50aefb29eac352a90a99361b827",
+    "fileHash": "sha256-c80722970a0712586d892821e9dfc05d9fc7f50aefb29eac352a90a99361b827"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/LayarKacaProvider.cs3",
@@ -1053,7 +1053,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD LayarKaca Server",
-    "fileSize": 120817,
+    "fileSize": 120762,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "id",
     "tvTypes": [
@@ -1063,8 +1063,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=d21.team&sz=%size%",
     "apiVersion": 1,
-    "sha256": "67eee1a95658c8634df33a7763cbb5f6211e1687514cae7f80f984fb453b7d65",
-    "fileHash": "sha256-67eee1a95658c8634df33a7763cbb5f6211e1687514cae7f80f984fb453b7d65"
+    "sha256": "70a35cfa85bb1c761525e16f4b9cae03c155738bc5ef7c9ed669b8142d11ec50",
+    "fileHash": "sha256-70a35cfa85bb1c761525e16f4b9cae03c155738bc5ef7c9ed669b8142d11ec50"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinemathek.cs3",
@@ -1078,7 +1078,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Cinemathek Server",
-    "fileSize": 15184,
+    "fileSize": 15155,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "de",
     "tvTypes": [
@@ -1087,8 +1087,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cinemathek.net&sz=%size%",
     "apiVersion": 1,
-    "sha256": "7321d9632ba6fc3ab09c489020ccb28b58ccf08d2d1ccce5395ff3725f7e0fb2",
-    "fileHash": "sha256-7321d9632ba6fc3ab09c489020ccb28b58ccf08d2d1ccce5395ff3725f7e0fb2"
+    "sha256": "86dddec1669440eacdd1e4b001b784c3a6dc6a222a52bbd39b17374a8f38d35a",
+    "fileHash": "sha256-86dddec1669440eacdd1e4b001b784c3a6dc6a222a52bbd39b17374a8f38d35a"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HiAnime.cs3",
@@ -1102,7 +1102,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD HiAnime Server",
-    "fileSize": 126751,
+    "fileSize": 126700,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1111,8 +1111,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
     "apiVersion": 1,
-    "sha256": "f9d1e9fea4c21bdb7d64da338a03eae4419842372e8f5f76068a5a2d0bc3c788",
-    "fileHash": "sha256-f9d1e9fea4c21bdb7d64da338a03eae4419842372e8f5f76068a5a2d0bc3c788"
+    "sha256": "5a700fef6c0f39d0f2b4faf71e7d65fd2a163aba7d9b6670703baf6460e25c03",
+    "fileHash": "sha256-5a700fef6c0f39d0f2b4faf71e7d65fd2a163aba7d9b6670703baf6460e25c03"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AnimeDekhoProvider.cs3",
@@ -1126,7 +1126,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
-    "fileSize": 197499,
+    "fileSize": 197493,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1136,8 +1136,8 @@
     ],
     "iconUrl": "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png",
     "apiVersion": 1,
-    "sha256": "e8944eebb1b01785ea798d02567cdfba0e2233ede141538ba87b08d3336b69c6",
-    "fileHash": "sha256-e8944eebb1b01785ea798d02567cdfba0e2233ede141538ba87b08d3336b69c6"
+    "sha256": "2be049269f7ec0ee46f7959ab06270ed0680ffac6496c479d023218a31dafd8a",
+    "fileHash": "sha256-2be049269f7ec0ee46f7959ab06270ed0680ffac6496c479d023218a31dafd8a"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Animedubhindi.cs3",
@@ -1151,7 +1151,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Anime in Multi Lang",
-    "fileSize": 127724,
+    "fileSize": 127690,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1161,8 +1161,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animedubhindi.cc&sz=%size%",
     "apiVersion": 1,
-    "sha256": "281e53b9f6641eb82705fde62e5c85f7c36fe11e03b61e279f27a050f4847825",
-    "fileHash": "sha256-281e53b9f6641eb82705fde62e5c85f7c36fe11e03b61e279f27a050f4847825"
+    "sha256": "026571ba6f07a99fd60069e2d3639e78ac4f8d4cceaee87a457596f85b5ddbd1",
+    "fileHash": "sha256-026571ba6f07a99fd60069e2d3639e78ac4f8d4cceaee87a457596f85b5ddbd1"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AnimePahe.cs3",
@@ -1176,7 +1176,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Animes (SUB/DUB)",
-    "fileSize": 246489,
+    "fileSize": 246573,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1186,8 +1186,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/animepahe.png",
     "apiVersion": 1,
-    "sha256": "ec8a907ee723b07737b6fce4bb6bd59a4c26186c4c8ceb0d06e1d5d9d7d8a2e1",
-    "fileHash": "sha256-ec8a907ee723b07737b6fce4bb6bd59a4c26186c4c8ceb0d06e1d5d9d7d8a2e1"
+    "sha256": "c14a57f750bd8d87298cf0931ad8597753aeb705e591b71ccabaa154db1ba972",
+    "fileHash": "sha256-c14a57f750bd8d87298cf0931ad8597753aeb705e591b71ccabaa154db1ba972"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AniVortex.cs3",
@@ -1201,7 +1201,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "AniVortex — Anime, movies & TV series streaming",
-    "fileSize": 243740,
+    "fileSize": 243748,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1213,8 +1213,8 @@
     ],
     "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
     "apiVersion": 1,
-    "sha256": "d4215e76ab31b6086b98c97e37d562b10cd66d35ef5d2d5e045942a0a3d0b3f8",
-    "fileHash": "sha256-d4215e76ab31b6086b98c97e37d562b10cd66d35ef5d2d5e045942a0a3d0b3f8"
+    "sha256": "e142c580660094fa7c2d2ed851e83283ab1de52deffd9dfdbf04e1a2fec74450",
+    "fileHash": "sha256-e142c580660094fa7c2d2ed851e83283ab1de52deffd9dfdbf04e1a2fec74450"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Anichi.cs3",
@@ -1228,7 +1228,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "AllManga/Mkissa Source",
-    "fileSize": 271125,
+    "fileSize": 271068,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1238,8 +1238,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/Allanime.png",
     "apiVersion": 1,
-    "sha256": "660e25ab74aac777e121766d9796a2c23f5ff0eb0b625dcf95513b9414fd33fc",
-    "fileHash": "sha256-660e25ab74aac777e121766d9796a2c23f5ff0eb0b625dcf95513b9414fd33fc"
+    "sha256": "8a2a45effa8a917006167d9c1cdf2fbe8c85e035a5b2fa06705b305bd2b6d1cc",
+    "fileHash": "sha256-8a2a45effa8a917006167d9c1cdf2fbe8c85e035a5b2fa06705b305bd2b6d1cc"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Anikage.cs3",
@@ -1253,7 +1253,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Anikage Server",
-    "fileSize": 100645,
+    "fileSize": 100578,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1263,8 +1263,8 @@
     ],
     "iconUrl": "https://a.favicon.im/anikage.cc?larger=true",
     "apiVersion": 1,
-    "sha256": "e7797dd5984233599d1808698e6691392009bd6a550b26319146808e1bf97a83",
-    "fileHash": "sha256-e7797dd5984233599d1808698e6691392009bd6a550b26319146808e1bf97a83"
+    "sha256": "c8f887d337fd3db1b086a4d0a1386d03ef65808ad55ca7efae864fe3401165b3",
+    "fileHash": "sha256-c8f887d337fd3db1b086a4d0a1386d03ef65808ad55ca7efae864fe3401165b3"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AniKoto.cs3",
@@ -1278,7 +1278,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "AniKoto",
-    "fileSize": 121724,
+    "fileSize": 121675,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1287,8 +1287,8 @@
     ],
     "iconUrl": "https://anikototv.bz/AnikotoTheme/assets/images/favicon.png",
     "apiVersion": 1,
-    "sha256": "e8c45aec6ac0f91d1e190924aa0b5d48f0a03f25aa99b4e55960ec86177931ae",
-    "fileHash": "sha256-e8c45aec6ac0f91d1e190924aa0b5d48f0a03f25aa99b4e55960ec86177931ae"
+    "sha256": "e0701816913091d2287b77e89f320f3b274a460bf307309295e9067a2ced7c71",
+    "fileHash": "sha256-e0701816913091d2287b77e89f320f3b274a460bf307309295e9067a2ced7c71"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Anilight.cs3",
@@ -1312,8 +1312,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/anilight.png",
     "apiVersion": 1,
-    "sha256": "df824026a1b3081991f20351db3baa69dd121405f4161e3f0d68505d34557bcb",
-    "fileHash": "sha256-df824026a1b3081991f20351db3baa69dd121405f4161e3f0d68505d34557bcb"
+    "sha256": "96d6c29c86612bbd8ce4f300d91ed00834723c2e02a1892377728bbe38f806d3",
+    "fileHash": "sha256-96d6c29c86612bbd8ce4f300d91ed00834723c2e02a1892377728bbe38f806d3"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/DoraBash.cs3",
@@ -1327,7 +1327,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Doremon Show in Hindi",
-    "fileSize": 205429,
+    "fileSize": 205365,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1337,8 +1337,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dorabash.in&sz=%size%",
     "apiVersion": 1,
-    "sha256": "a3cb5d76ec5f997f8b9ec0ea423e96d82f6b3d60795302125fe18e42d26c96e7",
-    "fileHash": "sha256-a3cb5d76ec5f997f8b9ec0ea423e96d82f6b3d60795302125fe18e42d26c96e7"
+    "sha256": "8f835df999a586dc783d8105f8e14f6c7910689afe6a1efd56f45c19d42854ab",
+    "fileHash": "sha256-8f835df999a586dc783d8105f8e14f6c7910689afe6a1efd56f45c19d42854ab"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kartoons.cs3",
@@ -1352,7 +1352,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Kartoons (Cartoon & Animes)",
-    "fileSize": 202199,
+    "fileSize": 202164,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1362,8 +1362,8 @@
     ],
     "iconUrl": "https://kartoons.me/logo.png",
     "apiVersion": 1,
-    "sha256": "39940d5ee049bd545ef0f516bf6ebb0144cedafaea73bd660e4de18f4a0684bd",
-    "fileHash": "sha256-39940d5ee049bd545ef0f516bf6ebb0144cedafaea73bd660e4de18f4a0684bd"
+    "sha256": "919f7af10b49ec8ea5996f17b89766bb6807771667810f39ab0faa86ebe19970",
+    "fileHash": "sha256-919f7af10b49ec8ea5996f17b89766bb6807771667810f39ab0faa86ebe19970"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/ToonHub.cs3",
@@ -1377,7 +1377,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "ToonHub4u Multi Language",
-    "fileSize": 94938,
+    "fileSize": 94857,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1387,8 +1387,8 @@
     ],
     "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
     "apiVersion": 1,
-    "sha256": "a416839dd6bee842bc56a73403ff3fd61164f11e4fd2a3f6a69d2f554339e800",
-    "fileHash": "sha256-a416839dd6bee842bc56a73403ff3fd61164f11e4fd2a3f6a69d2f554339e800"
+    "sha256": "cd5187b98052308b247e4b516070df998ee27cfd97bcd66eda10006013b38667",
+    "fileHash": "sha256-cd5187b98052308b247e4b516070df998ee27cfd97bcd66eda10006013b38667"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Toonstream.cs3",
@@ -1402,7 +1402,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "ToonStream Multi Language",
-    "fileSize": 126375,
+    "fileSize": 126344,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1414,8 +1414,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/toonstream.png",
     "apiVersion": 1,
-    "sha256": "5dae1690a7716b69b5f75e77cead63af078b89f4b459ff28440de09cb7522012",
-    "fileHash": "sha256-5dae1690a7716b69b5f75e77cead63af078b89f4b459ff28440de09cb7522012"
+    "sha256": "a2be54842168630c6441ab79547eb907ca2aa7f098616bb2b38a5bed1702fb0d",
+    "fileHash": "sha256-a2be54842168630c6441ab79547eb907ca2aa7f098616bb2b38a5bed1702fb0d"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/ToonTales.cs3",
@@ -1429,7 +1429,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "ToonTales",
-    "fileSize": 80206,
+    "fileSize": 80203,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1437,8 +1437,8 @@
     ],
     "iconUrl": "https://www.toontales.net/wp-content/themes/toontales/images/logo.png",
     "apiVersion": 1,
-    "sha256": "f30017851620f105a6ee7595dd767d06febcc5b754dc51a56970866ff4d4a94a",
-    "fileHash": "sha256-f30017851620f105a6ee7595dd767d06febcc5b754dc51a56970866ff4d4a94a"
+    "sha256": "a2981abe47c42acc58dd2f625e6fce1f95b48669896a59d2ea2e3b4ce34cfe83",
+    "fileHash": "sha256-a2981abe47c42acc58dd2f625e6fce1f95b48669896a59d2ea2e3b4ce34cfe83"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Topcartoons.cs3",
@@ -1452,7 +1452,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Top Cartoon",
-    "fileSize": 80287,
+    "fileSize": 80305,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1460,8 +1460,8 @@
     ],
     "iconUrl": "https://www.topcartoons.tv/wp-content/uploads/logo.png",
     "apiVersion": 1,
-    "sha256": "8591b4d1ed96320b7a08f262b9711ebd62e1a7d0d4423700724a2ed4c572f45d",
-    "fileHash": "sha256-8591b4d1ed96320b7a08f262b9711ebd62e1a7d0d4423700724a2ed4c572f45d"
+    "sha256": "094f103e48122d3fa6305f1747f71d954897cd11a1a930bce3e41aca208d3655",
+    "fileHash": "sha256-094f103e48122d3fa6305f1747f71d954897cd11a1a930bce3e41aca208d3655"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Piratexplay.cs3",
@@ -1475,7 +1475,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Anime/Cartoon in Hindi",
-    "fileSize": 132633,
+    "fileSize": 132567,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1485,8 +1485,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/piratexplay.png",
     "apiVersion": 1,
-    "sha256": "55772edfb63cbca9cb435a568773ca8afc0dba870a70d0366bf7622ea7d5ca15",
-    "fileHash": "sha256-55772edfb63cbca9cb435a568773ca8afc0dba870a70d0366bf7622ea7d5ca15"
+    "sha256": "0e25fb50bed39d7400bab952f24d00dedbed7e35be95ba9b65025292cded364c",
+    "fileHash": "sha256-0e25fb50bed39d7400bab952f24d00dedbed7e35be95ba9b65025292cded364c"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/RingZ.cs3",
@@ -1500,7 +1500,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Ringz App",
-    "fileSize": 97526,
+    "fileSize": 97445,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1510,8 +1510,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/Ringz.png",
     "apiVersion": 1,
-    "sha256": "2082d25b5ea387e72f2f054c6a9918eaab88d8587bad975d488570ab1d69a339",
-    "fileHash": "sha256-2082d25b5ea387e72f2f054c6a9918eaab88d8587bad975d488570ab1d69a339"
+    "sha256": "4120c537dc2f05e9c06883870746e0717565705bf82cc7a48ad85a220137fa95",
+    "fileHash": "sha256-4120c537dc2f05e9c06883870746e0717565705bf82cc7a48ad85a220137fa95"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YugenAnime.cs3",
@@ -1525,7 +1525,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD YugenAnime Server",
-    "fileSize": 19533,
+    "fileSize": 19497,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1535,8 +1535,8 @@
     ],
     "iconUrl": "https://yugenanime.sx/static/img/favicon-32x32.png",
     "apiVersion": 1,
-    "sha256": "c87ab12cc4a0d83eede865114122f97641f66ffd7e198d438ad26ca169c08f54",
-    "fileHash": "sha256-c87ab12cc4a0d83eede865114122f97641f66ffd7e198d438ad26ca169c08f54"
+    "sha256": "53610556308f7b03ed739ae1937b0d78f4dc9c2eef4a1b94c9a04fcbb80aa7a8",
+    "fileHash": "sha256-53610556308f7b03ed739ae1937b0d78f4dc9c2eef4a1b94c9a04fcbb80aa7a8"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kickassanime.cs3",
@@ -1550,7 +1550,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Kickassanime Server",
-    "fileSize": 128685,
+    "fileSize": 128613,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1560,8 +1560,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/KAA.png",
     "apiVersion": 1,
-    "sha256": "f7525263ccee5c17004218420ad741c2033f0acabd9e061929d042be763de82b",
-    "fileHash": "sha256-f7525263ccee5c17004218420ad741c2033f0acabd9e061929d042be763de82b"
+    "sha256": "5ee72185619e1f9e136ad61e458edbceee07a5aa466c2989ee79f2aad6c29e8f",
+    "fileHash": "sha256-5ee72185619e1f9e136ad61e458edbceee07a5aa466c2989ee79f2aad6c29e8f"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/KisskhProvider.cs3",
@@ -1575,7 +1575,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Kisskh Server",
-    "fileSize": 110365,
+    "fileSize": 110342,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1586,8 +1586,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
     "apiVersion": 1,
-    "sha256": "2bd51d3c8ff6cd1dfa0aa689463af1d348f6909006326505c1e92386d3ab9044",
-    "fileHash": "sha256-2bd51d3c8ff6cd1dfa0aa689463af1d348f6909006326505c1e92386d3ab9044"
+    "sha256": "a34ca9717d8357d6de597f7bb0e5a6b31df99130ea11c430095ce8e242f8b5a1",
+    "fileHash": "sha256-a34ca9717d8357d6de597f7bb0e5a6b31df99130ea11c430095ce8e242f8b5a1"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kissasian.cs3",
@@ -1601,7 +1601,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Include: KissasianMx",
-    "fileSize": 15832,
+    "fileSize": 15752,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1609,8 +1609,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kissasian.pe&sz=%size%",
     "apiVersion": 1,
-    "sha256": "fa780ebee7b64bc217ce291beabd6ab9396df8d541fe6c04ba6fbfe9889681c7",
-    "fileHash": "sha256-fa780ebee7b64bc217ce291beabd6ab9396df8d541fe6c04ba6fbfe9889681c7"
+    "sha256": "a1da2e78415caa03dad21d964fd6906f2faf5f9d5f3dfc2475d667b2fd4efbdb",
+    "fileHash": "sha256-a1da2e78415caa03dad21d964fd6906f2faf5f9d5f3dfc2475d667b2fd4efbdb"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/IPTVPlayer.cs3",
@@ -1624,7 +1624,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "IPTV Player",
-    "fileSize": 88082,
+    "fileSize": 88059,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -1632,8 +1632,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/IPTV.png",
     "apiVersion": 1,
-    "sha256": "46d4bcb4734bb2516cbd67be83ea7473e9cd1199d83264e9201676c26aefa945",
-    "fileHash": "sha256-46d4bcb4734bb2516cbd67be83ea7473e9cd1199d83264e9201676c26aefa945"
+    "sha256": "f674835d84333fa54fc98f42d9401f4828cf48c203bd0fa73deb59828494133c",
+    "fileHash": "sha256-f674835d84333fa54fc98f42d9401f4828cf48c203bd0fa73deb59828494133c"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/PublicSportsIPTV.cs3",
@@ -1647,7 +1647,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Sports Live Streams (FanCode)",
-    "fileSize": 92708,
+    "fileSize": 92676,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1655,8 +1655,8 @@
     ],
     "iconUrl": "https://www.thestatesman.com/wp-content/uploads/2021/05/fancode.jpg",
     "apiVersion": 1,
-    "sha256": "97cd3e792c7260b45b99238c0c32df0f2c7684f918d2e9b3c10564d6d80156c2",
-    "fileHash": "sha256-97cd3e792c7260b45b99238c0c32df0f2c7684f918d2e9b3c10564d6d80156c2"
+    "sha256": "02809a3e03f6dd40955836584ee2b77e40db17b39851b504540506c8bc1f25e7",
+    "fileHash": "sha256-02809a3e03f6dd40955836584ee2b77e40db17b39851b504540506c8bc1f25e7"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/QuickIPTV.cs3",
@@ -1670,7 +1670,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes PirateIPTV,Sports IPTV,Japanese IPTV,Sony IPTV",
-    "fileSize": 91957,
+    "fileSize": 91953,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1678,8 +1678,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
     "apiVersion": 1,
-    "sha256": "fe77dee684ce3a48ded805dc7a8882bd073e81511102f8a183ba37a8c623cb89",
-    "fileHash": "sha256-fe77dee684ce3a48ded805dc7a8882bd073e81511102f8a183ba37a8c623cb89"
+    "sha256": "da5dbe32db044f54ef4f558589b44e49ae93f181152f3b39a25b24ba2347e55c",
+    "fileHash": "sha256-da5dbe32db044f54ef4f558589b44e49ae93f181152f3b39a25b24ba2347e55c"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Topdocumentaryfilms.cs3",
@@ -1693,7 +1693,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Topdocumentaryfilms Server",
-    "fileSize": 10047,
+    "fileSize": 10029,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1701,8 +1701,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=topdocumentaryfilms.com&sz=%size%",
     "apiVersion": 1,
-    "sha256": "58cff4452116af7389831f224b8407dbb9d919a0bba9296577122c40d134ff94",
-    "fileHash": "sha256-58cff4452116af7389831f224b8407dbb9d919a0bba9296577122c40d134ff94"
+    "sha256": "3211e723b3d695d1a011f4d4b1cb3d651c0e8b7932b444fd02792bd10d8191f8",
+    "fileHash": "sha256-3211e723b3d695d1a011f4d4b1cb3d651c0e8b7932b444fd02792bd10d8191f8"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TimefourTv.cs3",
@@ -1716,7 +1716,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Sport Live Stream",
-    "fileSize": 15215,
+    "fileSize": 15208,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1724,8 +1724,8 @@
     ],
     "iconUrl": "https://cdn.discordapp.com/attachments/1109266606292488297/1193088870212976640/Untitled.jpg?ex=65ec0b19&is=65d99619&hm=0eaf0f1926b6eb787b80c2eb3000ec9d77e2e706ab0601cad053ad8f677b8cc8&",
     "apiVersion": 1,
-    "sha256": "64ee4e08872943bc9379c557c5020e933648f69377dfdb276da0c07272ca6d10",
-    "fileHash": "sha256-64ee4e08872943bc9379c557c5020e933648f69377dfdb276da0c07272ca6d10"
+    "sha256": "e2ed0ba378bc4a54f186c58ff8fb4fe50f9cc65789cc17b032319b5c72e7c8e6",
+    "fileHash": "sha256-e2ed0ba378bc4a54f186c58ff8fb4fe50f9cc65789cc17b032319b5c72e7c8e6"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Tvtwofourseven.cs3",
@@ -1739,7 +1739,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Speed 4K & HD Tvtwofourseven Server",
-    "fileSize": 9439,
+    "fileSize": 9414,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1747,8 +1747,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv247.us&sz=%size%",
     "apiVersion": 1,
-    "sha256": "76eaad473aa39079bf5290b8da7298c8ab23d36a9f3be1910f4a36cd3ff50e2f",
-    "fileHash": "sha256-76eaad473aa39079bf5290b8da7298c8ab23d36a9f3be1910f4a36cd3ff50e2f"
+    "sha256": "22f587e57efc3c5e76c9f82bbe867690777170b4f0d4e2b1710e8ef136850173",
+    "fileHash": "sha256-22f587e57efc3c5e76c9f82bbe867690777170b4f0d4e2b1710e8ef136850173"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/CineStream.cs3",
@@ -1762,7 +1762,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Multi-source Catalog & Embed Resolver (Cinemeta, VidSrc)",
-    "fileSize": 17824,
+    "fileSize": 15002,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1772,8 +1772,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
     "apiVersion": 1,
-    "sha256": "4204f3afdf89b143a1451ccb138026469c53c7463c766453b0b8768c64e02b65",
-    "fileHash": "sha256-4204f3afdf89b143a1451ccb138026469c53c7463c766453b0b8768c64e02b65"
+    "sha256": "514fe45e5bd1ee75604398998fe12421e2bb198050b98859c248a62078906570",
+    "fileHash": "sha256-514fe45e5bd1ee75604398998fe12421e2bb198050b98859c248a62078906570"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
@@ -1787,7 +1787,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "OTT Mirror - Movies & Multi-Season Web Series in HD",
-    "fileSize": 17667,
+    "fileSize": 15695,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1796,8 +1796,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
     "apiVersion": 1,
-    "sha256": "34dc38b72d7fd84f1f84293c3ad96f080cde3feb7d48e6a879a27094312feaaa",
-    "fileHash": "sha256-34dc38b72d7fd84f1f84293c3ad96f080cde3feb7d48e6a879a27094312feaaa"
+    "sha256": "c1f76fa764fc837b697f0a788055106bcf2275fc4f84ea23a5c12220b2653988",
+    "fileHash": "sha256-c1f76fa764fc837b697f0a788055106bcf2275fc4f84ea23a5c12220b2653988"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
@@ -1811,7 +1811,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
-    "fileSize": 11090,
+    "fileSize": 10355,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1821,7 +1821,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "c049f7a2718db6414a088dceb38a0c588f449683a81d26a24ff620414355b7bf",
-    "fileHash": "sha256-c049f7a2718db6414a088dceb38a0c588f449683a81d26a24ff620414355b7bf"
+    "sha256": "62982abb3a5f5dae09f8219af3e7c722b4093da394278704d77e7326c37f422c",
+    "fileHash": "sha256-62982abb3a5f5dae09f8219af3e7c722b4093da394278704d77e7326c37f422c"
   }
 ]

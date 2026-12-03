@@ -1,8 +1,8 @@
 @file:Suppress("UNUSED")
 
-package com.lagradost.cloudstream3.utils
+package com.leovonix.core.utils
 
-import com.lagradost.cloudstream3.SubtitleFile
+import com.leovonix.core.SubtitleFile
 
 enum class Qualities(var value: Int, val defaultPriority: Int) {
     Unknown(400, 4),

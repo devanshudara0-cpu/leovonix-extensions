@@ -1,4 +1,4 @@
-package com.lagradost.api
+package com.leovonix.api
 
 object Log {
     fun d(tag: String, message: String) {}

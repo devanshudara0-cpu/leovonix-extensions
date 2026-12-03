@@ -1,6 +1,6 @@
 @file:Suppress("UNUSED", "DEPRECATION_ERROR")
 
-package com.lagradost.cloudstream3
+package com.leovonix.core
 
 enum class TvType(val value: Int? = null) {
     Movie(1),
@@ -231,7 +231,7 @@ abstract class MainAPI {
         data: String,
         isCasting: Boolean,
         subtitleCallback: (SubtitleFile) -> Unit,
-        callback: (com.lagradost.cloudstream3.utils.ExtractorLink) -> Unit
+        callback: (com.leovonix.core.utils.ExtractorLink) -> Unit
     ): Boolean {
         throw NotImplementedError()
     }

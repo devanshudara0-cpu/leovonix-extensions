@@ -1,4 +1,4 @@
-package com.lagradost.cloudstream3
+package com.leovonix.core
 
 import com.lagradost.nicehttp.Requests
 

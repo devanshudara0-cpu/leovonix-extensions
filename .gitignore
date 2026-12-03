@@ -4,3 +4,4 @@ scripts/tools/
 __pycache__/
 *.pyc
 builds/_rebrand_backup/
+builds/_sdk_rename_backup/

@@ -1,17 +1,17 @@
-package com.lagradost.cloudstream3.plugins
+package com.leovonix.core.plugins
 
 import android.content.Context
 import android.content.res.Resources
-import com.lagradost.cloudstream3.MainAPI
+import com.leovonix.core.MainAPI
 
 @Target(AnnotationTarget.CLASS)
 @Retention(AnnotationRetention.RUNTIME)
-annotation class CloudstreamPlugin
+annotation class LeoPlugin
 
 abstract class BasePlugin {
     var filename: String? = null
     fun registerMainAPI(element: MainAPI) {}
-    fun registerExtractorAPI(element: com.lagradost.cloudstream3.utils.ExtractorApi) {}
+    fun registerExtractorAPI(element: com.leovonix.core.utils.ExtractorApi) {}
     open fun beforeUnload() {}
     open fun load() {}
 }

@@ -1,19 +1,19 @@
 package com.leovonix.netflixmirror
 
 import android.content.Context
-import com.lagradost.api.Log
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
-import com.lagradost.cloudstream3.plugins.Plugin
-import com.lagradost.cloudstream3.utils.ExtractorLink
-import com.lagradost.cloudstream3.utils.ExtractorLinkType
-import com.lagradost.cloudstream3.utils.Qualities
-import com.lagradost.cloudstream3.utils.newExtractorLink
+import com.leovonix.api.Log
+import com.leovonix.core.*
+import com.leovonix.core.plugins.LeoPlugin
+import com.leovonix.core.plugins.Plugin
+import com.leovonix.core.utils.ExtractorLink
+import com.leovonix.core.utils.ExtractorLinkType
+import com.leovonix.core.utils.Qualities
+import com.leovonix.core.utils.newExtractorLink
 import org.json.JSONArray
 import org.json.JSONObject
 import java.net.URLEncoder
 
-@CloudstreamPlugin
+@LeoPlugin
 class NetflixMirrorPlugin : Plugin() {
     override fun load(context: Context) {
         registerMainAPI(NetflixMirrorProvider())
