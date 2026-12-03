@@ -1,0 +1,5 @@
+
+# local build tools (auto-downloaded by repair_dex.py)
+scripts/tools/
+__pycache__/
+*.pyc
