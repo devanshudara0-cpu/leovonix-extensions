@@ -86,7 +86,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
-    "fileSize": 21951,
+    "fileSize": 24595,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -96,8 +96,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "9f5c9f3395ea306035b6577158364438038f57376577477238ca3298ef593f1c",
-    "fileHash": "sha256-9f5c9f3395ea306035b6577158364438038f57376577477238ca3298ef593f1c"
+    "sha256": "641151ec6d1b7c093e9c4b4b7769813cdcb57732f45f13bd534d27aa26102464",
+    "fileHash": "sha256-641151ec6d1b7c093e9c4b4b7769813cdcb57732f45f13bd534d27aa26102464"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -1762,7 +1762,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Multi-source Catalog & Embed Resolver (Cinemeta, VidSrc)",
-    "fileSize": 15002,
+    "fileSize": 17782,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1772,8 +1772,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
     "apiVersion": 1,
-    "sha256": "514fe45e5bd1ee75604398998fe12421e2bb198050b98859c248a62078906570",
-    "fileHash": "sha256-514fe45e5bd1ee75604398998fe12421e2bb198050b98859c248a62078906570"
+    "sha256": "e55fc701b536d0a0f4f90711189313e69d02c8379f5f5968e1d1416da0c888de",
+    "fileHash": "sha256-e55fc701b536d0a0f4f90711189313e69d02c8379f5f5968e1d1416da0c888de"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
@@ -1787,7 +1787,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "OTT Mirror - Movies & Multi-Season Web Series in HD",
-    "fileSize": 15695,
+    "fileSize": 17654,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1796,8 +1796,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
     "apiVersion": 1,
-    "sha256": "c1f76fa764fc837b697f0a788055106bcf2275fc4f84ea23a5c12220b2653988",
-    "fileHash": "sha256-c1f76fa764fc837b697f0a788055106bcf2275fc4f84ea23a5c12220b2653988"
+    "sha256": "d40858297f3f6bdd9b51abd4688587864ffe3fe0ccf2703163e33f5f84135281",
+    "fileHash": "sha256-d40858297f3f6bdd9b51abd4688587864ffe3fe0ccf2703163e33f5f84135281"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
@@ -1811,7 +1811,7 @@
       "Devanshu (@Dara_OG)"
     ],
     "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
-    "fileSize": 10355,
+    "fileSize": 11080,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -1821,7 +1821,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "62982abb3a5f5dae09f8219af3e7c722b4093da394278704d77e7326c37f422c",
-    "fileHash": "sha256-62982abb3a5f5dae09f8219af3e7c722b4093da394278704d77e7326c37f422c"
+    "sha256": "f94458f752d0163f15366e273c848b8ab6b4909002c2f37d561fcab2487e0ee9",
+    "fileHash": "sha256-f94458f752d0163f15366e273c848b8ab6b4909002c2f37d561fcab2487e0ee9"
   }
 ]
