@@ -64,8 +64,8 @@ def rename_one(cs3_path, baksmali, smali):
                 p = os.path.join(base, fn)
                 with open(p, "r", encoding="utf-8") as f:
                     txt = f.read()
-                new = txt.replace("Lcom/lagradost/cloudstream3/", "Lcom/leovonix/core/") \
-                         .replace("Lcom/lagradost/api/", "Lcom/leovonix/api/") \
+                new = txt.replace("com/lagradost/cloudstream3/", "com/leovonix/core/") \
+                         .replace("com/lagradost/api/", "com/leovonix/api/") \
                          .replace("CloudstreamPlugin", "LeoPlugin") \
                          .replace("CloudStream", "Leo")
                 if new != txt:
