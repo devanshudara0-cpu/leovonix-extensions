@@ -3,3 +3,4 @@
 scripts/tools/
 __pycache__/
 *.pyc
+builds/_rebrand_backup/
