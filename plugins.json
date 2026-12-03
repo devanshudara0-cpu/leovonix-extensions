@@ -96,8 +96,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "641151ec6d1b7c093e9c4b4b7769813cdcb57732f45f13bd534d27aa26102464",
-    "fileHash": "sha256-641151ec6d1b7c093e9c4b4b7769813cdcb57732f45f13bd534d27aa26102464"
+    "sha256": "6844ce14c737ce442f0b69604420a765a0b3c0a259b06e66e7cd78240107c9a9",
+    "fileHash": "sha256-6844ce14c737ce442f0b69604420a765a0b3c0a259b06e66e7cd78240107c9a9"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -921,7 +921,56 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "f94458f752d0163f15366e273c848b8ab6b4909002c2f37d561fcab2487e0ee9",
-    "fileHash": "sha256-f94458f752d0163f15366e273c848b8ab6b4909002c2f37d561fcab2487e0ee9"
+    "sha256": "7b48c73c35b22c48950b972f902bff233433de9cfd4668b4a3422fb798d2f97f",
+    "fileHash": "sha256-7b48c73c35b22c48950b972f902bff233433de9cfd4668b4a3422fb798d2f97f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/CineStream.cs3",
+    "status": 1,
+    "version": 200,
+    "name": "LEOVONIX CineStream Server",
+    "internalName": "CineStream",
+    "pluginClassName": "com.leovonix.cinestream.CineStreamPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Multi-source Catalog & Embed Resolver (Cinemeta, VidSrc)",
+    "fileSize": 17782,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
+    "apiVersion": 1,
+    "sha256": "ec62d7f7ea934373d3a8bbcdebaf4c768d18454fed363e895818ae67360acdfe",
+    "fileHash": "sha256-ec62d7f7ea934373d3a8bbcdebaf4c768d18454fed363e895818ae67360acdfe"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
+    "status": 1,
+    "version": 200,
+    "name": "LEOVONIX NetflixMirror Server",
+    "internalName": "NetflixMirror",
+    "pluginClassName": "com.leovonix.netflixmirror.NetflixMirrorPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "OTT Mirror - Movies & Multi-Season Web Series in HD",
+    "fileSize": 17654,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
+    "apiVersion": 1,
+    "sha256": "02149f62c8767d082402cdb4938ca2781d1e36d963aa51a6064d64221f1e7a6f",
+    "fileHash": "sha256-02149f62c8767d082402cdb4938ca2781d1e36d963aa51a6064d64221f1e7a6f"
   }
 ]
