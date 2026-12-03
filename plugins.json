@@ -2,16 +2,16 @@
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/VegaMovies.cs3",
     "status": 1,
-    "version": 200,
+    "version": 2,
     "name": "LEOVONIX VegaMovies Server",
     "internalName": "VegaMovies",
-    "pluginClassName": "com.leovonix.vegamovies.VegaMovies",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
     "description": "Includes Rogmovies, GokuHD",
-    "fileSize": 148708,
+    "fileSize": 49784,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -22,96 +22,22 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/VegaMovies.jpg",
     "apiVersion": 1,
-    "sha256": "3458c18e5b464f104f14ac6bc5c3334a5f2ae446bae8c6a56c06809e107497d3",
-    "fileHash": "sha256-3458c18e5b464f104f14ac6bc5c3334a5f2ae446bae8c6a56c06809e107497d3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDhub4u.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX HDhub4u Server",
-    "internalName": "HDhub4u",
-    "pluginClassName": "com.leovonix.HDhub4uPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "High Speed 4K & HD HDhub4u Server",
-    "fileSize": 156394,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/HDHUB.png",
-    "apiVersion": 1,
-    "sha256": "5cb5adbbeaa8fe65328f3d508912c0d813b428fb4ef45ab0933e36d5f0194494",
-    "fileHash": "sha256-5cb5adbbeaa8fe65328f3d508912c0d813b428fb4ef45ab0933e36d5f0194494"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Hindmoviez.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Hindmoviez Server",
-    "internalName": "Hindmoviez",
-    "pluginClassName": "com.leovonix.HindmoviezPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 128058,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/hindmoviez.png",
-    "apiVersion": 1,
-    "sha256": "3b6d0943ca2077e61ae038897714f5af9c6d5e604c5cb6d8c6c0d8b1757f4e29",
-    "fileHash": "sha256-3b6d0943ca2077e61ae038897714f5af9c6d5e604c5cb6d8c6c0d8b1757f4e29"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Bollyflix.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Bollyflix Server",
-    "internalName": "Bollyflix",
-    "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
-    "fileSize": 24595,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
-    "apiVersion": 1,
-    "sha256": "641151ec6d1b7c093e9c4b4b7769813cdcb57732f45f13bd534d27aa26102464",
-    "fileHash": "sha256-641151ec6d1b7c093e9c4b4b7769813cdcb57732f45f13bd534d27aa26102464"
+    "sha256": "eca7e1dfa92b44433d194aff45f4ecd26151f145ef7db7a2c74b55f6d43b2545",
+    "fileHash": "sha256-eca7e1dfa92b44433d194aff45f4ecd26151f145ef7db7a2c74b55f6d43b2545"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
     "status": 1,
-    "version": 200,
+    "version": 1,
     "name": "LEOVONIX MoviesDrive Server",
     "internalName": "MoviesDrive",
-    "pluginClassName": "com.leovonix.moviesdrive.MoviesDrive",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
     "description": "High Quality Movies and TV Shows",
-    "fileSize": 147028,
+    "fileSize": 49776,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -122,48 +48,22 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/MoviesDrive.png",
     "apiVersion": 1,
-    "sha256": "55daeff479ed37962cbe6eac88d14a8ce37f5f83ed21ee71d1877d203a879f57",
-    "fileHash": "sha256-55daeff479ed37962cbe6eac88d14a8ce37f5f83ed21ee71d1877d203a879f57"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Moviesmod.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Moviesmod Server",
-    "internalName": "Moviesmod",
-    "pluginClassName": "com.leovonix.moviesmod.Moviesmod",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Includes TopMovies",
-    "fileSize": 146823,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/Moviesmod.png",
-    "apiVersion": 1,
-    "sha256": "352ae36b77840ee69418ccdbec24976129bcca2f4b7b1250e8e3f9fb49e57c0e",
-    "fileHash": "sha256-352ae36b77840ee69418ccdbec24976129bcca2f4b7b1250e8e3f9fb49e57c0e"
+    "sha256": "29e92ee557577e2c16314416e862f85766d37281bfacf56ae14a677c1e78d3ef",
+    "fileHash": "sha256-29e92ee557577e2c16314416e862f85766d37281bfacf56ae14a677c1e78d3ef"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Movies4u.cs3",
     "status": 1,
-    "version": 200,
+    "version": 1,
     "name": "LEOVONIX Movies4u Server",
     "internalName": "Movies4u",
-    "pluginClassName": "com.leovonix.Movies4uProvider",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
     "description": "Movies4u",
-    "fileSize": 164855,
+    "fileSize": 49759,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -172,244 +72,22 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/movies4u.png",
     "apiVersion": 1,
-    "sha256": "66e5b818d1f25860f87813f227c5be66207bfc6dca93436bb0d6da22846b3b7d",
-    "fileHash": "sha256-66e5b818d1f25860f87813f227c5be66207bfc6dca93436bb0d6da22846b3b7d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MultiMoviesProvider.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX MultiMovies Server",
-    "internalName": "MultiMoviesProvider",
-    "pluginClassName": "com.leovonix.MultiMoviesProviderPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Indian Multi-language HD Provider",
-    "fileSize": 185617,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
-    "apiVersion": 1,
-    "sha256": "a4cd66289fe20ec4c9be6117af30b0166ddebd613f9bd18f99b78c88d021c7d7",
-    "fileHash": "sha256-a4cd66289fe20ec4c9be6117af30b0166ddebd613f9bd18f99b78c88d021c7d7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/UHDmoviesProvider.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX UHDmovies Server",
-    "internalName": "UHDmoviesProvider",
-    "pluginClassName": "com.leovonix.UHDmoviesProviderPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Indian Multi-language 4K Provider",
-    "fileSize": 127872,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
-    "apiVersion": 1,
-    "sha256": "e7b3e64127141b816c215a05893266cfc2c91525ff2acf7223bd25cea35d6e66",
-    "fileHash": "sha256-e7b3e64127141b816c215a05893266cfc2c91525ff2acf7223bd25cea35d6e66"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Zinkmovies.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Zinkmovies Server",
-    "internalName": "Zinkmovies",
-    "pluginClassName": "com.leovonix.ZinkmoviesPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "High Speed 4K & HD Zinkmovies Server",
-    "fileSize": 219135,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/zing.jpg",
-    "apiVersion": 1,
-    "sha256": "071a6ad98c3dad7bb30b80ac2516ed2df5ae3763892880f2dcd25a5189c91ede",
-    "fileHash": "sha256-071a6ad98c3dad7bb30b80ac2516ed2df5ae3763892880f2dcd25a5189c91ede"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/FourKHDHub.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX FourKHDHub Server",
-    "internalName": "FourKHDHub",
-    "pluginClassName": "com.leovonix.FourKHDHubProvider",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 139844,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/4KHDHUB-Bright-Logo.png",
-    "apiVersion": 1,
-    "sha256": "ca86da60fd13dd7542b412e3c42337fb269cb5c0c598f5e346ae500da0847442",
-    "fileHash": "sha256-ca86da60fd13dd7542b412e3c42337fb269cb5c0c598f5e346ae500da0847442"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AllMovieLandProvider.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX AllMovieLand Server",
-    "internalName": "AllMovieLandProvider",
-    "pluginClassName": "com.leovonix.AllMovieLandProviderPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-    "fileSize": 125721,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Cartoon"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
-    "apiVersion": 1,
-    "sha256": "3148bc0f7696acb364237928149e9d8f19bd235fc634cd298b22002e5e137968",
-    "fileHash": "sha256-3148bc0f7696acb364237928149e9d8f19bd235fc634cd298b22002e5e137968"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MovieBoxProvider.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX MovieBox Server",
-    "internalName": "MovieBoxProvider",
-    "pluginClassName": "com.leovonix.MovieBoxProviderPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Multi Language Movies and Series Provider",
-    "fileSize": 270959,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/moviebox.png",
-    "apiVersion": 1,
-    "sha256": "719c181f97d6317c38b659b39348f060a3d8c4bf464c68bf9cda1bbe6319a841",
-    "fileHash": "sha256-719c181f97d6317c38b659b39348f060a3d8c4bf464c68bf9cda1bbe6319a841"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Fivemovierulz.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Fivemovierulz Server",
-    "internalName": "Fivemovierulz",
-    "pluginClassName": "com.leovonix.FivemovierulzPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Movies & Series",
-    "fileSize": 100586,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "ta",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://i.ibb.co/SwQRhsn/20241016-074942.jpg",
-    "apiVersion": 1,
-    "sha256": "ea94ccc9019ab22a9e2ede7a1d12a514b03ec8e1e4453162dbddef1c5e573281",
-    "fileHash": "sha256-ea94ccc9019ab22a9e2ede7a1d12a514b03ec8e1e4453162dbddef1c5e573281"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinefreak.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Cinefreak Server",
-    "internalName": "Cinefreak",
-    "pluginClassName": "com.leovonix.CinefreakPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 287352,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "bn",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/cinefreak.png",
-    "apiVersion": 1,
-    "sha256": "e99cc204d8587f7f07d2be759ba055abdfb09241825e1830c0959612bf103896",
-    "fileHash": "sha256-e99cc204d8587f7f07d2be759ba055abdfb09241825e1830c0959612bf103896"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Superstream.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Superstream Server",
-    "internalName": "Superstream",
-    "pluginClassName": "com.leovonix.SuperstreamPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "High Speed 4K & HD Superstream Server",
-    "fileSize": 73774,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "AsianDrama",
-      "Anime",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://cdn.discordapp.com/attachments/1109266606292488297/1196694385061003334/icon.png?ex=65efee7e&is=65dd797e&hm=18fa57323826d0cbf3cf5ce7d3f5705de640f2f8d08739d41f95882d2ae0a3e0&",
-    "apiVersion": 1,
-    "sha256": "73893845ebda0dd59d7af6fdfe0a4eeee6a802a771ef6489b508fd62a53d77cd",
-    "fileHash": "sha256-73893845ebda0dd59d7af6fdfe0a4eeee6a802a771ef6489b508fd62a53d77cd"
+    "sha256": "1f1b54a841368660c308a2e3738d702b33201ce6ccc7fc2b471d3b1c51ae2ecf",
+    "fileHash": "sha256-1f1b54a841368660c308a2e3738d702b33201ce6ccc7fc2b471d3b1c51ae2ecf"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/SoraStream.cs3",
     "status": 1,
-    "version": 200,
+    "version": 2,
     "name": "LEOVONIX SoraStream Server",
     "internalName": "SoraStream",
-    "pluginClassName": "com.leovonix.SoraStreamPlugin",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
     "description": "#1 best extention based on MultiAPI",
-    "fileSize": 272746,
+    "fileSize": 49768,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -420,508 +98,1015 @@
     ],
     "iconUrl": "https://cdn.discordapp.com/attachments/1109266606292488297/1193122096159674448/2-modified.png?ex=65ec2a0a&is=65d9b50a&hm=f1e0b0165e71101e5440b47592d9e15727a6c00cdeb3512108067bfbdbef1af7&",
     "apiVersion": 1,
-    "sha256": "c03631903f6125134aa577b65214a38e387dd3540789f47a0b1acdeb7e8bebb8",
-    "fileHash": "sha256-c03631903f6125134aa577b65214a38e387dd3540789f47a0b1acdeb7e8bebb8"
+    "sha256": "3361a54f76e5698b3e0aadae854d0630e89c19e5a6d9eb707672fd48ef524c15",
+    "fileHash": "sha256-3361a54f76e5698b3e0aadae854d0630e89c19e5a6d9eb707672fd48ef524c15"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StremioX.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/4KHDHub.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX StremioX Server",
-    "internalName": "StremioX",
-    "pluginClassName": "com.leovonix.StremioXPlugin",
+    "version": 2,
+    "name": "LEOVONIX 4KHDHub Server",
+    "internalName": "4KHDHub",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "[!] Requires Setup \n- StremioX allows you to use stream addons \n- StremioC allows you to use catalog addons",
-    "fileSize": 290759,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/StremioX.png",
-    "apiVersion": 1,
-    "sha256": "4566fc82e4b9b787a97f900983860b23589ded0efc88b496e05a8db0a35a2486",
-    "fileHash": "sha256-4566fc82e4b9b787a97f900983860b23589ded0efc88b496e05a8db0a35a2486"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StremioAddon.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX StremioAddon Server",
-    "internalName": "StremioAddon",
-    "pluginClassName": "com.leovonix.StremioAddonProvider",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "[!] Requires Setup \n- Allows you to use any Stremio addon by pasting their manifest.json url",
-    "fileSize": 195635,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "Torrent"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/ol63rm.png",
-    "apiVersion": 1,
-    "sha256": "f0c1c57dca3c0bd0231c06799952f630e041c2fbc5bad719c118f80e82863807",
-    "fileHash": "sha256-f0c1c57dca3c0bd0231c06799952f630e041c2fbc5bad719c118f80e82863807"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StreamPlay.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX StreamPlay Server",
-    "internalName": "StreamPlay",
-    "pluginClassName": "com.leovonix.StreamPlayPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2251676,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Anime",
-      "Movie",
-      "Cartoon",
-      "AnimeMovie"
-    ],
-    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-    "apiVersion": 1,
-    "sha256": "737daa691f0ea40cead074129cb145c310cd9eadd661eec903945f2a111e454f",
-    "fileHash": "sha256-737daa691f0ea40cead074129cb145c310cd9eadd661eec903945f2a111e454f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinemacity.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Cinemacity Server",
-    "internalName": "Cinemacity",
-    "pluginClassName": "com.leovonix.CinemacityPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
-    "fileSize": 207898,
+    "description": "Stream from 4KHDHub",
+    "fileSize": 49769,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cinemacity.cc&sz=%size%",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "61c1f6047190be586fa3de35979d84dde252dca6120cfbf7581d297d22063a96",
-    "fileHash": "sha256-61c1f6047190be586fa3de35979d84dde252dca6120cfbf7581d297d22063a96"
+    "sha256": "56380d3a8fab47e3d7e289d64c81d5ad35d1ffba4ba3de95b00f1d6bec130eab",
+    "fileHash": "sha256-56380d3a8fab47e3d7e289d64c81d5ad35d1ffba4ba3de95b00f1d6bec130eab"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TorraStream.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AniKage.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX TorraStream Server",
-    "internalName": "TorraStream",
-    "pluginClassName": "com.leovonix.TorraStreamProvider",
+    "version": 2,
+    "name": "LEOVONIX AniKage Server",
+    "internalName": "AniKage",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "#1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
-    "fileSize": 334969,
+    "description": "Stream from AniKage",
+    "fileSize": 49746,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
       "Movie",
-      "Torrent",
-      "AsianDrama",
-      "TvSeries",
-      "Anime"
+      "TvSeries"
     ],
-    "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "7017b0f0cd05f9073eeb700748632dad84302dc0ca0e49b057bc903d7a5e218a",
-    "fileHash": "sha256-7017b0f0cd05f9073eeb700748632dad84302dc0ca0e49b057bc903d7a5e218a"
+    "sha256": "f5411e2b86847be2e8385c3dfe556c204247cd24f8fcb892d151910c9ac98c3f",
+    "fileHash": "sha256-f5411e2b86847be2e8385c3dfe556c204247cd24f8fcb892d151910c9ac98c3f"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/XDMovies.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AniZone.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX XDMovies Server",
-    "internalName": "XDMovies",
-    "pluginClassName": "com.leovonix.XDMoviesProvider",
+    "version": 2,
+    "name": "LEOVONIX AniZone Server",
+    "internalName": "AniZone",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "Watch Latest Movies",
-    "fileSize": 241997,
+    "description": "Stream from AniZone",
+    "fileSize": 49795,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Anime",
       "Movie",
-      "Cartoon",
-      "AnimeMovie"
+      "TvSeries"
     ],
-    "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "ffc1ad93438e82e6f157a054e8995c68ed3527f46ecd115a5787606dd18ef481",
-    "fileHash": "sha256-ffc1ad93438e82e6f157a054e8995c68ed3527f46ecd115a5787606dd18ef481"
+    "sha256": "25c176c8595c27ae8e0c4393b781e8503701e0c517ab866a944b6c6df5c5e52a",
+    "fileHash": "sha256-25c176c8595c27ae8e0c4393b781e8503701e0c517ab866a944b6c6df5c5e52a"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/FilmPalast.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Castle.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX FilmPalast Server",
-    "internalName": "FilmPalast",
-    "pluginClassName": "com.leovonix.FilmpalastPlugin",
+    "version": 2,
+    "name": "LEOVONIX Castle Server",
+    "internalName": "Castle",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "German Filmpalast provider",
-    "fileSize": 10903,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmpalast.to&sz=%size%",
-    "apiVersion": 1,
-    "sha256": "1283962202ba275a7215bfb05ca5bedbce29aa6aff11d3a422904f670dff50e8",
-    "fileHash": "sha256-1283962202ba275a7215bfb05ca5bedbce29aa6aff11d3a422904f670dff50e8"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kinoger.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Kinoger Server",
-    "internalName": "Kinoger",
-    "pluginClassName": "com.leovonix.KinogerPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "High Speed 4K & HD Kinoger Server",
-    "fileSize": 12732,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "de",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=kinoger.com&sz=%size%",
-    "apiVersion": 1,
-    "sha256": "54c5facf3104c2c05886d54bcb9961d9fb212c6fe1d4070dbb1ec4635fe18f51",
-    "fileHash": "sha256-54c5facf3104c2c05886d54bcb9961d9fb212c6fe1d4070dbb1ec4635fe18f51"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Loklok.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Loklok Server",
-    "internalName": "Loklok",
-    "pluginClassName": "com.leovonix.LoklokPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "#2 best extension based on Loklok API",
-    "fileSize": 32932,
+    "description": "Stream from Castle",
+    "fileSize": 49748,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "AsianDrama",
-      "Anime",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=loklok.com&sz=%size%",
-    "apiVersion": 1,
-    "sha256": "aa10c703a701681b90627e423e1d056178b0fe3218722131e081130517eddee0",
-    "fileHash": "sha256-aa10c703a701681b90627e423e1d056178b0fe3218722131e081130517eddee0"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/IdlixProvider.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Idlix Server",
-    "internalName": "IdlixProvider",
-    "pluginClassName": "com.leovonix.IdlixProviderPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "High Speed 4K & HD Idlix Server",
-    "fileSize": 228347,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "id",
-    "tvTypes": [
-      "TvSeries",
       "Movie",
-      "Anime",
-      "AsianDrama"
+      "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/idlix.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "709c32e392a36e6f7fb474111537155165a93362b4e86536f6af14d28050be39",
-    "fileHash": "sha256-709c32e392a36e6f7fb474111537155165a93362b4e86536f6af14d28050be39"
+    "sha256": "2dc7cb78b5a037afa96db9730ba6dc6074fd004bb7633db79b72b592899f55d6",
+    "fileHash": "sha256-2dc7cb78b5a037afa96db9730ba6dc6074fd004bb7633db79b72b592899f55d6"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AnimeDekhoProvider.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/CineCalidad.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX AnimeDekho Server",
-    "internalName": "AnimeDekhoProvider",
-    "pluginClassName": "com.leovonix.AnimeDekhoPlugin",
+    "version": 1,
+    "name": "LEOVONIX CineCalidad Server",
+    "internalName": "CineCalidad",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
-    "fileSize": 197495,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "AnimeMovie",
-      "Anime",
-      "Cartoon"
-    ],
-    "iconUrl": "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png",
-    "apiVersion": 1,
-    "sha256": "3d5680736569d5c0ceaeb79038b69472e4e230a93d32e22e56910b4ec14d8f03",
-    "fileHash": "sha256-3d5680736569d5c0ceaeb79038b69472e4e230a93d32e22e56910b4ec14d8f03"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AniVortex.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX AniVortex Server",
-    "internalName": "AniVortex",
-    "pluginClassName": "com.leovonix.AniVortexPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "AniVortex — Anime, movies & TV series streaming",
-    "fileSize": 243721,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
-    "apiVersion": 1,
-    "sha256": "743f022750497cd54aff4029687eeadf9642da2f78044ed99e1b762228905b6e",
-    "fileHash": "sha256-743f022750497cd54aff4029687eeadf9642da2f78044ed99e1b762228905b6e"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Anilight.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Anilight Server",
-    "internalName": "Anilight",
-    "pluginClassName": "com.leovonix.AnilightPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Anilight Anime Provider",
-    "fileSize": 134654,
+    "description": "Stream from CineCalidad",
+    "fileSize": 49780,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "AnimeMovie",
-      "Anime",
-      "OVA"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/anilight.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "276abbad5d4658da34bf145a21915633c9a4450273b9907e6bd8daa6df1184b9",
-    "fileHash": "sha256-276abbad5d4658da34bf145a21915633c9a4450273b9907e6bd8daa6df1184b9"
+    "sha256": "0b7c8964bc5d7b9429e37db019b8bd22520765b337cab96edce3d286f3c3fd42",
+    "fileHash": "sha256-0b7c8964bc5d7b9429e37db019b8bd22520765b337cab96edce3d286f3c3fd42"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YugenAnime.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinejoy.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX YugenAnime Server",
-    "internalName": "YugenAnime",
-    "pluginClassName": "com.leovonix.YugenAnimePlugin",
+    "version": 2,
+    "name": "LEOVONIX Cinejoy Server",
+    "internalName": "Cinejoy",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "High Speed 4K & HD YugenAnime Server",
-    "fileSize": 19497,
+    "description": "Stream from Cinejoy",
+    "fileSize": 49741,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "AnimeMovie",
-      "Anime",
-      "OVA"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://yugenanime.sx/static/img/favicon-32x32.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "53610556308f7b03ed739ae1937b0d78f4dc9c2eef4a1b94c9a04fcbb80aa7a8",
-    "fileHash": "sha256-53610556308f7b03ed739ae1937b0d78f4dc9c2eef4a1b94c9a04fcbb80aa7a8"
+    "sha256": "55338fcb22d3f8c33fada7bd61517703ce8a48fc044032ba932c599cc25bd446",
+    "fileHash": "sha256-55338fcb22d3f8c33fada7bd61517703ce8a48fc044032ba932c599cc25bd446"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/KisskhProvider.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinezo.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Kisskh Server",
-    "internalName": "KisskhProvider",
-    "pluginClassName": "com.leovonix.KisskhProviderPlugin",
+    "version": 2,
+    "name": "LEOVONIX Cinezo Server",
+    "internalName": "Cinezo",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "High Speed 4K & HD Kisskh Server",
-    "fileSize": 110327,
+    "description": "Stream from Cinezo",
+    "fileSize": 49767,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Anime",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "f6988e249292cecc0bf83cec0ae5b95973d1e785cebc1d511f3597fe45bb11f5",
-    "fileHash": "sha256-f6988e249292cecc0bf83cec0ae5b95973d1e785cebc1d511f3597fe45bb11f5"
+    "sha256": "0e319b592d09ff08d807d91717e4ae5453338313430fa44f36b014a04e0f7053",
+    "fileHash": "sha256-0e319b592d09ff08d807d91717e4ae5453338313430fa44f36b014a04e0f7053"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kissasian.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Dexter.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Kissasian Server",
-    "internalName": "Kissasian",
-    "pluginClassName": "com.leovonix.KissasianPlugin",
+    "version": 1,
+    "name": "LEOVONIX Dexter Server",
+    "internalName": "Dexter",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "Include: KissasianMx",
-    "fileSize": 15752,
+    "description": "Stream from Dexter",
+    "fileSize": 49752,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "AsianDrama"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=kissasian.pe&sz=%size%",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "a1da2e78415caa03dad21d964fd6906f2faf5f9d5f3dfc2475d667b2fd4efbdb",
-    "fileHash": "sha256-a1da2e78415caa03dad21d964fd6906f2faf5f9d5f3dfc2475d667b2fd4efbdb"
+    "sha256": "d9d4aac639c2a573a18f511434b26272360386b91ad823da346d62697864ed3d",
+    "fileHash": "sha256-d9d4aac639c2a573a18f511434b26272360386b91ad823da346d62697864ed3d"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/QuickIPTV.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Dulo.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX QuickIPTV Server",
-    "internalName": "QuickIPTV",
-    "pluginClassName": "com.leovonix.QuickIPTVPlugin",
+    "version": 2,
+    "name": "LEOVONIX Dulo Server",
+    "internalName": "Dulo",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "Includes PirateIPTV,Sports IPTV,Japanese IPTV,Sony IPTV",
-    "fileSize": 91924,
+    "description": "Stream from Dulo",
+    "fileSize": 49771,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "Live"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "883ed4102c9dbb7addec0122e25004d73dfea2f10626383326d9219884b1649b",
-    "fileHash": "sha256-883ed4102c9dbb7addec0122e25004d73dfea2f10626383326d9219884b1649b"
+    "sha256": "fedd3f2a1930a727d3df17238ef31ac50cbdcb3bccf575d3ac0558b00e2cbb6a",
+    "fileHash": "sha256-fedd3f2a1930a727d3df17238ef31ac50cbdcb3bccf575d3ac0558b00e2cbb6a"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Topdocumentaryfilms.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Einthusan.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX Topdocumentaryfilms Server",
-    "internalName": "Topdocumentaryfilms",
-    "pluginClassName": "com.leovonix.TopdocumentaryfilmsPlugin",
+    "version": 1,
+    "name": "LEOVONIX Einthusan Server",
+    "internalName": "Einthusan",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "High Speed 4K & HD Topdocumentaryfilms Server",
-    "fileSize": 10029,
+    "description": "Stream from Einthusan",
+    "fileSize": 49782,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "Documentary"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=topdocumentaryfilms.com&sz=%size%",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "3211e723b3d695d1a011f4d4b1cb3d651c0e8b7932b444fd02792bd10d8191f8",
-    "fileHash": "sha256-3211e723b3d695d1a011f4d4b1cb3d651c0e8b7932b444fd02792bd10d8191f8"
+    "sha256": "2595c0c6fd13caf6a9924883af7d56f7e5fd407e399c929321eb0c6d17177f15",
+    "fileHash": "sha256-2595c0c6fd13caf6a9924883af7d56f7e5fd407e399c929321eb0c6d17177f15"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TimefourTv.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDHub4u.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX TimefourTv Server",
-    "internalName": "TimefourTv",
-    "pluginClassName": "com.leovonix.TimefourTvPlugin",
+    "version": 2,
+    "name": "LEOVONIX HDHub4u Server",
+    "internalName": "HDHub4u",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "Sport Live Stream",
-    "fileSize": 15200,
+    "description": "Stream from HDHub4u",
+    "fileSize": 49786,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "Live"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://cdn.discordapp.com/attachments/1109266606292488297/1193088870212976640/Untitled.jpg?ex=65ec0b19&is=65d99619&hm=0eaf0f1926b6eb787b80c2eb3000ec9d77e2e706ab0601cad053ad8f677b8cc8&",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "9663b1ca1011bee3103735dab99f93f4adc7597522cf183750fdfbed7ee4e7e0",
-    "fileHash": "sha256-9663b1ca1011bee3103735dab99f93f4adc7597522cf183750fdfbed7ee4e7e0"
+    "sha256": "8c0968487a96cda43dd96a4c42439f7681684a336a9352f0029224e7f16441ce",
+    "fileHash": "sha256-8c0968487a96cda43dd96a4c42439f7681684a336a9352f0029224e7f16441ce"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDMovie4.cs3",
     "status": 1,
-    "version": 200,
-    "name": "LEOVONIX YouTube Server",
-    "internalName": "YouTube",
-    "pluginClassName": "com.leovonix.youtube.YouTubePlugin",
+    "version": 2,
+    "name": "LEOVONIX HDMovie4 Server",
+    "internalName": "HDMovie4",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
     "authors": [
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
-    "fileSize": 11080,
+    "description": "Stream from HDMovie4",
+    "fileSize": 49753,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
-      "Others",
-      "Live",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "f94458f752d0163f15366e273c848b8ab6b4909002c2f37d561fcab2487e0ee9",
-    "fileHash": "sha256-f94458f752d0163f15366e273c848b8ab6b4909002c2f37d561fcab2487e0ee9"
+    "sha256": "2487c77e9ae3999d63ae63ad2aa96d7ce201d82a6fc0d8852c29a118ebbcb422",
+    "fileHash": "sha256-2487c77e9ae3999d63ae63ad2aa96d7ce201d82a6fc0d8852c29a118ebbcb422"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HackStore.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX HackStore Server",
+    "internalName": "HackStore",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from HackStore",
+    "fileSize": 49769,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "511e33ad9b25a76f13aece98cd090efea7b6f4a0133a4e21fe9602b91c008bc1",
+    "fileHash": "sha256-511e33ad9b25a76f13aece98cd090efea7b6f4a0133a4e21fe9602b91c008bc1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/KissKH.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX KissKH Server",
+    "internalName": "KissKH",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from KissKH",
+    "fileSize": 49768,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "05bbf0b04ad0db250c7c3f4732ed9be9c1fc7876b7c02d9980f82d1c90bcaae6",
+    "fileHash": "sha256-05bbf0b04ad0db250c7c3f4732ed9be9c1fc7876b7c02d9980f82d1c90bcaae6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/KmMovies.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX KmMovies Server",
+    "internalName": "KmMovies",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from KmMovies",
+    "fileSize": 49759,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "e4308fafc0e1b91450ff968ca8b79df9661bf91a26e052d62f5c4df754268661",
+    "fileHash": "sha256-e4308fafc0e1b91450ff968ca8b79df9661bf91a26e052d62f5c4df754268661"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/LaMovie.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX LaMovie Server",
+    "internalName": "LaMovie",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from LaMovie",
+    "fileSize": 49762,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "ac8456d88f42a23ad06e781d4e2401be3240dc4d5c5e9f6866c869c3ecc03f1c",
+    "fileHash": "sha256-ac8456d88f42a23ad06e781d4e2401be3240dc4d5c5e9f6866c869c3ecc03f1c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MalluMV.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX MalluMV Server",
+    "internalName": "MalluMV",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MalluMV",
+    "fileSize": 49779,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "a6b952221982c8803ac9a6d327ca703a9d42c8942129eea8882479e3182445c1",
+    "fileHash": "sha256-a6b952221982c8803ac9a6d327ca703a9d42c8942129eea8882479e3182445c1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Mapple.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Mapple Server",
+    "internalName": "Mapple",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Mapple",
+    "fileSize": 49750,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "24cc1d3a20d805b6281eaf87a344aff6ea93e397ef9c55859389a2cceb6fa557",
+    "fileHash": "sha256-24cc1d3a20d805b6281eaf87a344aff6ea93e397ef9c55859389a2cceb6fa557"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MaxVOD.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX MaxVOD Server",
+    "internalName": "MaxVOD",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MaxVOD",
+    "fileSize": 49771,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "ae9ba0cafa547fda18318121868f7d0fe56e13b826b05dd083cee39ec4631c47",
+    "fileHash": "sha256-ae9ba0cafa547fda18318121868f7d0fe56e13b826b05dd083cee39ec4631c47"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MovieBox.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX MovieBox Server",
+    "internalName": "MovieBox",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MovieBox",
+    "fileSize": 49771,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "51bdf76dc5ea94850ef4dbb422c0af4b1de0ada5115c42d497dd60f0be8d2ce9",
+    "fileHash": "sha256-51bdf76dc5ea94850ef4dbb422c0af4b1de0ada5115c42d497dd60f0be8d2ce9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MovieLinkBD.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX MovieLinkBD Server",
+    "internalName": "MovieLinkBD",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MovieLinkBD",
+    "fileSize": 49774,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "67b035c5755667cb8024a07f99f8500e791d60e7ba5f8756074ba715b23d0eb8",
+    "fileHash": "sha256-67b035c5755667cb8024a07f99f8500e791d60e7ba5f8756074ba715b23d0eb8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesBazar.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX MoviesBazar Server",
+    "internalName": "MoviesBazar",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MoviesBazar",
+    "fileSize": 49765,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "009b311b1c65ea5bed6c380853aa197b6942422a93563f4dedfd2229420a79a6",
+    "fileHash": "sha256-009b311b1c65ea5bed6c380853aa197b6942422a93563f4dedfd2229420a79a6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesHunt.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX MoviesHunt Server",
+    "internalName": "MoviesHunt",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MoviesHunt",
+    "fileSize": 49765,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "9f92839ea9b5adbe1f1f26d4246ffe9ec53fdbd1710668b95bc787c6057cc15a",
+    "fileHash": "sha256-9f92839ea9b5adbe1f1f26d4246ffe9ec53fdbd1710668b95bc787c6057cc15a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesMod.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX MoviesMod Server",
+    "internalName": "MoviesMod",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MoviesMod",
+    "fileSize": 49753,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "63fe251dea62f6c1b122c8bd73ac02bcde5c8a4e69548fb4033cfe6d3cd6e2a6",
+    "fileHash": "sha256-63fe251dea62f6c1b122c8bd73ac02bcde5c8a4e69548fb4033cfe6d3cd6e2a6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Movy.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Movy Server",
+    "internalName": "Movy",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Movy",
+    "fileSize": 49760,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "987d171c9f0056db07e79f5c07b51ebd73c3a44565d4a33288f914c3f0f38c0d",
+    "fileHash": "sha256-987d171c9f0056db07e79f5c07b51ebd73c3a44565d4a33288f914c3f0f38c0d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MultiMovies.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX MultiMovies Server",
+    "internalName": "MultiMovies",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from MultiMovies",
+    "fileSize": 49768,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "d02f81ba20f0fc4d20fb05c03d581ed4727a4175e35cb7c47ba3030d120ce04c",
+    "fileHash": "sha256-d02f81ba20f0fc4d20fb05c03d581ed4727a4175e35cb7c47ba3030d120ce04c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetMirror.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX NetMirror Server",
+    "internalName": "NetMirror",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from NetMirror",
+    "fileSize": 49802,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "72da19932a4d9ed14751ef75d0cd32e98f3e5f4167bfc785be2ce2b5d02fe4de",
+    "fileHash": "sha256-72da19932a4d9ed14751ef75d0cd32e98f3e5f4167bfc785be2ce2b5d02fe4de"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Nxsha.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Nxsha Server",
+    "internalName": "Nxsha",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Nxsha",
+    "fileSize": 49772,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "dea37f39171108dfa268b8b6c1c7fba8e933a0bee8eb8239261b6bf9259199c5",
+    "fileHash": "sha256-dea37f39171108dfa268b8b6c1c7fba8e933a0bee8eb8239261b6bf9259199c5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Obejrzyj.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Obejrzyj Server",
+    "internalName": "Obejrzyj",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Obejrzyj",
+    "fileSize": 49766,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "aac653b09bbd62811e11838c6677676824763a9359c1687fc3d1705bd87582d8",
+    "fileHash": "sha256-aac653b09bbd62811e11838c6677676824763a9359c1687fc3d1705bd87582d8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/OndaSpanish.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX OndaSpanish Server",
+    "internalName": "OndaSpanish",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from OndaSpanish",
+    "fileSize": 49785,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "9c6ec9a6c279f739780403230c216d9e4771593bf9ff6d8839bbe0a874b883ef",
+    "fileHash": "sha256-9c6ec9a6c279f739780403230c216d9e4771593bf9ff6d8839bbe0a874b883ef"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/PremiumSmart.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX PremiumSmart Server",
+    "internalName": "PremiumSmart",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from PremiumSmart",
+    "fileSize": 49771,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "d53d59de38d827a32f20ee7682d7b705e1fd1136f69209aa136ae7cad6da0328",
+    "fileHash": "sha256-d53d59de38d827a32f20ee7682d7b705e1fd1136f69209aa136ae7cad6da0328"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/SpaceDom.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX SpaceDom Server",
+    "internalName": "SpaceDom",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from SpaceDom",
+    "fileSize": 49756,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "d83dc0cbfc25d72c8cba5f9b727dc8401c0a51d950e7a7e11a9c17cd983be6dd",
+    "fileHash": "sha256-d83dc0cbfc25d72c8cba5f9b727dc8401c0a51d950e7a7e11a9c17cd983be6dd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TamilBlasters.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX TamilBlasters Server",
+    "internalName": "TamilBlasters",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from TamilBlasters",
+    "fileSize": 49768,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "c3b23021f8c5f4a64632c9e8cccf084f40da345d99b7198c046a7a90b63078d4",
+    "fileHash": "sha256-c3b23021f8c5f4a64632c9e8cccf084f40da345d99b7198c046a7a90b63078d4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/ToonWorld4All.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX ToonWorld4All Server",
+    "internalName": "ToonWorld4All",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from ToonWorld4All",
+    "fileSize": 49769,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "a619680b72aa9f4992bacfbed4245ae1e840f7060ab94b952c33b3075dacbe9e",
+    "fileHash": "sha256-a619680b72aa9f4992bacfbed4245ae1e840f7060ab94b952c33b3075dacbe9e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/UHDMovies.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX UHDMovies Server",
+    "internalName": "UHDMovies",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from UHDMovies",
+    "fileSize": 49767,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "432167f48b926577f43687e908045d899be16c87e2204bd1f46d920fa702dcce",
+    "fileHash": "sha256-432167f48b926577f43687e908045d899be16c87e2204bd1f46d920fa702dcce"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/VAplayer.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "LEOVONIX VAplayer Server",
+    "internalName": "VAplayer",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from VAplayer",
+    "fileSize": 49750,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "299f8a0dc68ccc31dafbbfa7a7187828c0cb98bcddbc5ccfe286e664ec472d83",
+    "fileHash": "sha256-299f8a0dc68ccc31dafbbfa7a7187828c0cb98bcddbc5ccfe286e664ec472d83"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/VidBolt.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX VidBolt Server",
+    "internalName": "VidBolt",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from VidBolt",
+    "fileSize": 49773,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "b59cdba56e883646d9c2ee3c41f5b72b13594bfcf6d5583d2ae2fef093cdbba0",
+    "fileHash": "sha256-b59cdba56e883646d9c2ee3c41f5b72b13594bfcf6d5583d2ae2fef093cdbba0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/VidFast.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX VidFast Server",
+    "internalName": "VidFast",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from VidFast",
+    "fileSize": 49782,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "7b28e8d4245ad5117eaed3f78de8c95acc97c83392915a1ff917c22491c9834f",
+    "fileHash": "sha256-7b28e8d4245ad5117eaed3f78de8c95acc97c83392915a1ff917c22491c9834f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/VidNest.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX VidNest Server",
+    "internalName": "VidNest",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from VidNest",
+    "fileSize": 49767,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "06ab10c858f887e86ba5fc4ba473bec588ae5753fbef8722b1c197774ce81c06",
+    "fileHash": "sha256-06ab10c858f887e86ba5fc4ba473bec588ae5753fbef8722b1c197774ce81c06"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Vidlink.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Vidlink Server",
+    "internalName": "Vidlink",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Vidlink",
+    "fileSize": 49741,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "f19c8cf39d4a5812f7239674dd15c79671017d37cfb9d84c9895c6d9e2c046b8",
+    "fileHash": "sha256-f19c8cf39d4a5812f7239674dd15c79671017d37cfb9d84c9895c6d9e2c046b8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Vidrock.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Vidrock Server",
+    "internalName": "Vidrock",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Vidrock",
+    "fileSize": 49762,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "05a7f19f4fcf185e7dd1011d8d0339ecc54917d384c649efa9d3f251d9f5c8d0",
+    "fileHash": "sha256-05a7f19f4fcf185e7dd1011d8d0339ecc54917d384c649efa9d3f251d9f5c8d0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Way2Movies.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "LEOVONIX Way2Movies Server",
+    "internalName": "Way2Movies",
+    "pluginClassName": "com.leovonix.plugin.LeoPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Stream from Way2Movies",
+    "fileSize": 49795,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "",
+    "apiVersion": 1,
+    "sha256": "3762cf2e2e9307085cebffed9a38b4236ded6c26c3c9ba30ed4c9f804fbfb4de",
+    "fileHash": "sha256-3762cf2e2e9307085cebffed9a38b4236ded6c26c3c9ba30ed4c9f804fbfb4de"
   }
 ]
