@@ -1108,5 +1108,104 @@
     "apiVersion": 1,
     "sha256": "3762cf2e2e9307085cebffed9a38b4236ded6c26c3c9ba30ed4c9f804fbfb4de",
     "fileHash": "sha256-3762cf2e2e9307085cebffed9a38b4236ded6c26c3c9ba30ed4c9f804fbfb4de"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Bollyflix.cs3",
+    "status": 1,
+    "version": 200,
+    "name": "LEOVONIX Bollyflix Server",
+    "internalName": "Bollyflix",
+    "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
+    "fileSize": 24595,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
+    "apiVersion": 1,
+    "sha256": "aae55e5d0e59931bffe9caff8ee73714457e1d530514caa4b1611f133056e6ae",
+    "fileHash": "sha256-aae55e5d0e59931bffe9caff8ee73714457e1d530514caa4b1611f133056e6ae"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/CineStream.cs3",
+    "status": 1,
+    "version": 200,
+    "name": "LEOVONIX CineStream Server",
+    "internalName": "CineStream",
+    "pluginClassName": "com.leovonix.cinestream.CineStreamPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Multi-source Catalog & Embed Resolver (Cinemeta, VidSrc)",
+    "fileSize": 17782,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
+    "apiVersion": 1,
+    "sha256": "421ab1bcf0714f45f1868f0fc885865126731fca04a5e1de2fb1d886a03d9619",
+    "fileHash": "sha256-421ab1bcf0714f45f1868f0fc885865126731fca04a5e1de2fb1d886a03d9619"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
+    "status": 1,
+    "version": 200,
+    "name": "LEOVONIX NetflixMirror Server",
+    "internalName": "NetflixMirror",
+    "pluginClassName": "com.leovonix.netflixmirror.NetflixMirrorPlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "OTT Mirror - Movies & Multi-Season Web Series in HD",
+    "fileSize": 17654,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
+    "apiVersion": 1,
+    "sha256": "d9740ea868a38e89084083007568a8b8820e0d7e8e01a83957c16710a2e63ccc",
+    "fileHash": "sha256-d9740ea868a38e89084083007568a8b8820e0d7e8e01a83957c16710a2e63ccc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
+    "status": 1,
+    "version": 200,
+    "name": "LEOVONIX YouTube Server",
+    "internalName": "YouTube",
+    "pluginClassName": "com.leovonix.youtube.YouTubePlugin",
+    "authors": [
+      "LEOVONIX",
+      "Devanshu (@Dara_OG)"
+    ],
+    "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
+    "fileSize": 11080,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
+    "language": "en",
+    "tvTypes": [
+      "Others",
+      "Live",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
+    "apiVersion": 1,
+    "sha256": "274faff0c5fa97e52177615859f8a25ba5669487c9583b31b4d81d37042cb0ae",
+    "fileHash": "sha256-274faff0c5fa97e52177615859f8a25ba5669487c9583b31b4d81d37042cb0ae"
   }
 ]
