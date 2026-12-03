@@ -96,8 +96,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "aa2aeb593a45d5eda94124524fe02d6af79fdeb8047bf82dd3b75f143ac64d53",
-    "fileHash": "sha256-aa2aeb593a45d5eda94124524fe02d6af79fdeb8047bf82dd3b75f143ac64d53"
+    "sha256": "9672cd6d8190b815def5e6659f10696b41d793691c99c72646941b41c29a5c26",
+    "fileHash": "sha256-9672cd6d8190b815def5e6659f10696b41d793691c99c72646941b41c29a5c26"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -1772,8 +1772,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
     "apiVersion": 1,
-    "sha256": "0920d5cf962f9683330502087d24558535e015bf8fd724373902ebe1b2005f4c",
-    "fileHash": "sha256-0920d5cf962f9683330502087d24558535e015bf8fd724373902ebe1b2005f4c"
+    "sha256": "4204f3afdf89b143a1451ccb138026469c53c7463c766453b0b8768c64e02b65",
+    "fileHash": "sha256-4204f3afdf89b143a1451ccb138026469c53c7463c766453b0b8768c64e02b65"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
@@ -1796,8 +1796,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
     "apiVersion": 1,
-    "sha256": "9fa4d7e5c2afde22266f65b81498c321934518e0ae437becc3e08f95c38e64d5",
-    "fileHash": "sha256-9fa4d7e5c2afde22266f65b81498c321934518e0ae437becc3e08f95c38e64d5"
+    "sha256": "34dc38b72d7fd84f1f84293c3ad96f080cde3feb7d48e6a879a27094312feaaa",
+    "fileHash": "sha256-34dc38b72d7fd84f1f84293c3ad96f080cde3feb7d48e6a879a27094312feaaa"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
@@ -1821,7 +1821,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "e3dbec212ef6e531499770903780ad67f3f33aad876cfefacdc75d702f990e75",
-    "fileHash": "sha256-e3dbec212ef6e531499770903780ad67f3f33aad876cfefacdc75d702f990e75"
+    "sha256": "c049f7a2718db6414a088dceb38a0c588f449683a81d26a24ff620414355b7bf",
+    "fileHash": "sha256-c049f7a2718db6414a088dceb38a0c588f449683a81d26a24ff620414355b7bf"
   }
 ]
