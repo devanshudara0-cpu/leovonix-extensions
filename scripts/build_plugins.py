@@ -37,18 +37,6 @@ PROVIDER_SPECS = [
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     },
     {
-        "folder": "NetflixMirror",
-        "buildName": "NetflixMirror",
-        "internalName": "NetflixMirror",
-        "displayName": "LEOVONIX NetflixMirror Server",
-        "pluginClassName": "com.leovonix.netflixmirror.NetflixMirrorPlugin",
-        "version": 200,
-        "description": "OTT Mirror - Movies & Multi-Season Web Series in HD",
-        "language": "en",
-        "tvTypes": ["Movie", "TvSeries"],
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
-    },
-    {
         "folder": "YouTube",
         "buildName": "YouTube",
         "internalName": "YouTube",
@@ -59,18 +47,6 @@ PROVIDER_SPECS = [
         "language": "en",
         "tvTypes": ["Others", "Live", "Movie"],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
-    },
-    {
-        "folder": "CineStream",
-        "buildName": "CineStream",
-        "internalName": "CineStream",
-        "displayName": "LEOVONIX CineStream Server",
-        "pluginClassName": "com.leovonix.cinestream.CineStreamPlugin",
-        "version": 200,
-        "description": "Multi-source Catalog & Embed Resolver (Cinemeta, VidSrc)",
-        "language": "en",
-        "tvTypes": ["Movie", "TvSeries", "Anime"],
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
     },
 ]
 
