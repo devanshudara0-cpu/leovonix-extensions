@@ -96,8 +96,8 @@
     ],
     "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "9b33f19a3b56c413602230c8cdb3ecf61d683134a9c4b92526ca27454f037fd9",
-    "fileHash": "sha256-9b33f19a3b56c413602230c8cdb3ecf61d683134a9c4b92526ca27454f037fd9"
+    "sha256": "f79ad0a787db6b30df1b47fcfa200d04b342780a4e4301e9cfabc162945c5af0",
+    "fileHash": "sha256-f79ad0a787db6b30df1b47fcfa200d04b342780a4e4301e9cfabc162945c5af0"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -747,7 +747,7 @@
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "#1 Best Extension \u2013 MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
+    "description": "#1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
     "fileSize": 334934,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
@@ -1146,7 +1146,7 @@
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "AniVortex \u2014 Anime, movies & TV series streaming",
+    "description": "AniVortex — Anime, movies & TV series streaming",
     "fileSize": 243679,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
@@ -1767,7 +1767,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "6cdf58ebb7462401ab7a07b93fdc5606bf8b0ee0b9e49ee8391284cb1ffff581",
-    "fileHash": "sha256-6cdf58ebb7462401ab7a07b93fdc5606bf8b0ee0b9e49ee8391284cb1ffff581"
+    "sha256": "45d2c1519ea1c5c196d48134f648c2fd1b975fde8e8c15ccf2953f079a0a39e7",
+    "fileHash": "sha256-45d2c1519ea1c5c196d48134f648c2fd1b975fde8e8c15ccf2953f079a0a39e7"
   }
 ]
