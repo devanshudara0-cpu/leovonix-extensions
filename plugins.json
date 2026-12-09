@@ -20,8 +20,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
     "apiVersion": 1,
-    "sha256": "f7ec1d6978a449aa31bacc38c7fc4f41162581b78a682f1967b3b52af0ebda02",
-    "fileHash": "sha256-f7ec1d6978a449aa31bacc38c7fc4f41162581b78a682f1967b3b52af0ebda02"
+    "sha256": "6015c8b35b682a6b1ab69afe22ac4ab56c168983b182407e4bec14f8b67b0931",
+    "fileHash": "sha256-6015c8b35b682a6b1ab69afe22ac4ab56c168983b182407e4bec14f8b67b0931"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Desicinemas.cs3",
@@ -81,7 +81,7 @@
       "Phisher98"
     ],
     "description": "Hdmovie2",
-    "fileSize": 224797,
+    "fileSize": 224799,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -90,8 +90,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hdmovie2.png",
     "apiVersion": 1,
-    "sha256": "0e2f274a8e016fa319cc4684fd5d8aecede397913dcf0f6e1e76df92ed025438",
-    "fileHash": "sha256-0e2f274a8e016fa319cc4684fd5d8aecede397913dcf0f6e1e76df92ed025438"
+    "sha256": "45ed7346f51b15535adbf532754f78c9fd49b5334378befefeb4acfc356c73c4",
+    "fileHash": "sha256-45ed7346f51b15535adbf532754f78c9fd49b5334378befefeb4acfc356c73c4"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Hindmoviez.cs3",
@@ -283,7 +283,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
     "apiVersion": 1,
-    "sha256": "136e2dfaf91cd2565b57f6ca5cbc43c6c4453da17f9ecefb5b5ce5f87b4271d7",
-    "fileHash": "sha256-136e2dfaf91cd2565b57f6ca5cbc43c6c4453da17f9ecefb5b5ce5f87b4271d7"
+    "sha256": "1754f22b04c670cd7e33310c4a4bea97af3257ccebc0917745dc664f40e5ef07",
+    "fileHash": "sha256-1754f22b04c670cd7e33310c4a4bea97af3257ccebc0917745dc664f40e5ef07"
   }
 ]
