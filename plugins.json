@@ -152,30 +152,6 @@
     "fileHash": "sha256-47874527e97401ec3db30cfb04f11d53e452c4251b1cf5067aab1ee63bbeefa3"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/FilmPalast.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX FilmPalast Server",
-    "internalName": "FilmPalast",
-    "pluginClassName": "com.leovonix.FilmpalastPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Stream from FilmPalast",
-    "fileSize": 10903,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "",
-    "apiVersion": 1,
-    "sha256": "1283962202ba275a7215bfb05ca5bedbce29aa6aff11d3a422904f670dff50e8",
-    "fileHash": "sha256-1283962202ba275a7215bfb05ca5bedbce29aa6aff11d3a422904f670dff50e8"
-  },
-  {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDhub4u.cs3",
     "status": 1,
     "version": 200,
@@ -270,29 +246,5 @@
     "apiVersion": 1,
     "sha256": "4c7f676737fd10640c2c17dc5809e189df8badee086b1dd29fe6c404dd7c0e43",
     "fileHash": "sha256-4c7f676737fd10640c2c17dc5809e189df8badee086b1dd29fe6c404dd7c0e43"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StreamPlay.cs3",
-    "status": 1,
-    "version": 200,
-    "name": "LEOVONIX StreamPlay Server",
-    "internalName": "StreamPlay",
-    "pluginClassName": "com.leovonix.StreamPlayPlugin",
-    "authors": [
-      "LEOVONIX",
-      "Devanshu (@Dara_OG)"
-    ],
-    "description": "Stream from StreamPlay",
-    "fileSize": 2251580,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "",
-    "apiVersion": 1,
-    "sha256": "b8061ce9c1770110ab79c0547c82b5de16c2d4d449552c2e13b762653c6d93bc",
-    "fileHash": "sha256-b8061ce9c1770110ab79c0547c82b5de16c2d4d449552c2e13b762653c6d93bc"
   }
 ]
