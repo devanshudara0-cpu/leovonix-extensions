@@ -2,8 +2,8 @@ package com.leovonix.extensions.cinestream.settings
 
 import android.content.Context
 import android.net.Uri
-import com.lagradost.cloudstream3.CloudStreamApp.Companion.getKey
-import com.lagradost.cloudstream3.CloudStreamApp.Companion.setKey
+import com.leovonix.core.LeoApp.Companion.getKey
+import com.leovonix.core.LeoApp.Companion.setKey
 import com.leovonix.extensions.cinestream.ProviderRegistry
 
 object Settings {

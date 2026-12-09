@@ -98,9 +98,9 @@ internal object SettingsDialog {
                         key == Settings.WYZIE_SUBS_KEY    && value is String -> Settings.saveWyzieSubsKey(value)
                         key == Settings.GRAMCINEMA_TOKEN_KEY && value == null   -> Settings.clearGramCinemaToken()
                         key == Settings.GRAMCINEMA_TOKEN_KEY && value is String -> Settings.saveGramCinemaToken(value)
-                        value is Boolean                                     -> com.lagradost.cloudstream3.CloudStreamApp.setKey(key, value)
-                        value is Int                                         -> com.lagradost.cloudstream3.CloudStreamApp.setKey(key, value)
-                        value == null                                        -> com.lagradost.cloudstream3.CloudStreamApp.setKey(key, null as String?)
+                        value is Boolean                                     -> com.leovonix.core.LeoApp.setKey(key, value)
+                        value is Int                                         -> com.leovonix.core.LeoApp.setKey(key, value)
+                        value == null                                        -> com.leovonix.core.LeoApp.setKey(key, null as String?)
                     }
                 }
                 commitAddons(); commitOrder()
@@ -187,7 +187,7 @@ internal object SettingsDialog {
     ): View {
         val theme   = SettingsTheme
         val checked = pending[databaseKey] as? Boolean
-            ?: com.lagradost.cloudstream3.CloudStreamApp.getKey<Boolean>(databaseKey) ?: defaultState
+            ?: com.leovonix.core.LeoApp.getKey<Boolean>(databaseKey) ?: defaultState
 
         val sw = SettingsWidgets.styledSwitch(context, checked)
 

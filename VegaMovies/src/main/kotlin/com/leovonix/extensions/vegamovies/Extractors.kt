@@ -1,9 +1,9 @@
 package com.leovonix.extensions.vegamovies
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 import java.net.URI
-import com.lagradost.api.Log
+import com.leovonix.api.Log
 
 suspend fun resolveFinalUrl(startUrl: String): String? {
     var currentUrl = startUrl

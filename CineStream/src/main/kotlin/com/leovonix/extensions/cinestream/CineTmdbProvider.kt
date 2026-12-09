@@ -1,13 +1,13 @@
 package com.leovonix.extensions.cinestream
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
-import com.lagradost.api.Log
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
+import com.leovonix.api.Log
 import com.fasterxml.jackson.annotation.JsonProperty
-import com.lagradost.cloudstream3.utils.AppUtils.toJson
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
-import com.lagradost.cloudstream3.LoadResponse.Companion.addImdbId
-import com.lagradost.cloudstream3.LoadResponse.Companion.addTrailer
+import com.leovonix.core.utils.AppUtils.toJson
+import com.leovonix.core.utils.AppUtils.parseJson
+import com.leovonix.core.LoadResponse.Companion.addImdbId
+import com.leovonix.core.LoadResponse.Companion.addTrailer
 import com.leovonix.extensions.cinestream.CineStreamExtractors.invokeAllSources
 
 class CineTmdbProvider: MainAPI() {

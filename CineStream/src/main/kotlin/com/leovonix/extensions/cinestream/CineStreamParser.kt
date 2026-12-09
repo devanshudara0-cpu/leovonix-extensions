@@ -1,7 +1,7 @@
 package com.leovonix.extensions.cinestream
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 import com.fasterxml.jackson.annotation.JsonProperty
 import kotlinx.serialization.Serializable
 

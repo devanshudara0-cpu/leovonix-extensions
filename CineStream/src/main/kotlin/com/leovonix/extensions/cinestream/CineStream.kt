@@ -1,13 +1,13 @@
 package com.leovonix.extensions.cinestream
 
 import android.content.Context
-import com.lagradost.cloudstream3.CloudStreamApp.Companion.getKey
-import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
-import com.lagradost.cloudstream3.plugins.Plugin
+import com.leovonix.core.LeoApp.Companion.getKey
+import com.leovonix.core.plugins.LeoPlugin
+import com.leovonix.core.plugins.Plugin
 import com.leovonix.extensions.cinestream.settings.Settings
 import kotlinx.coroutines.runBlocking
 
-@CloudstreamPlugin
+@LeoPlugin
 open class CineStream: Plugin() {
     override fun load(context: Context) {
 

@@ -1,13 +1,13 @@
 package com.leovonix.extensions.cinestream
 
 // Cloudstream & NiceHttp
-import com.lagradost.api.Log
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.APIHolder.unixTimeMS
-import com.lagradost.cloudstream3.utils.*
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
-import com.lagradost.cloudstream3.utils.AppUtils.toJson
-import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson
+import com.leovonix.api.Log
+import com.leovonix.core.*
+import com.leovonix.core.APIHolder.unixTimeMS
+import com.leovonix.core.utils.*
+import com.leovonix.core.utils.AppUtils.parseJson
+import com.leovonix.core.utils.AppUtils.toJson
+import com.leovonix.core.utils.AppUtils.tryParseJson
 
 // Coroutines
 import kotlinx.coroutines.async

@@ -1,20 +1,20 @@
 package com.leovonix.extensions.cinestream
 
 // Cloudstream Core, Network, Utils, & Logging
-import com.lagradost.api.Log
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.network.WebViewResolver
-import com.lagradost.cloudstream3.utils.*
-import com.lagradost.cloudstream3.utils.getAndUnpack
-import com.lagradost.cloudstream3.utils.M3u8Helper.Companion.generateM3u8
-import com.lagradost.cloudstream3.utils.AppUtils.toJson
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
+import com.leovonix.api.Log
+import com.leovonix.core.*
+import com.leovonix.core.network.WebViewResolver
+import com.leovonix.core.utils.*
+import com.leovonix.core.utils.getAndUnpack
+import com.leovonix.core.utils.M3u8Helper.Companion.generateM3u8
+import com.leovonix.core.utils.AppUtils.toJson
+import com.leovonix.core.utils.AppUtils.parseJson
 
-import com.lagradost.cloudstream3.extractors.VidHidePro
-import com.lagradost.cloudstream3.extractors.GDMirrorbot
-import com.lagradost.cloudstream3.extractors.DoodLaExtractor
-import com.lagradost.cloudstream3.extractors.VidStack
-import com.lagradost.cloudstream3.extractors.ByseSX
+import com.leovonix.core.extractors.VidHidePro
+import com.leovonix.core.extractors.GDMirrorbot
+import com.leovonix.core.extractors.DoodLaExtractor
+import com.leovonix.core.extractors.VidStack
+import com.leovonix.core.extractors.ByseSX
 
 import okhttp3.RequestBody.Companion.toRequestBody
 import okhttp3.MediaType.Companion.toMediaType

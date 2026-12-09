@@ -1,21 +1,21 @@
 package com.leovonix.extensions.moviesmod
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.network.CloudflareKiller
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.network.CloudflareKiller
+import com.leovonix.core.utils.*
 import org.jsoup.nodes.Element
 import org.jsoup.select.Elements
-import com.lagradost.cloudstream3.base64Decode
-import com.lagradost.cloudstream3.LoadResponse.Companion.addImdbUrl
-import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
-import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
+import com.leovonix.core.base64Decode
+import com.leovonix.core.LoadResponse.Companion.addImdbUrl
+import com.leovonix.core.LoadResponse.Companion.addActors
+import com.leovonix.core.utils.AppUtils.tryParseJson
+import com.leovonix.core.utils.AppUtils.parseJson
 import kotlinx.coroutines.runBlocking
 import org.json.JSONObject
 import kotlinx.coroutines.async
 import kotlinx.coroutines.supervisorScope
 import java.util.concurrent.ConcurrentHashMap
-import com.lagradost.api.Log
+import com.leovonix.api.Log
 
 open class MoviesmodProvider : MainAPI() {
     override var mainUrl = "https://moviesleech.rest"

@@ -1,10 +1,10 @@
 package com.leovonix.extensions.bollyflix
 
-import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
-import com.lagradost.cloudstream3.plugins.Plugin
+import com.leovonix.core.plugins.LeoPlugin
+import com.leovonix.core.plugins.Plugin
 import android.content.Context
 
-@CloudstreamPlugin
+@LeoPlugin
 class Bollyflix: Plugin() {
     override fun load(context: Context) {
         // All providers should be added in this manner. Please don't edit the providers list directly.

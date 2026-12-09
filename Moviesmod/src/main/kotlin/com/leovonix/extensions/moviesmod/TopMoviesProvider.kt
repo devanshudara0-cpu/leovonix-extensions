@@ -1,7 +1,7 @@
 package com.leovonix.extensions.moviesmod
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 import org.jsoup.nodes.Element
 import org.jsoup.select.Elements
 import kotlinx.coroutines.runBlocking

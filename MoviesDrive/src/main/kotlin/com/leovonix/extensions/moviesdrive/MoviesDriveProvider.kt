@@ -1,18 +1,18 @@
 package com.leovonix.extensions.moviesdrive
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 import org.jsoup.nodes.Element
 import org.jsoup.select.Elements
-import com.lagradost.cloudstream3.LoadResponse.Companion.addImdbUrl
-import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
-import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson
+import com.leovonix.core.LoadResponse.Companion.addImdbUrl
+import com.leovonix.core.LoadResponse.Companion.addActors
+import com.leovonix.core.utils.AppUtils.parseJson
+import com.leovonix.core.utils.AppUtils.tryParseJson
 import com.fasterxml.jackson.annotation.JsonProperty
 import kotlinx.coroutines.runBlocking
 import org.json.JSONObject
 
-// import com.lagradost.cloudstream3.network.CloudflareKiller
+// import com.leovonix.core.network.CloudflareKiller
 
 class MoviesDriveProvider : MainAPI() { // all providers must be an instance of MainAPI
     override var mainUrl = "https://moviesdrive.forum"

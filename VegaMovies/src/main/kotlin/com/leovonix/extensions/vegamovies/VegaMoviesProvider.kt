@@ -1,14 +1,14 @@
 package com.leovonix.extensions.vegamovies
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 import org.jsoup.nodes.Element
 import org.jsoup.select.Elements
-import com.lagradost.cloudstream3.LoadResponse.Companion.addImdbUrl
-import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
-import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson
-import com.lagradost.api.Log
+import com.leovonix.core.LoadResponse.Companion.addImdbUrl
+import com.leovonix.core.LoadResponse.Companion.addActors
+import com.leovonix.core.utils.AppUtils.parseJson
+import com.leovonix.core.utils.AppUtils.tryParseJson
+import com.leovonix.api.Log
 import kotlinx.coroutines.runBlocking
 import org.json.JSONObject
 import java.net.URI

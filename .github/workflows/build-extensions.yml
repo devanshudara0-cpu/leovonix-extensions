@@ -29,13 +29,22 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Install kotlinc & resolve compile dependencies
+      - name: Install kotlinc, baksmali, smali & resolve compile dependencies
         run: |
           mkdir -p .build-tools
           curl -fsSL -o .build-tools/kotlinc.zip https://github.com/JetBrains/kotlin/releases/download/v2.3.0/kotlin-compiler-2.3.0.zip
           unzip -q .build-tools/kotlinc.zip -d .build-tools
           curl -fsSL -o .build-tools/jsoup.jar https://repo1.maven.org/maven2/org/jsoup/jsoup/1.22.1/jsoup-1.22.1.jar
           curl -fsSL -o .build-tools/coroutines-core-jvm.jar https://repo1.maven.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.10.2/kotlinx-coroutines-core-jvm-1.10.2.jar
+          curl -fsSL -o .build-tools/baksmali.jar https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.2.jar
+          curl -fsSL -o .build-tools/smali.jar https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.2.jar
+
+      - name: Migrate prebuilt .cs3 DEX packages to com.leovonix.core
+        run: |
+          python3 scripts/remap_dex_packages.py \
+            --builds-dir builds \
+            --baksmali-jar "$PWD/.build-tools/baksmali.jar" \
+            --smali-jar "$PWD/.build-tools/smali.jar"
 
       - name: Compile provider sources to .cs3 and regenerate plugins.json
         run: |
@@ -74,8 +83,13 @@ jobs:
               assert item.get("pluginClassName")
               with zipfile.ZipFile(path) as z:
                   assert "manifest.json" in z.namelist()
-                  assert "classes.dex" in z.namelist()
-          print(f"Verified all {len(entries)} .cs3 archives and SHA-256 entries in plugins.json.")
+                  dex_names = [n for n in z.namelist() if n.startswith("classes") and n.endswith(".dex")]
+                  assert dex_names, f"No classes.dex in {fname}"
+                  for dn in dex_names:
+                      dex_bytes = z.read(dn)
+                      assert b"Lcom/lagradost/cloudstream3/" not in dex_bytes, f"Unmigrated descriptor in {fname}/{dn}"
+                      assert b"Lcom/lagradost/api/" not in dex_bytes, f"Unmigrated api descriptor in {fname}/{dn}"
+          print(f"Verified all {len(entries)} native LEOVONIX .cs3 archives and SHA-256 entries in plugins.json.")
           PY
 
       - name: Commit & push updated artifacts

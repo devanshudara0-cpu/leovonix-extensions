@@ -1,7 +1,7 @@
 package com.leovonix.extensions.cinestream
 
 import android.util.Log
-import com.lagradost.cloudstream3.app
+import com.leovonix.core.app
 import org.json.JSONObject
 
 // ── 1. Static APIs ──────────────────────────────────────────

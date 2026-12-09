@@ -1,9 +1,9 @@
 package com.leovonix.extensions.bollyflix
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 import java.net.URI
-import com.lagradost.api.Log
+import com.leovonix.api.Log
 
 fun getBaseUrl(url: String): String {
     try {

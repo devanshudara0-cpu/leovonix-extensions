@@ -1,18 +1,18 @@
 package com.leovonix.extensions.cinestream
 
 // Cloudstream Core, Utils, & Logging
-import com.lagradost.api.Log
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.api.Log
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 
 // Cloudstream Static Helpers (AppUtils & LoadResponse)
-import com.lagradost.cloudstream3.LoadResponse.Companion.addAniListId
-import com.lagradost.cloudstream3.LoadResponse.Companion.addImdbId
-import com.lagradost.cloudstream3.LoadResponse.Companion.addMalId
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
-import com.lagradost.cloudstream3.utils.AppUtils.toJson
-import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson
-import com.lagradost.cloudstream3.CloudStreamApp.Companion.getKey
+import com.leovonix.core.LoadResponse.Companion.addAniListId
+import com.leovonix.core.LoadResponse.Companion.addImdbId
+import com.leovonix.core.LoadResponse.Companion.addMalId
+import com.leovonix.core.utils.AppUtils.parseJson
+import com.leovonix.core.utils.AppUtils.toJson
+import com.leovonix.core.utils.AppUtils.tryParseJson
+import com.leovonix.core.LeoApp.Companion.getKey
 
 // Coroutines
 import kotlinx.coroutines.Dispatchers

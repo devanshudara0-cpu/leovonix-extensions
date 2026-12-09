@@ -1,7 +1,7 @@
 package com.leovonix.extensions.cinestream
 
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 
 /** * Defines a provider and its execution logic for Standard, Anime, and MALSync data.
  * The `CineStreamExtractors.` receiver allows direct access to internal scraping functions.

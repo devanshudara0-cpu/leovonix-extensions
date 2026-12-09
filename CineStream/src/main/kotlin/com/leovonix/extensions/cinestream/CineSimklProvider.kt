@@ -2,24 +2,24 @@ package com.leovonix.extensions.cinestream
 
 
 // Cloudstream Core & Utils
-import com.lagradost.cloudstream3.*
-import com.lagradost.cloudstream3.utils.*
+import com.leovonix.core.*
+import com.leovonix.core.utils.*
 
 // Cloudstream Helpers
-import com.lagradost.cloudstream3.CommonActivity.activity
-import com.lagradost.cloudstream3.LoadResponse.Companion.addAniListId
-import com.lagradost.cloudstream3.LoadResponse.Companion.addMalId
-import com.lagradost.cloudstream3.LoadResponse.Companion.addSimklId
-import com.lagradost.cloudstream3.LoadResponse.Companion.addTrailer
-import com.lagradost.cloudstream3.utils.AppUtils.parseJson
-import com.lagradost.cloudstream3.utils.AppUtils.toJson
-import com.lagradost.cloudstream3.utils.AppUtils.tryParseJson
-import com.lagradost.api.Log
+import com.leovonix.core.CommonActivity.activity
+import com.leovonix.core.LoadResponse.Companion.addAniListId
+import com.leovonix.core.LoadResponse.Companion.addMalId
+import com.leovonix.core.LoadResponse.Companion.addSimklId
+import com.leovonix.core.LoadResponse.Companion.addTrailer
+import com.leovonix.core.utils.AppUtils.parseJson
+import com.leovonix.core.utils.AppUtils.toJson
+import com.leovonix.core.utils.AppUtils.tryParseJson
+import com.leovonix.api.Log
 
 // Cloudstream Sync Providers
-import com.lagradost.cloudstream3.syncproviders.AccountManager
-import com.lagradost.cloudstream3.syncproviders.SyncIdName
-import com.lagradost.cloudstream3.syncproviders.SyncRepo
+import com.leovonix.core.syncproviders.AccountManager
+import com.leovonix.core.syncproviders.SyncIdName
+import com.leovonix.core.syncproviders.SyncRepo
 
 // Coroutines
 import kotlinx.coroutines.async
@@ -50,7 +50,7 @@ class CineSimklProvider: MainAPI() {
     private val apiUrl = "https://api.simkl.com"
     private val simklDataAPI = "https://data.simkl.in"
     private final val mediaLimit = 10
-    private val auth = com.lagradost.cloudstream3.BuildConfig.SIMKL_CLIENT_ID
+    private val auth = com.leovonix.core.BuildConfig.SIMKL_CLIENT_ID
     private val auth2 = BuildConfig.SIMKL_API
     private val headers = mapOf("Content-Type" to "application/json")
     private val repo = SyncRepo(AccountManager.simklApi)
