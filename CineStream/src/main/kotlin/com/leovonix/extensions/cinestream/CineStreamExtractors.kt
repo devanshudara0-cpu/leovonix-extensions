@@ -1,6 +1,6 @@
 package com.leovonix.extensions.cinestream
 
-// Cloudstream Core & Utils
+// LEOVONIX Core & Utils
 import com.leovonix.core.*
 import com.leovonix.core.mvvm.safeApiCall
 import com.leovonix.core.network.CloudflareKiller

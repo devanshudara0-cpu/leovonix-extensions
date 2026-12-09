@@ -1,6 +1,6 @@
 package com.leovonix.extensions.cinestream
 
-// Cloudstream & NiceHttp
+// LEOVONIX & NiceHttp
 import com.leovonix.api.Log
 import com.leovonix.core.*
 import com.leovonix.core.APIHolder.unixTimeMS

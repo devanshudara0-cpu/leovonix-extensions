@@ -1,11 +1,11 @@
 package com.leovonix.extensions.cinestream
 
 
-// Cloudstream Core & Utils
+// LEOVONIX Core & Utils
 import com.leovonix.core.*
 import com.leovonix.core.utils.*
 
-// Cloudstream Helpers
+// LEOVONIX Helpers
 import com.leovonix.core.CommonActivity.activity
 import com.leovonix.core.LoadResponse.Companion.addAniListId
 import com.leovonix.core.LoadResponse.Companion.addMalId
@@ -16,7 +16,7 @@ import com.leovonix.core.utils.AppUtils.toJson
 import com.leovonix.core.utils.AppUtils.tryParseJson
 import com.leovonix.api.Log
 
-// Cloudstream Sync Providers
+// LEOVONIX Sync Providers
 import com.leovonix.core.syncproviders.AccountManager
 import com.leovonix.core.syncproviders.SyncIdName
 import com.leovonix.core.syncproviders.SyncRepo

@@ -1,11 +1,11 @@
 package com.leovonix.extensions.cinestream
 
-// Cloudstream Core, Utils, & Logging
+// LEOVONIX Core, Utils, & Logging
 import com.leovonix.api.Log
 import com.leovonix.core.*
 import com.leovonix.core.utils.*
 
-// Cloudstream Static Helpers (AppUtils & LoadResponse)
+// LEOVONIX Static Helpers (AppUtils & LoadResponse)
 import com.leovonix.core.LoadResponse.Companion.addAniListId
 import com.leovonix.core.LoadResponse.Companion.addImdbId
 import com.leovonix.core.LoadResponse.Companion.addMalId

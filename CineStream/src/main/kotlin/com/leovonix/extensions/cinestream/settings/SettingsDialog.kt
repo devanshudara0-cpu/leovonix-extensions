@@ -899,8 +899,8 @@ internal object SettingsDialog {
         val CREDIT_BORDER = Color.parseColor("#1A3040")
 
         val contributors = listOf(
-            Triple("phisher98",     "For multi-source plugin inspiration", "github.com/phisher98"),
-            Triple("yogesh-hacker", "For providing reference",             "github.com/yogesh-hacker"),
+            Triple("LEOVONIX Core",      "Multi-source catalog engine",  "t.me/LEOVONIX"),
+            Triple("LEOVONIX Community", "Extension feedback & testing", "github.com/devanshudara0-cpu/LEOVONIX-Next"),
         )
 
         val card = SettingsWidgets.cardContainer(context)
@@ -1084,7 +1084,7 @@ internal object SettingsDialog {
     private fun showRestartWarning(context: Context, onSave: () -> Unit) {
         AlertDialog.Builder(context)
             .setTitle("Restart Required ⚠️")
-            .setMessage("You've changed your Active Catalogs.\n\nPlease fully close and reopen Cloudstream for providers to update.")
+            .setMessage("You've changed your Active Catalogs.\n\nPlease fully close and reopen LEOVONIX for providers to update.")
             .setPositiveButton("Got it") { _, _ -> onSave() }
             .setCancelable(false).show()
     }

@@ -34,7 +34,7 @@ PROVIDER_SPECS = [
         "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
         "language": "hi",
         "tvTypes": ["Movie", "TvSeries", "Anime"],
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
+        "iconUrl": "",
     },
     {
         "folder": "YouTube",
@@ -46,7 +46,7 @@ PROVIDER_SPECS = [
         "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
         "language": "en",
         "tvTypes": ["Others", "Live", "Movie"],
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
+        "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/YouTube.png",
     },
 ]
 

@@ -20,7 +20,7 @@
       "AsianDrama",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/VegaMovies.jpg",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/VegaMovies.jpg",
     "apiVersion": 1,
     "sha256": "5d6822842de98b89826f8464ca1d4eb6dd9762d7d16b8a6dfb136779ff798047",
     "fileHash": "sha256-5d6822842de98b89826f8464ca1d4eb6dd9762d7d16b8a6dfb136779ff798047"
@@ -45,7 +45,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/HDHUB.png",
     "apiVersion": 1,
     "sha256": "18ef7976959aeda68c2c69148c19f6d7b605d46f886db465d6c82bd34c4179fa",
     "fileHash": "sha256-18ef7976959aeda68c2c69148c19f6d7b605d46f886db465d6c82bd34c4179fa"
@@ -69,7 +69,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hindmoviez.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/hindmoviez.png",
     "apiVersion": 1,
     "sha256": "b85573acbb9b48e7aebe001dccaf41680603f1b849c05c732a8498b3bb58e1d4",
     "fileHash": "sha256-b85573acbb9b48e7aebe001dccaf41680603f1b849c05c732a8498b3bb58e1d4"
@@ -94,7 +94,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
+    "iconUrl": "",
     "apiVersion": 1,
     "sha256": "9b33f19a3b56c413602230c8cdb3ecf61d683134a9c4b92526ca27454f037fd9",
     "fileHash": "sha256-9b33f19a3b56c413602230c8cdb3ecf61d683134a9c4b92526ca27454f037fd9"
@@ -120,7 +120,7 @@
       "AsianDrama",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MoviesDrive.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/MoviesDrive.png",
     "apiVersion": 1,
     "sha256": "209dd32845a13c3280aaef77dc4491669daac8cfb5f852a1a189036e5445dfff",
     "fileHash": "sha256-209dd32845a13c3280aaef77dc4491669daac8cfb5f852a1a189036e5445dfff"
@@ -170,7 +170,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movies4u.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/movies4u.png",
     "apiVersion": 1,
     "sha256": "e08d86302541dbbb9ee8375c051d3aedc285d616abc1df4dd697e5e00f07cb67",
     "fileHash": "sha256-e08d86302541dbbb9ee8375c051d3aedc285d616abc1df4dd697e5e00f07cb67"
@@ -292,7 +292,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hdmovie2.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/hdmovie2.png",
     "apiVersion": 1,
     "sha256": "930a2485903ea143d8173a5562b85abe9a67ec912f17e8709571446a80938868",
     "fileHash": "sha256-930a2485903ea143d8173a5562b85abe9a67ec912f17e8709571446a80938868"
@@ -389,7 +389,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/moviebox.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/moviebox.png",
     "apiVersion": 1,
     "sha256": "116be9a5cd2c9e0e24bf39c427a522b6ef82cdb4d800cb42a8081d2ee9d17983",
     "fileHash": "sha256-116be9a5cd2c9e0e24bf39c427a522b6ef82cdb4d800cb42a8081d2ee9d17983"
@@ -747,7 +747,7 @@
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "#1 Best Extension – MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
+    "description": "#1 Best Extension \u2013 MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
     "fileSize": 334934,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
@@ -1146,7 +1146,7 @@
       "LEOVONIX",
       "Devanshu (@Dara_OG)"
     ],
-    "description": "AniVortex — Anime, movies & TV series streaming",
+    "description": "AniVortex \u2014 Anime, movies & TV series streaming",
     "fileSize": 243679,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
@@ -1716,7 +1716,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Cinemeta.png",
+    "iconUrl": "",
     "apiVersion": 1,
     "sha256": "4a42e40dda5f4506a014820b6c6688fd711644b30fad2e754ab91d038bd2dfba",
     "fileHash": "sha256-4a42e40dda5f4506a014820b6c6688fd711644b30fad2e754ab91d038bd2dfba"
@@ -1740,7 +1740,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Netflix.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/Netflix.ico",
     "apiVersion": 1,
     "sha256": "623332358df6fbd6550f0ed0f39a1f828fca87337900f095889ebe03601e8aef",
     "fileHash": "sha256-623332358df6fbd6550f0ed0f39a1f828fca87337900f095889ebe03601e8aef"
@@ -1765,7 +1765,7 @@
       "Live",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
+    "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/YouTube.png",
     "apiVersion": 1,
     "sha256": "6cdf58ebb7462401ab7a07b93fdc5606bf8b0ee0b9e49ee8391284cb1ffff581",
     "fileHash": "sha256-6cdf58ebb7462401ab7a07b93fdc5606bf8b0ee0b9e49ee8391284cb1ffff581"
