@@ -5,22 +5,23 @@
     "version": 200,
     "name": "LEOVONIX Bollyflix Server",
     "internalName": "Bollyflix",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
     "authors": [
       "LEOVONIX"
     ],
-    "description": "LEOVONIX Bollyflix streaming provider",
+    "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
     "fileSize": 24595,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
-      "Movies",
-      "TVSeries"
+      "Movie",
+      "TvSeries",
+      "Anime"
     ],
-    "iconUrl": "",
-    "apiVersion": "2023",
-    "sha256": "19c0d96524a03ab9a46be90d431e78586b1929b211100497adc99920dbdb6f33",
-    "fileHash": "sha256-19c0d96524a03ab9a46be90d431e78586b1929b211100497adc99920dbdb6f33"
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Bollyflix.png",
+    "apiVersion": 1,
+    "sha256": "f7ec1d6978a449aa31bacc38c7fc4f41162581b78a682f1967b3b52af0ebda02",
+    "fileHash": "sha256-f7ec1d6978a449aa31bacc38c7fc4f41162581b78a682f1967b3b52af0ebda02"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Desicinemas.cs3",
@@ -28,7 +29,7 @@
     "version": 21,
     "name": "Desicinemas",
     "internalName": "Desicinemas",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.DesicinemasPlugin",
     "authors": [
       "Phisher98"
     ],
@@ -51,7 +52,7 @@
     "version": 63,
     "name": "HDhub4u",
     "internalName": "HDhub4u",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.HDhub4uPlugin",
     "authors": [
       "Phisher98"
     ],
@@ -75,7 +76,7 @@
     "version": 10,
     "name": "LEOVONIX HD Movies Server",
     "internalName": "newhdmovie2",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.Hdmovie2Plugin",
     "authors": [
       "Phisher98"
     ],
@@ -98,7 +99,7 @@
     "version": 23,
     "name": "Hindmoviez",
     "internalName": "Hindmoviez",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.HindmoviezPlugin",
     "authors": [
       "Phisher98"
     ],
@@ -121,7 +122,7 @@
     "version": 28,
     "name": "KisskhProvider",
     "internalName": "KisskhProvider",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.KisskhProviderPlugin",
     "authors": [
       "Phisher98,Hexated,Peerless"
     ],
@@ -146,7 +147,7 @@
     "version": 48,
     "name": "MovieBoxProvider",
     "internalName": "MovieBoxProvider",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.MovieBoxProviderPlugin",
     "authors": [
       "NivinCNC,Phisher98"
     ],
@@ -169,7 +170,7 @@
     "version": 24,
     "name": "Movies4u",
     "internalName": "Movies4u",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.Movies4uProvider",
     "authors": [
       "Phisher98"
     ],
@@ -192,7 +193,7 @@
     "version": 38,
     "name": "MoviesDrive",
     "internalName": "MoviesDrive",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.moviesdrive.MoviesDrive",
     "authors": [
       "megix",
       "Phisher98"
@@ -218,7 +219,7 @@
     "version": 200,
     "name": "LEOVONIX SoraStream Server",
     "internalName": "SoraStream",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.SoraStreamPlugin",
     "authors": [
       "LEOVONIX"
     ],
@@ -231,7 +232,7 @@
       "TVSeries"
     ],
     "iconUrl": "",
-    "apiVersion": "2023",
+    "apiVersion": 1,
     "sha256": "fff9526a484e86b987e12bc6e333818b7463263fc19ba7d9427ad3beb4453217",
     "fileHash": "sha256-fff9526a484e86b987e12bc6e333818b7463263fc19ba7d9427ad3beb4453217"
   },
@@ -241,7 +242,7 @@
     "version": 88,
     "name": "VegaMovies",
     "internalName": "VegaMovies",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.vegamovies.VegaMovies",
     "authors": [
       "megix",
       "Phisher98"
@@ -267,21 +268,22 @@
     "version": 200,
     "name": "LEOVONIX YouTube Server",
     "internalName": "YouTube",
-    "pluginClassName": "",
+    "pluginClassName": "com.leovonix.youtube.YouTubePlugin",
     "authors": [
       "LEOVONIX"
     ],
-    "description": "LEOVONIX YouTube streaming provider",
+    "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
     "fileSize": 11080,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
+    "language": "en",
     "tvTypes": [
-      "Movies",
-      "TVSeries"
+      "Others",
+      "Live",
+      "Movie"
     ],
-    "iconUrl": "",
-    "apiVersion": "2023",
-    "sha256": "47874527e97401ec3db30cfb04f11d53e452c4251b1cf5067aab1ee63bbeefa3",
-    "fileHash": "sha256-47874527e97401ec3db30cfb04f11d53e452c4251b1cf5067aab1ee63bbeefa3"
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/YouTube.png",
+    "apiVersion": 1,
+    "sha256": "136e2dfaf91cd2565b57f6ca5cbc43c6c4453da17f9ecefb5b5ce5f87b4271d7",
+    "fileHash": "sha256-136e2dfaf91cd2565b57f6ca5cbc43c6c4453da17f9ecefb5b5ce5f87b4271d7"
   }
 ]
