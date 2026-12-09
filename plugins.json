@@ -34,7 +34,7 @@
       "Phisher98"
     ],
     "description": "Contains BollyZone",
-    "fileSize": 210430,
+    "fileSize": 210425,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -43,8 +43,8 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://desicinemas.to&size=%size%",
     "apiVersion": 1,
-    "sha256": "d8035660585aee8f9ace5428ee68135611f7a8a37c0916d1c407e58759f015e6",
-    "fileHash": "sha256-d8035660585aee8f9ace5428ee68135611f7a8a37c0916d1c407e58759f015e6"
+    "sha256": "1cf8133d2c025e211004f84aa4d7ba0e0dada6fdef2fb5fd1852d7a5bf5abf43",
+    "fileHash": "sha256-1cf8133d2c025e211004f84aa4d7ba0e0dada6fdef2fb5fd1852d7a5bf5abf43"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDhub4u.cs3",
@@ -57,7 +57,7 @@
       "Phisher98"
     ],
     "description": "LEOVONIX HDhub4u streaming provider",
-    "fileSize": 244332,
+    "fileSize": 244357,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -67,8 +67,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
     "apiVersion": 1,
-    "sha256": "dc9f8ca4ff77ebb57332922ac485190e85d06ece79f7f688715f595c8a155b7e",
-    "fileHash": "sha256-dc9f8ca4ff77ebb57332922ac485190e85d06ece79f7f688715f595c8a155b7e"
+    "sha256": "9dba4b67ff0122ea991402f7bbc0b0de5c65f11fa7abd2bf1ae28b6006f10a9b",
+    "fileHash": "sha256-9dba4b67ff0122ea991402f7bbc0b0de5c65f11fa7abd2bf1ae28b6006f10a9b"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Hdmovie2.cs3",
@@ -104,7 +104,7 @@
       "Phisher98"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 231076,
+    "fileSize": 231075,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -113,8 +113,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hindmoviez.png",
     "apiVersion": 1,
-    "sha256": "4721db9230b456027fbb9911a98a2a324534b051728fe0b9e747a6600edd32e2",
-    "fileHash": "sha256-4721db9230b456027fbb9911a98a2a324534b051728fe0b9e747a6600edd32e2"
+    "sha256": "5368bd7038c91f975398d5e2b7852430dfe6ed1388ee7543d867479a42d9aa4d",
+    "fileHash": "sha256-5368bd7038c91f975398d5e2b7852430dfe6ed1388ee7543d867479a42d9aa4d"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/KisskhProvider.cs3",
@@ -127,7 +127,7 @@
       "Phisher98,Hexated,Peerless"
     ],
     "description": "LEOVONIX KisskhProvider streaming provider",
-    "fileSize": 208998,
+    "fileSize": 209022,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "en",
     "tvTypes": [
@@ -138,8 +138,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.co&sz=%size%",
     "apiVersion": 1,
-    "sha256": "f63157fa7e8d5c65fbc445345a1668a4e1c9d0466f255d239a9c1ac2a9118f79",
-    "fileHash": "sha256-f63157fa7e8d5c65fbc445345a1668a4e1c9d0466f255d239a9c1ac2a9118f79"
+    "sha256": "053d0dc83edd05f0a660794f0ea2f48bbee63dab1c9b48e9dd232b7a0682ba8b",
+    "fileHash": "sha256-053d0dc83edd05f0a660794f0ea2f48bbee63dab1c9b48e9dd232b7a0682ba8b"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MovieBoxProvider.cs3",
@@ -152,7 +152,7 @@
       "NivinCNC,Phisher98"
     ],
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 372413,
+    "fileSize": 372410,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -161,8 +161,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/moviebox.png",
     "apiVersion": 1,
-    "sha256": "6331c0f705e99e147d7ed4e10ba049a3594a3d4b5447517ea297f8b95be1b054",
-    "fileHash": "sha256-6331c0f705e99e147d7ed4e10ba049a3594a3d4b5447517ea297f8b95be1b054"
+    "sha256": "c4b3348168abf2f6fab6813c33ac53da7239c04496358761021038d28bc0f7a5",
+    "fileHash": "sha256-c4b3348168abf2f6fab6813c33ac53da7239c04496358761021038d28bc0f7a5"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Movies4u.cs3",
@@ -175,7 +175,7 @@
       "Phisher98"
     ],
     "description": "Movies4u",
-    "fileSize": 225172,
+    "fileSize": 225168,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -184,8 +184,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movies4u.png",
     "apiVersion": 1,
-    "sha256": "e53cfb47ae4f2a6ee0b154391895c77d8bfcf42e055862e0dbedf461f98d733a",
-    "fileHash": "sha256-e53cfb47ae4f2a6ee0b154391895c77d8bfcf42e055862e0dbedf461f98d733a"
+    "sha256": "e972a8e4d7feef9f6e82e74f572360d12c784ba88cfb491f1be64bc2257f1f05",
+    "fileHash": "sha256-e972a8e4d7feef9f6e82e74f572360d12c784ba88cfb491f1be64bc2257f1f05"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MoviesDrive.cs3",
@@ -199,7 +199,7 @@
       "Phisher98"
     ],
     "description": "High Quality Movies and TV Shows",
-    "fileSize": 229449,
+    "fileSize": 229455,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -210,8 +210,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/MoviesDrive.png",
     "apiVersion": 1,
-    "sha256": "660872766c4f3dda8719ef3fd31f2c5db9aadf660f36414544fca8dc8e937eaa",
-    "fileHash": "sha256-660872766c4f3dda8719ef3fd31f2c5db9aadf660f36414544fca8dc8e937eaa"
+    "sha256": "77c404fb9bd36d13bc7cd60feb863f9044aea305161d77ad89d8d0aac740f695",
+    "fileHash": "sha256-77c404fb9bd36d13bc7cd60feb863f9044aea305161d77ad89d8d0aac740f695"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/SoraStream.cs3",
@@ -248,7 +248,7 @@
       "Phisher98"
     ],
     "description": "Includes Rogmovies, GokuHD",
-    "fileSize": 236743,
+    "fileSize": 236744,
     "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
     "language": "hi",
     "tvTypes": [
@@ -259,8 +259,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/VegaMovies.jpg",
     "apiVersion": 1,
-    "sha256": "a55743db195d08529636992f42537a539d752be142b4a71a624b800b701cab9f",
-    "fileHash": "sha256-a55743db195d08529636992f42537a539d752be142b4a71a624b800b701cab9f"
+    "sha256": "01e00383b56949acba22ea7faf8f4157f1a5297401786859bf55f9f8669affc1",
+    "fileHash": "sha256-01e00383b56949acba22ea7faf8f4157f1a5297401786859bf55f9f8669affc1"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YouTube.cs3",
