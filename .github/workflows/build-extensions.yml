@@ -87,8 +87,8 @@ jobs:
                   assert dex_names, f"No classes.dex in {fname}"
                   for dn in dex_names:
                       dex_bytes = z.read(dn)
-                      assert b"Lcom/lagradost/cloudstream3/" not in dex_bytes, f"Unmigrated descriptor in {fname}/{dn}"
-                      assert b"Lcom/lagradost/api/" not in dex_bytes, f"Unmigrated api descriptor in {fname}/{dn}"
+                      assert b"com/lagradost/cloudstream3" not in dex_bytes, f"Unmigrated descriptor in {fname}/{dn}"
+                      assert b"com/lagradost/api" not in dex_bytes, f"Unmigrated api descriptor in {fname}/{dn}"
           print(f"Verified all {len(entries)} native LEOVONIX .cs3 archives and SHA-256 entries in plugins.json.")
           PY
 

@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """
-Remaps any legacy plugin DEX descriptors in builds/*.cs3 from
-Lcom/lagradost/cloudstream3/... -> Lcom/leovonix/core/... and
-Lcom/lagradost/api/... -> Lcom/leovonix/api/... using baksmali & smali
-while preserving com/lagradost/nicehttp (external NiceHttp library).
+Remaps any legacy plugin DEX descriptors, type strings, debug SMAP entries,
+and reflection strings in builds/*.cs3 from:
+  - com/lagradost/cloudstream3/CloudStreamApp -> com/leovonix/core/LeoApp
+  - com/lagradost/cloudstream3/plugins/CloudstreamPlugin -> com/leovonix/core/plugins/LeoPlugin
+  - com/lagradost/cloudstream3/ -> com/leovonix/core/
+  - com/lagradost/api/ -> com/leovonix/api/
+using baksmali & smali while preserving com/lagradost/nicehttp.
 """
 
 import argparse
@@ -14,8 +17,10 @@ import tempfile
 import zipfile
 
 LEGACY_MARKERS = (
-    b"Lcom/lagradost/cloudstream3/",
-    b"Lcom/lagradost/api/",
+    b"com/lagradost/cloudstream3",
+    b"com/lagradost/api",
+    b"com.lagradost.cloudstream3",
+    b"com.lagradost.api",
 )
 
 REPLACEMENTS = [
@@ -23,6 +28,12 @@ REPLACEMENTS = [
     ("Lcom/lagradost/cloudstream3/plugins/CloudstreamPlugin;", "Lcom/leovonix/core/plugins/LeoPlugin;"),
     ("Lcom/lagradost/cloudstream3/", "Lcom/leovonix/core/"),
     ("Lcom/lagradost/api/", "Lcom/leovonix/api/"),
+    ("com/lagradost/cloudstream3/CloudStreamApp", "com/leovonix/core/LeoApp"),
+    ("com/lagradost/cloudstream3/plugins/CloudstreamPlugin", "com/leovonix/core/plugins/LeoPlugin"),
+    ("com/lagradost/cloudstream3/", "com/leovonix/core/"),
+    ("com/lagradost/api/", "com/leovonix/api/"),
+    ("com.lagradost.cloudstream3", "com.leovonix.core"),
+    ("com.lagradost.api", "com.leovonix.api"),
 ]
 
 
@@ -79,8 +90,6 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
                         with open(spath, "w", encoding="utf-8") as f:
                             f.write(out)
 
-            # Move disassembled com/lagradost directories if present cleanly (smali doesn't care about folder paths, only class directives,
-            # though re-assembling directly creates a canonical DEX with sorted string/type tables and fresh SHA-1 + checksum)
             rebuilt_dex = os.path.join(tmp_dir, f"new_{dex_name}")
             subprocess.run(
                 ["java", "-jar", smali_jar, "assemble", "--api", "26", smali_dir, "-o", rebuilt_dex],
