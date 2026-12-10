@@ -222,6 +222,62 @@ class BollyflixProvider : MainAPI() {
         }
     }
 
+    private suspend fun resolveGDFlix(url: String, referer: String, subtitleCallback: (SubtitleFile) -> Unit, callback: (ExtractorLink) -> Unit): Boolean {
+        var found = false
+        val res = app.get(url, headers = defaultHeaders, referer = referer, timeout = 12L)
+        val doc = res.document
+        val effectiveBase = originOf(res.url).ifBlank { originOf(url) }
+        val fileName = doc.select("ul > li.list-group-item:contains(Name)").text().substringAfter("Name : ").trim()
+        val fileSize = doc.select("ul > li.list-group-item:contains(Size)").text().substringAfter("Size : ").trim()
+        val label = listOf(fileName, fileSize).filter { it.isNotBlank() }.joinToString(" ").ifBlank { name }
+        val quality = Regex("""(\d{3,4})[pP]""").find(fileName)?.groupValues?.getOrNull(1)?.toIntOrNull()
+            ?: Qualities.Unknown.value
+
+        suspend fun emitDirect(link: String, server: String) {
+            if (link.isBlank() || !link.startsWith("http")) return
+            callback(
+                newExtractorLink("$name $server", "$name $server [$label]", link) {
+                    this.referer = effectiveBase
+                    this.quality = quality
+                }
+            )
+            found = true
+        }
+
+        for (anchor in doc.select("div.text-center a[href]")) {
+            val text = anchor.text().trim()
+            val href = anchor.attr("href").trim()
+            if (href.isBlank()) continue
+            val absHref = if (href.startsWith("http")) href else "${effectiveBase.trimEnd('/')}/${href.trimStart('/')}"
+            when {
+                text.contains("FSL V2", true) -> emitDirect(absHref, "FSL V2")
+                text.contains("DIRECT DL", true) || text.contains("DIRECT SERVER", true) -> emitDirect(absHref, "Direct")
+                text.contains("CLOUD DOWNLOAD", true) -> emitDirect(absHref, "Cloud R2")
+                text.contains("FAST CLOUD", true) -> runCatching {
+                    val dlink = app.get(absHref, headers = defaultHeaders, referer = res.url, timeout = 10L)
+                        .document.selectFirst("div.card-body a[href]")?.attr("href")?.trim().orEmpty()
+                    emitDirect(dlink, "FastCloud")
+                }
+                absHref.contains("pixeldra", true) -> {
+                    val finalUrl = if (absHref.contains("download", true)) absHref
+                    else "${originOf(absHref)}/api/file/${absHref.substringAfterLast("/")}?download"
+                    emitDirect(finalUrl, "PixelDrain")
+                }
+                text.contains("GoFile", true) -> runCatching {
+                    app.get(absHref, headers = defaultHeaders, timeout = 10L).document.select(".row .row a[href]")
+                        .forEach { a ->
+                            val gf = a.attr("href").trim()
+                            if (gf.contains("gofile", true) && loadExtractor(gf, absHref, subtitleCallback, callback)) found = true
+                        }
+                }
+                else -> runCatching {
+                    if (loadExtractor(absHref, res.url, subtitleCallback, callback)) found = true
+                }
+            }
+        }
+        return found
+    }
+
     override suspend fun loadLinks(
         data: String,
         isCasting: Boolean,
@@ -256,16 +312,35 @@ class BollyflixProvider : MainAPI() {
                 found = true
                 continue
             }
-            if (l.contains("ozolinks.") || l.contains("fxlinks.") || l.contains("linksmod.")) {
+            if (l.contains("fastdlserver")) {
+                runCatching {
+                    val res = app.get(raw, headers = defaultHeaders, referer = referer, timeout = 12L)
+                    val dest = res.url
+                    if (dest.contains("gdflix", true) || dest.contains("gdlink", true) || dest.contains("gdshine", true)) {
+                        if (resolveGDFlix(dest, raw, subtitleCallback, callback)) found = true
+                    } else if (loadExtractor(dest, raw, subtitleCallback, callback)) {
+                        found = true
+                    }
+                }.onFailure { Log.w("Bollyflix", "Fastdl failed $raw: ${it.message}") }
+            } else if (l.contains("gdflix") || l.contains("gdlink") || l.contains("gdshine")) {
+                runCatching {
+                    if (resolveGDFlix(raw, referer, subtitleCallback, callback)) found = true
+                }.onFailure { Log.w("Bollyflix", "GDFlix failed $raw: ${it.message}") }
+            } else if (l.contains("ozolinks.") || l.contains("fxlinks.") || l.contains("linksmod.")) {
                 runCatching {
                     val hubDoc = app.get(raw, headers = defaultHeaders, referer = referer, timeout = 10L).document
                     val nested = hubDoc.select("a[href]")
                         .map { it.attr("href").trim() }
-                        .filter { isCandidateHost(it) && !it.lowercase().contains("ozolinks.") && !it.lowercase().contains("fxlinks.") }
+                        .filter { isCandidateHost(it) && !it.lowercase().contains("ozolinks.") && !it.lowercase().contains("fxlinks.") && !it.lowercase().contains("linksmod.") }
                         .distinct()
                         .take(5)
                     for (sub in nested) {
-                        if (loadExtractor(sub, raw, subtitleCallback, callback)) found = true
+                        val subLow = sub.lowercase()
+                        if (subLow.contains("gdflix") || subLow.contains("gdlink") || subLow.contains("gdshine")) {
+                            if (resolveGDFlix(sub, raw, subtitleCallback, callback)) found = true
+                        } else if (loadExtractor(sub, raw, subtitleCallback, callback)) {
+                            found = true
+                        }
                     }
                 }.onFailure { Log.w("Bollyflix", "Hub resolve failed $raw: ${it.message}") }
             } else {

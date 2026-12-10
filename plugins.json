@@ -299,7 +299,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Desicinemas.cs3",
-    "status": 1,
+    "status": 0,
     "version": 22,
     "name": "Desicinemas",
     "internalName": "Desicinemas",
@@ -444,7 +444,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MassTamilanProvider.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX MassTamilan Server",
     "internalName": "MassTamilanProvider",
@@ -491,7 +491,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/XonProvider.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Xon Server",
     "internalName": "XonProvider",
@@ -516,7 +516,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/BanglaPlex.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX BanglaPlex Server",
     "internalName": "BanglaPlex",
@@ -591,7 +591,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/SoraStream.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX SoraStream Server",
     "internalName": "SoraStream",
@@ -639,7 +639,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StremioAddon.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX StremioAddon Server",
     "internalName": "StremioAddon",
@@ -664,7 +664,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/ShowBox.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX ShowBox Server",
     "internalName": "ShowBox",
@@ -714,7 +714,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinemacity.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Cinemacity Server",
     "internalName": "Cinemacity",
@@ -817,7 +817,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YomoviesProvider.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Yomovies Server",
     "internalName": "YomoviesProvider",
@@ -841,7 +841,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Movierulzhd.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Movierulzhd Server",
     "internalName": "Movierulzhd",
@@ -915,7 +915,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Moflix.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Moflix Server",
     "internalName": "Moflix",
@@ -939,7 +939,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Moviehab.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Moviehab Server",
     "internalName": "Moviehab",
@@ -963,7 +963,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/IdlixProvider.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Idlix Server",
     "internalName": "IdlixProvider",
@@ -1014,7 +1014,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Cinemathek.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Cinemathek Server",
     "internalName": "Cinemathek",
@@ -1062,7 +1062,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AnimeDekhoProvider.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX AnimeDekho Server",
     "internalName": "AnimeDekhoProvider",
@@ -1112,7 +1112,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AnimePahe.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX AnimePahe Server",
     "internalName": "AnimePahe",
@@ -1137,7 +1137,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/AniVortex.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX AniVortex Server",
     "internalName": "AniVortex",
@@ -1164,7 +1164,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Anichi.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Anichi Server",
     "internalName": "Anichi",
@@ -1263,7 +1263,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/DoraBash.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX DoraBash Server",
     "internalName": "DoraBash",
@@ -1461,7 +1461,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/YugenAnime.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX YugenAnime Server",
     "internalName": "YugenAnime",
@@ -1537,7 +1537,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Kissasian.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Kissasian Server",
     "internalName": "Kissasian",
@@ -1606,7 +1606,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/QuickIPTV.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX QuickIPTV Server",
     "internalName": "QuickIPTV",
@@ -1652,7 +1652,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TimefourTv.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX TimefourTv Server",
     "internalName": "TimefourTv",
@@ -1675,7 +1675,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Tvtwofourseven.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX Tvtwofourseven Server",
     "internalName": "Tvtwofourseven",
@@ -1723,7 +1723,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/NetflixMirror.cs3",
-    "status": 1,
+    "status": 0,
     "version": 201,
     "name": "LEOVONIX NetflixMirror Server",
     "internalName": "NetflixMirror",

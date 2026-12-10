@@ -79,7 +79,7 @@ jobs:
               assert item.get("sha256") == actual, f"sha256 mismatch for {fname}"
               assert item.get("fileHash") == f"sha256-{actual}", f"fileHash mismatch for {fname}"
               assert "placeholder" not in item.get("fileHash", "").lower()
-              assert item.get("status") == 1
+              assert item.get("status") in (0, 1)
               assert item.get("pluginClassName")
               with zipfile.ZipFile(path) as z:
                   assert "manifest.json" in z.namelist()

@@ -30,7 +30,7 @@ PROVIDER_SPECS = [
         "internalName": "Bollyflix",
         "displayName": "LEOVONIX Bollyflix Server",
         "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
-        "version": 201,
+        "version": 202,
         "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
         "language": "hi",
         "tvTypes": ["Movie", "TvSeries", "Anime"],
@@ -49,6 +49,35 @@ PROVIDER_SPECS = [
         "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/YouTube.png",
     },
 ]
+
+# Dead, permanently shut down, SSL-expired, or Cloudflare-403-locked upstream sites
+DISABLED_PLUGINS = {
+    "YugenAnime",
+    "Kissasian",
+    "Moviehab",
+    "Tvtwofourseven",
+    "TimefourTv",
+    "QuickIPTV",
+    "AniVortex",
+    "XonProvider",
+    "Cinemathek",
+    "YomoviesProvider",
+    "ShowBox",
+    "StremioAddon",
+    "AnimeDekhoProvider",
+    "Desicinemas",
+    "MassTamilanProvider",
+    "NetflixMirror",
+    "BanglaPlex",
+    "Movierulzhd",
+    "IdlixProvider",
+    "Cinemacity",
+    "AnimePahe",
+    "DoraBash",
+    "SoraStream",
+    "Moflix",
+    "Anichi",
+}
 
 
 def find_files(root: str, suffix: str):
@@ -214,7 +243,7 @@ def regenerate_plugins_json():
 
         entry = {
             "url": f"{RAW_BASE_URL}/{fname}",
-            "status": 1,
+            "status": 0 if internal_name in DISABLED_PLUGINS else 1,
             "version": version,
             "name": display_name,
             "internalName": internal_name,

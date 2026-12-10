@@ -28,6 +28,7 @@ LEGACY_MARKERS = (
     b"CloudstreamPlugin",
     b"com.phisher98.donation",
     b"/sdcard/Cloudstream3",
+    b"toonhub4u.co",
 )
 
 REPLACEMENTS = [
@@ -49,6 +50,7 @@ REPLACEMENTS = [
     ("com.leovonix.core.plugins.CloudstreamPlugin", "com.leovonix.core.plugins.LeoPlugin"),
     ("com.phisher98.donation", "com.leovonix.donation"),
     ("/sdcard/Cloudstream3", "/sdcard/LEOVONIX"),
+    ("https://toonhub4u.co", "https://toonhub4u.com"),
 ]
 
 DONATION_CHECK_RE = re.compile(
