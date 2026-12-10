@@ -1,6 +1,6 @@
 {
   "title": "LEOVONIX Instant Arcade",
-  "total_count": 14,
+  "total_count": 19,
   "games": [
     {
       "id": "cyber-drift",
@@ -154,6 +154,66 @@
       "gameURL": "file:///android_asset/games/memory-matrix.html",
       "genres": ["Brain", "Puzzle"],
       "images": ["file:///android_asset/games/covers/memory-matrix.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "sniper-ops",
+      "slug": "sniper-ops",
+      "title": "Sniper Strike: Cyber Ops",
+      "description": "Widescreen landscape cyber sniper ops! Pan across neon rooftops, toggle 2X/4X scope zoom, detonate red barrels, and land precision headshots.",
+      "howToPlayText": "Automatically plays in Landscape mode! Drag on the left/screen to aim crosshair, tap 2X/4X Scope to zoom in, tap FIRE to shoot, and RLD to reload.",
+      "gameURL": "file:///android_asset/games/sniper-ops.html",
+      "genres": ["Action", "Shooter", "Gun"],
+      "images": ["file:///android_asset/games/covers/sniper-ops.webp"],
+      "screenOrientation": { "horizontal": true, "vertical": false },
+      "isFeatured": true
+    },
+    {
+      "id": "gun-blitz",
+      "slug": "gun-blitz",
+      "title": "Shadow Gunner: Blitz",
+      "description": "Widescreen twin-thumb arena shooter! Move with a BGMI-style thumbstick, toss Frag grenades, dash out of danger, and wield AR-90, Shotgun X5 & Plasma Rail.",
+      "howToPlayText": "Automatically plays in Landscape mode! Left thumb drags anywhere to move; right side controls AUTO/FIRE, DASH, and FRAG grenades.",
+      "gameURL": "file:///android_asset/games/gun-blitz.html",
+      "genres": ["Action", "Shooter", "Gun"],
+      "images": ["file:///android_asset/games/covers/gun-blitz.webp"],
+      "screenOrientation": { "horizontal": true, "vertical": false },
+      "isFeatured": true
+    },
+    {
+      "id": "nitro-chase",
+      "slug": "nitro-chase",
+      "title": "Apex Highway Chase",
+      "description": "Widescreen 5-lane neon supercar police pursuit! Weave between traffic and spike strips, blast Nitro to wreck cop interceptors, and discharge EMP Shock.",
+      "howToPlayText": "Automatically plays in Landscape mode! Tap UP/DOWN or drag across highway lanes on the left, trigger NITRO and EMP SHOCK on the right.",
+      "gameURL": "file:///android_asset/games/nitro-chase.html",
+      "genres": ["Racing", "Car", "Action"],
+      "images": ["file:///android_asset/games/covers/nitro-chase.webp"],
+      "screenOrientation": { "horizontal": true, "vertical": false },
+      "isFeatured": true
+    },
+    {
+      "id": "stunt-rally",
+      "slug": "stunt-rally",
+      "title": "Neon Stunt Rally",
+      "description": "Widescreen physics dune & ramp stunt racer! Launch off neon mega-ramps, pull 360° Frontflips & Backflips in mid-air, grab fuel cans, and boost with Turbo.",
+      "howToPlayText": "Automatically plays in Landscape mode! Hold GAS (right) to drive & frontflip in mid-air, BRAKE (left) to backflip, and TURBO to rocket over valleys.",
+      "gameURL": "file:///android_asset/games/stunt-rally.html",
+      "genres": ["Racing", "Car", "Sports"],
+      "images": ["file:///android_asset/games/covers/stunt-rally.webp"],
+      "screenOrientation": { "horizontal": true, "vertical": false },
+      "isFeatured": true
+    },
+    {
+      "id": "cyber-blade",
+      "slug": "cyber-blade",
+      "title": "Cyber Blade: Katana Rush",
+      "description": "Widescreen katana reflex slasher! Swipe rapidly across flying cyber cores for massive multi-slice combos, dodge plasma bombs, and trigger Slow-Mo Fury.",
+      "howToPlayText": "Automatically plays in Landscape mode! Swipe across glowing orbs with your finger to cleave them in two. Avoid red spiked bombs and hit SLOW-MO at 100% Fury!",
+      "gameURL": "file:///android_asset/games/cyber-blade.html",
+      "genres": ["Action", "Arcade"],
+      "images": ["file:///android_asset/games/covers/cyber-blade.webp"],
+      "screenOrientation": { "horizontal": true, "vertical": false },
       "isFeatured": false
     }
   ]
