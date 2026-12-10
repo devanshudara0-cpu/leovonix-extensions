@@ -29,6 +29,7 @@ LEGACY_MARKERS = (
     b"com.phisher98.donation",
     b"com.cncverse.donation",
     b"phisher98/Utils",
+    b"$stable",
     b"/sdcard/Cloudstream3",
     b"toonhub4u.co",
 )
@@ -67,6 +68,10 @@ DONATION_STUB = (
     "    .registers 2\n"
     "    return-void\n"
     ".end method"
+)
+STABLE_SGET_RE = re.compile(
+    r"^[ \t]*sget\s+([vp]\d+),\s+Lcom/leovonix/(?:core|api)/[^;\s]+;->\$stable:I\s*$",
+    re.MULTILINE,
 )
 
 
@@ -125,6 +130,7 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
                         out = out.replace(old, new)
                     if fname == "DonationManager.smali":
                         out = DONATION_CHECK_RE.sub(DONATION_STUB, out)
+                    out = STABLE_SGET_RE.sub(r"    const \1, 0x8", out)
                     if out != src:
                         with open(spath, "w", encoding="utf-8") as f:
                             f.write(out)

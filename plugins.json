@@ -2,7 +2,7 @@
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/VegaMovies.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "VegaMovies",
     "internalName": "VegaMovies",
     "pluginClassName": "com.phisher98.vegamovies.VegaMovies",
@@ -21,13 +21,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/VegaMovies.jpg",
     "apiVersion": 1,
-    "sha256": "e116d6eaed08e35044504dabce6292eea8e8cb1eb4b31d2c237d6cd145883d43",
-    "fileHash": "sha256-e116d6eaed08e35044504dabce6292eea8e8cb1eb4b31d2c237d6cd145883d43"
+    "sha256": "43cc7408c3c205df2fa28817bb014dac4841399a7f98484598e55f0a27f98ae9",
+    "fileHash": "sha256-43cc7408c3c205df2fa28817bb014dac4841399a7f98484598e55f0a27f98ae9"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HDhub4u.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "HDhub4u",
     "internalName": "HDhub4u",
     "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
@@ -45,8 +45,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/assets/icons/HDHUB.png",
     "apiVersion": 1,
-    "sha256": "40e6fbfe3ecd4e7bcd0acb5b71378d6848719e0b65e35b0ecea33d815b1c794b",
-    "fileHash": "sha256-40e6fbfe3ecd4e7bcd0acb5b71378d6848719e0b65e35b0ecea33d815b1c794b"
+    "sha256": "21369a7d0b4b4467b745a1b446b3ded29058ef103c0d4518c81085e27346ce8e",
+    "fileHash": "sha256-21369a7d0b4b4467b745a1b446b3ded29058ef103c0d4518c81085e27346ce8e"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Hindmoviez.cs3",
@@ -171,7 +171,7 @@
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/MultiMoviesProvider.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "LEOVONIX MultiMovies Server",
     "internalName": "MultiMoviesProvider",
     "pluginClassName": "com.phisher98.MultiMoviesProviderPlugin",
@@ -189,8 +189,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/icon.png",
     "apiVersion": 1,
-    "sha256": "8016ddf67f9434953c652cfd9f3c92586fe8b22fab5e5b5f378b630662ffb4e1",
-    "fileHash": "sha256-8016ddf67f9434953c652cfd9f3c92586fe8b22fab5e5b5f378b630662ffb4e1"
+    "sha256": "abbdbaa322d6c56b9f5eeb5658c5228a759a39b2bef0863220be4a557e457343",
+    "fileHash": "sha256-abbdbaa322d6c56b9f5eeb5658c5228a759a39b2bef0863220be4a557e457343"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/UHDmoviesProvider.cs3",
@@ -218,7 +218,7 @@
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Zinkmovies.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "LEOVONIX Zinkmovies Server",
     "internalName": "Zinkmovies",
     "pluginClassName": "com.zinkmovies.ZinkmoviesPlugin",
@@ -236,8 +236,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/zing.jpg",
     "apiVersion": 1,
-    "sha256": "b448880f9ecff0edeaeca8c173527803fabc7d7ef2dc4b53f14e8beb8115d1ee",
-    "fileHash": "sha256-b448880f9ecff0edeaeca8c173527803fabc7d7ef2dc4b53f14e8beb8115d1ee"
+    "sha256": "4b72b4fb035512fd0912f9dda8b4e6e578e84d96ce7285aef62e6c3d8085ccdd",
+    "fileHash": "sha256-4b72b4fb035512fd0912f9dda8b4e6e578e84d96ce7285aef62e6c3d8085ccdd"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/FourKHDHub.cs3",
@@ -311,7 +311,7 @@
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StremioX.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "LEOVONIX StremioX Server",
     "internalName": "StremioX",
     "pluginClassName": "com.phisher98.StremioXPlugin",
@@ -328,13 +328,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/icons/StremioX.png",
     "apiVersion": 1,
-    "sha256": "5628f14b22600736cfe8bd68029e72d46a9cb45288277a97753f5831e72c53dc",
-    "fileHash": "sha256-5628f14b22600736cfe8bd68029e72d46a9cb45288277a97753f5831e72c53dc"
+    "sha256": "5bcd0b3a427895e7b9803b80eae07e6229a3d960b71382964d65b730725d8040",
+    "fileHash": "sha256-5bcd0b3a427895e7b9803b80eae07e6229a3d960b71382964d65b730725d8040"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/TorraStream.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "LEOVONIX TorraStream Server",
     "internalName": "TorraStream",
     "pluginClassName": "com.phisher98.TorraStreamProvider",
@@ -354,13 +354,13 @@
     ],
     "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
     "apiVersion": 1,
-    "sha256": "33135aed7ff9aa7560d6c836e93b03ef9b5f73dff51238daa88fea4f8c6629ef",
-    "fileHash": "sha256-33135aed7ff9aa7560d6c836e93b03ef9b5f73dff51238daa88fea4f8c6629ef"
+    "sha256": "f8ed243fe0836792a18df8a29d2b58df9f6e00d351e73521fb39b78c35c8f1b9",
+    "fileHash": "sha256-f8ed243fe0836792a18df8a29d2b58df9f6e00d351e73521fb39b78c35c8f1b9"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/HiAnime.cs3",
     "status": 1,
-    "version": 300,
+    "version": 301,
     "name": "LEOVONIX HiAnime Server",
     "internalName": "HiAnime",
     "pluginClassName": "com.HiAnime.HiAnimeProviderPlugin",
@@ -377,8 +377,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
     "apiVersion": 1,
-    "sha256": "8769cb9f63ca28b2ba7f99b2bfdeea09152e758fe0e419086d0446abc2abf1ac",
-    "fileHash": "sha256-8769cb9f63ca28b2ba7f99b2bfdeea09152e758fe0e419086d0446abc2abf1ac"
+    "sha256": "b099133f86ff29f4e3529357c2005e64a1b4d9e1b4e146306a77f89d3bed819f",
+    "fileHash": "sha256-b099133f86ff29f4e3529357c2005e64a1b4d9e1b4e146306a77f89d3bed819f"
   },
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/Animedubhindi.cs3",
@@ -624,7 +624,7 @@
   {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 744,
+    "version": 745,
     "name": "LEOVONIX StreamPlay Server",
     "internalName": "StreamPlay",
     "pluginClassName": "com.phisher98.StreamPlayPlugin",
@@ -643,7 +643,7 @@
     ],
     "iconUrl": "",
     "apiVersion": 1,
-    "sha256": "a5d44b5cd5d955e173be5decf822125a043268d493340a08a75603194908ce81",
-    "fileHash": "sha256-a5d44b5cd5d955e173be5decf822125a043268d493340a08a75603194908ce81"
+    "sha256": "0aa4bc515292d1b45fb480a0b13528500416d41b85f5b5ff20388bd41e731495",
+    "fileHash": "sha256-0aa4bc515292d1b45fb480a0b13528500416d41b85f5b5ff20388bd41e731495"
   }
 ]
