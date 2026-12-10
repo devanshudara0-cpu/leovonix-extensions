@@ -6,6 +6,7 @@ import com.leovonix.core.*
 import com.leovonix.core.plugins.LeoPlugin
 import com.leovonix.core.plugins.Plugin
 import com.leovonix.core.utils.ExtractorLink
+import com.leovonix.core.utils.Qualities
 import com.leovonix.core.utils.loadExtractor
 import com.leovonix.core.utils.newExtractorLink
 import org.json.JSONArray
@@ -264,11 +265,11 @@ class BollyflixProvider : MainAPI() {
                     emitDirect(finalUrl, "PixelDrain")
                 }
                 text.contains("GoFile", true) -> runCatching {
-                    app.get(absHref, headers = defaultHeaders, timeout = 10L).document.select(".row .row a[href]")
-                        .forEach { a ->
-                            val gf = a.attr("href").trim()
-                            if (gf.contains("gofile", true) && loadExtractor(gf, absHref, subtitleCallback, callback)) found = true
-                        }
+                    val anchors = app.get(absHref, headers = defaultHeaders, timeout = 10L).document.select(".row .row a[href]")
+                    for (a in anchors) {
+                        val gf = a.attr("href").trim()
+                        if (gf.contains("gofile", true) && loadExtractor(gf, absHref, subtitleCallback, callback)) found = true
+                    }
                 }
                 else -> runCatching {
                     if (loadExtractor(absHref, res.url, subtitleCallback, callback)) found = true
