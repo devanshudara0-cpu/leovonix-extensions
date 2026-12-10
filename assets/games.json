@@ -1,0 +1,160 @@
+{
+  "title": "LEOVONIX Instant Arcade",
+  "total_count": 14,
+  "games": [
+    {
+      "id": "cyber-drift",
+      "slug": "cyber-drift",
+      "title": "Cyber Drift 3D",
+      "description": "High-speed pseudo-3D synthwave highway racer with curved road projection, nitro boosts, near-miss combos, and synth sound effects.",
+      "howToPlayText": "Swipe or use Left/Right buttons to steer through neon traffic. Pass closely for combo multipliers and tap NITRO to hit hyper-speed!",
+      "gameURL": "file:///android_asset/games/cyber-drift.html",
+      "genres": ["Racing", "3D", "Arcade"],
+      "images": ["file:///android_asset/games/covers/cyber-drift.webp"],
+      "isFeatured": true
+    },
+    {
+      "id": "neon-galaxy",
+      "slug": "neon-galaxy",
+      "title": "Neon Galaxy Striker",
+      "description": "60fps arcade space shooter featuring boss waves, spread-shot & shield powerups, starfield parallax, and explosive neon particle effects.",
+      "howToPlayText": "Drag anywhere to pilot your starfighter. Auto-fire is enabled. Collect green S and cyan Shield orbs while defeating boss waves!",
+      "gameURL": "file:///android_asset/games/neon-galaxy.html",
+      "genres": ["Action", "Shooter", "Arcade"],
+      "images": ["file:///android_asset/games/covers/neon-galaxy.webp"],
+      "isFeatured": true
+    },
+    {
+      "id": "cyber-chess",
+      "slug": "cyber-chess",
+      "title": "Cyber Chess Pro",
+      "description": "Full Chess engine with legal castling, en passant, pawn promotion, checkmate detection, Undo, 2-Player Pass & Play, and Alpha-Beta AI.",
+      "howToPlayText": "Tap any piece to view legal moves. Switch between AI Easy, AI Pro, or 2-Player local mode anytime.",
+      "gameURL": "file:///android_asset/games/cyber-chess.html",
+      "genres": ["Strategy", "Board", "AI"],
+      "images": ["file:///android_asset/games/covers/cyber-chess.webp"],
+      "isFeatured": true
+    },
+    {
+      "id": "ludo-arena",
+      "slug": "ludo-arena",
+      "title": "Ludo Clash Neon",
+      "description": "Classic 4-player Neon Ludo with safe star zones, opponent captures, bonus dice rolls, and smart AI bots or 4-player Pass & Play.",
+      "howToPlayText": "Roll 6 to unlock a token from your yard. Land on rival tokens (outside Star safe zones) to capture them and earn a bonus roll!",
+      "gameURL": "file:///android_asset/games/ludo-arena.html",
+      "genres": ["Board", "Multiplayer", "Family"],
+      "images": ["file:///android_asset/games/covers/ludo-arena.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "neon-pool",
+      "slug": "neon-pool",
+      "title": "Neon Striker Pool",
+      "description": "Smooth 2D elastic physics billiards with laser aim projection, cushion bounce physics, 6 pockets, and Smart AI or 2-Player mode.",
+      "howToPlayText": "Drag back from anywhere on the table to aim the laser guide and set shot power. Release to strike!",
+      "gameURL": "file:///android_asset/games/neon-pool.html",
+      "genres": ["Sports", "Physics", "2 Player"],
+      "images": ["file:///android_asset/games/covers/neon-pool.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "air-hockey",
+      "slug": "air-hockey",
+      "title": "Turbo Air Hockey",
+      "description": "Lightning-fast neon air hockey with velocity-based puck smashes, goal explosions, AI opponent, and split-screen 2-Player mode.",
+      "howToPlayText": "Drag your cyan striker to smash the puck into the top goal. First player to reach 7 goals wins! Tap the bot icon for 2-Player mode.",
+      "gameURL": "file:///android_asset/games/air-hockey.html",
+      "genres": ["Sports", "Arcade", "2 Player"],
+      "images": ["file:///android_asset/games/covers/air-hockey.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "block-blast",
+      "slug": "block-blast",
+      "title": "Block Blast Neon",
+      "description": "Addictive 8x8 tactile puzzle game with ghost snap previews, multi-line clear explosions, combo bonuses, and high score saving.",
+      "howToPlayText": "Drag pieces from the bottom tray onto the 8x8 neon grid. Fill full rows or columns to blast them away!",
+      "gameURL": "file:///android_asset/games/block-blast.html",
+      "genres": ["Puzzle", "Brain"],
+      "images": ["file:///android_asset/games/covers/block-blast.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "brick-breaker",
+      "slug": "brick-breaker",
+      "title": "Neon Breaker DX",
+      "description": "Multi-level brick breaker featuring armored bricks, x3 Multi-Ball splits, Wide Paddle powerups, and 60fps ball physics.",
+      "howToPlayText": "Slide your finger to move the paddle and bounce energy balls into the neon bricks. Catch falling powerup orbs!",
+      "gameURL": "file:///android_asset/games/brick-breaker.html",
+      "genres": ["Arcade", "Classic"],
+      "images": ["file:///android_asset/games/covers/brick-breaker.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "snake-hyper",
+      "slug": "snake-hyper",
+      "title": "Hyper Snake Arena",
+      "description": "Smooth glowing vector snake with golden bonus orbs, toggleable Portal Walls, swipe controls, and D-Pad support.",
+      "howToPlayText": "Swipe or tap the D-Pad to steer. Eat pink orbs to grow and gold orbs for +40 bonus points!",
+      "gameURL": "file:///android_asset/games/snake-hyper.html",
+      "genres": ["Arcade", "Classic"],
+      "images": ["file:///android_asset/games/covers/snake-hyper.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "neon-2048",
+      "slug": "neon-2048",
+      "title": "2048 Neon Ultra",
+      "description": "Sleek 2048 number puzzle with both 4x4 Classic and 5x5 Ultra grids, Undo move history, and high score tracking.",
+      "howToPlayText": "Swipe up, down, left, or right to merge matching neon tiles until you forge the 2048 tile!",
+      "gameURL": "file:///android_asset/games/neon-2048.html",
+      "genres": ["Puzzle", "Brain"],
+      "images": ["file:///android_asset/games/covers/neon-2048.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "cyber-drone",
+      "slug": "cyber-drone",
+      "title": "Cyber Drone Runner",
+      "description": "High-reflex parallax skyline flyer with glowing laser gates, jetpack thrusters, and bonus energy cores.",
+      "howToPlayText": "Tap anywhere to fire thrusters and stay airborne. Thread through laser gates and collect gold energy cores!",
+      "gameURL": "file:///android_asset/games/cyber-drone.html",
+      "genres": ["Arcade", "Reflex"],
+      "images": ["file:///android_asset/games/covers/cyber-drone.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "sudoku-master",
+      "slug": "sudoku-master",
+      "title": "Sudoku Quantum Pro",
+      "description": "Unlimited randomized Sudoku puzzles across Easy, Medium & Hard modes with Pencil Notes, Smart Hints, and conflict checks.",
+      "howToPlayText": "Tap any empty cell and pick a number 1-9 so every row, column, and 3x3 box contains unique digits.",
+      "gameURL": "file:///android_asset/games/sudoku-master.html",
+      "genres": ["Puzzle", "Logic"],
+      "images": ["file:///android_asset/games/covers/sudoku-master.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "solitaire-pro",
+      "slug": "solitaire-pro",
+      "title": "Solitaire Neon Pro",
+      "description": "Classic Klondike Solitaire with tap-to-auto-place foundations, Undo stack, move counter, and high-contrast neon cards.",
+      "howToPlayText": "Tap a card to select it, then tap a destination column or foundation. Double-tap any valid card to auto-send to foundation!",
+      "gameURL": "file:///android_asset/games/solitaire-pro.html",
+      "genres": ["Card", "Classic"],
+      "images": ["file:///android_asset/games/covers/solitaire-pro.webp"],
+      "isFeatured": false
+    },
+    {
+      "id": "memory-matrix",
+      "slug": "memory-matrix",
+      "title": "Memory Matrix Dual",
+      "description": "Two brain modes in one: Classic Cyber Card Match with streak multipliers and Laser Pattern Sequence recall!",
+      "howToPlayText": "Flip matching card pairs in Card Match mode, or watch and repeat growing neon tile patterns in Laser Sequence mode.",
+      "gameURL": "file:///android_asset/games/memory-matrix.html",
+      "genres": ["Brain", "Puzzle"],
+      "images": ["file:///android_asset/games/covers/memory-matrix.webp"],
+      "isFeatured": false
+    }
+  ]
+}
