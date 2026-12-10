@@ -77,6 +77,15 @@ DISABLED_PLUGINS = {
     "SoraStream",
     "Moflix",
     "Anichi",
+    "Fivemovierulz",
+    "YTS",
+    "Piratexplay",
+    "LayarKacaProvider",
+    "KisskhProvider",
+    "RingZ",
+    "AllMovieLandProvider",
+    "Superstream",
+    "CineStream",
 }
 
 
@@ -241,9 +250,12 @@ def regenerate_plugins_json():
         tv_types = spec.get("tvTypes") or prev.get("tvTypes") or ["Movie", "TvSeries"]
         icon_url = spec.get("iconUrl") or prev.get("iconUrl") or ""
 
+        if internal_name in DISABLED_PLUGINS:
+            continue
+
         entry = {
             "url": f"{RAW_BASE_URL}/{fname}",
-            "status": 0 if internal_name in DISABLED_PLUGINS else 1,
+            "status": 1,
             "version": version,
             "name": display_name,
             "internalName": internal_name,
