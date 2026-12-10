@@ -27,6 +27,8 @@ LEGACY_MARKERS = (
     b"CloudStreamApp",
     b"CloudstreamPlugin",
     b"com.phisher98.donation",
+    b"com.cncverse.donation",
+    b"phisher98/Utils",
     b"/sdcard/Cloudstream3",
     b"toonhub4u.co",
 )
@@ -49,6 +51,9 @@ REPLACEMENTS = [
     ("com.leovonix.core.CloudStreamApp", "com.leovonix.core.LeoApp"),
     ("com.leovonix.core.plugins.CloudstreamPlugin", "com.leovonix.core.plugins.LeoPlugin"),
     ("com.phisher98.donation", "com.leovonix.donation"),
+    ("com.cncverse.donation", "com.leovonix.donation"),
+    ("https://cdn.jsdelivr.net/gh/phisher98/Utils@main/domains.json", "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json"),
+    ("https://raw.githubusercontent.com/phisher98/Utils/main/domains.json", "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json"),
     ("/sdcard/Cloudstream3", "/sdcard/LEOVONIX"),
     ("https://toonhub4u.co", "https://toonhub4u.com"),
 ]

@@ -30,7 +30,7 @@ PROVIDER_SPECS = [
         "internalName": "Bollyflix",
         "displayName": "LEOVONIX Bollyflix Server",
         "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
-        "version": 202,
+        "version": 302,
         "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
         "language": "hi",
         "tvTypes": ["Movie", "TvSeries", "Anime"],
@@ -42,7 +42,7 @@ PROVIDER_SPECS = [
         "internalName": "YouTube",
         "displayName": "LEOVONIX YouTube Server",
         "pluginClassName": "com.leovonix.youtube.YouTubePlugin",
-        "version": 201,
+        "version": 301,
         "description": "Trailers, Music Videos, Movies & Live Streams from YouTube",
         "language": "en",
         "tvTypes": ["Others", "Live", "Movie"],
@@ -85,7 +85,12 @@ DISABLED_PLUGINS = {
     "RingZ",
     "AllMovieLandProvider",
     "Superstream",
-    "CineStream",
+    "Loklok",
+    "Kinoger",
+    "Anikage",
+    "Anilight",
+    "IPTVPlayer",
+    "Topdocumentaryfilms",
 }
 
 
@@ -240,14 +245,27 @@ def regenerate_plugins_json():
         version = manifest.get("version") or 200
         manifest_name = manifest.get("name") or os.path.splitext(fname)[0]
 
+        prebuilt_meta = {
+            "CineStream.cs3": ("CineStream", "LEOVONIX CineStream Server", "Multi-source 4K Movies, Series, Anime & Torrents (CSX Engine)", "en", ["Movie", "TvSeries", "Anime", "AsianDrama", "Torrent"]),
+            "StreamPlay.cs3": ("StreamPlay", "LEOVONIX StreamPlay Server", "Multi-provider 4K Hollywood, Bollywood, K-Drama & Anime Streams", "en", ["Movie", "TvSeries", "Anime", "AsianDrama"]),
+            "IStreamFlare.cs3": ("IStreamFlare", "LEOVONIX IStreamFlare Server", "Multi-OTT Movies, Web Series, Anime & Hindi Dubbed Streams", "hi", ["Movie", "TvSeries", "Anime", "AsianDrama"]),
+            "Animesalt.cs3": ("Animesalt", "LEOVONIX AnimeSalt Server", "Hindi Dubbed & Subbed Anime, Movies & Cartoons", "hi", ["Anime", "AnimeMovie", "Cartoon"]),
+            "IndStream.cs3": ("IndStream", "LEOVONIX IndStream Server", "Indian OTT Movies, Web Series & Live Channels", "hi", ["Movie", "TvSeries", "Live"]),
+            "StreamFlixProvider.cs3": ("StreamFlixProvider", "LEOVONIX StreamFlix Server", "Fast Direct JSON OTT Movies, Web Series & Anime", "hi", ["Movie", "TvSeries", "Anime"]),
+            "PikashowProvider.cs3": ("PikashowProvider", "LEOVONIX Pikashow Server", "Bollywood, Hollywood & Web Series Streaming", "hi", ["Movie", "TvSeries"]),
+            "CineVoodProvider.cs3": ("CineVoodProvider", "LEOVONIX CineVood Server", "Dual Audio Bollywood, South Indian & Hollywood Movies", "hi", ["Movie", "TvSeries"]),
+            "DesiSerialsProvider.cs3": ("DesiSerialsProvider", "LEOVONIX DesiSerials Server", "Indian TV Serials, Reality Shows & Daily Episodes", "hi", ["TvSeries"]),
+            "AnimeSuge.cs3": ("AnimeSuge", "LEOVONIX AnimeSuge Server", "HD Sub & Dub Anime Series, Movies & OVA", "en", ["Anime", "AnimeMovie", "OVA"]),
+        }
+        pm = prebuilt_meta.get(fname)
         prev = existing_by_file.get(fname, {})
         spec = spec_by_file.get(fname, {})
-        internal_name = spec.get("internalName") or prev.get("internalName") or os.path.splitext(fname)[0]
-        display_name = spec.get("displayName") or prev.get("name") or manifest_name
-        authors = prev.get("authors") or ["LEOVONIX", "Devanshu (@Dara_OG)"]
-        description = spec.get("description") or prev.get("description") or f"Stream from {internal_name}"
-        language = spec.get("language") or prev.get("language") or "en"
-        tv_types = spec.get("tvTypes") or prev.get("tvTypes") or ["Movie", "TvSeries"]
+        internal_name = (pm[0] if pm else None) or spec.get("internalName") or prev.get("internalName") or os.path.splitext(fname)[0]
+        display_name = (pm[1] if pm else None) or spec.get("displayName") or prev.get("name") or manifest_name
+        authors = ["LEOVONIX"]
+        description = (pm[2] if pm else None) or spec.get("description") or prev.get("description") or f"Stream from {internal_name}"
+        language = (pm[3] if pm else None) or spec.get("language") or prev.get("language") or "en"
+        tv_types = (pm[4] if pm else None) or spec.get("tvTypes") or prev.get("tvTypes") or ["Movie", "TvSeries"]
         icon_url = spec.get("iconUrl") or prev.get("iconUrl") or ""
 
         if internal_name in DISABLED_PLUGINS:
