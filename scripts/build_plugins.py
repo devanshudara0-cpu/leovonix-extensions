@@ -91,6 +91,21 @@ DISABLED_PLUGINS = {
     "Anilight",
     "IPTVPlayer",
     "Topdocumentaryfilms",
+    "XDMovies",
+    "Kartoons",
+    "IStreamFlare",
+    "PikashowProvider",
+    "AnimeSuge",
+    "DesiSerialsProvider",
+    "Goojara",
+    "Kickassanime",
+    "MovieBoxProvider",
+    "ZDKSerials",
+    "Tamilblasters",
+    "Cinefreak",
+    "ToonTales",
+    "Topcartoons",
+    "CineVoodProvider",
 }
 
 
