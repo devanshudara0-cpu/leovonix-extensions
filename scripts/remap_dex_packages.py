@@ -6,11 +6,14 @@ and reflection strings in builds/*.cs3 from:
   - com/lagradost/cloudstream3/plugins/CloudstreamPlugin -> com/leovonix/core/plugins/LeoPlugin
   - com/lagradost/cloudstream3/ -> com/leovonix/core/
   - com/lagradost/api/ -> com/leovonix/api/
+  - Partially migrated com/leovonix/core/CloudStreamApp & CloudstreamPlugin
+  - Neutralizes DonationManager.checkAndShow(...) popups
 using baksmali & smali while preserving com/lagradost/nicehttp.
 """
 
 import argparse
 import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -21,6 +24,10 @@ LEGACY_MARKERS = (
     b"com/lagradost/api",
     b"com.lagradost.cloudstream3",
     b"com.lagradost.api",
+    b"CloudStreamApp",
+    b"CloudstreamPlugin",
+    b"com.phisher98.donation",
+    b"/sdcard/Cloudstream3",
 )
 
 REPLACEMENTS = [
@@ -34,7 +41,26 @@ REPLACEMENTS = [
     ("com/lagradost/api/", "com/leovonix/api/"),
     ("com.lagradost.cloudstream3", "com.leovonix.core"),
     ("com.lagradost.api", "com.leovonix.api"),
+    ("Lcom/leovonix/core/CloudStreamApp", "Lcom/leovonix/core/LeoApp"),
+    ("Lcom/leovonix/core/plugins/CloudstreamPlugin", "Lcom/leovonix/core/plugins/LeoPlugin"),
+    ("com/leovonix/core/CloudStreamApp", "com/leovonix/core/LeoApp"),
+    ("com/leovonix/core/plugins/CloudstreamPlugin", "com/leovonix/core/plugins/LeoPlugin"),
+    ("com.leovonix.core.CloudStreamApp", "com.leovonix.core.LeoApp"),
+    ("com.leovonix.core.plugins.CloudstreamPlugin", "com.leovonix.core.plugins.LeoPlugin"),
+    ("com.phisher98.donation", "com.leovonix.donation"),
+    ("/sdcard/Cloudstream3", "/sdcard/LEOVONIX"),
 ]
+
+DONATION_CHECK_RE = re.compile(
+    r"\.method public final checkAndShow\(Ljava/lang/String;\)V.*?\.end method",
+    re.DOTALL,
+)
+DONATION_STUB = (
+    ".method public final checkAndShow(Ljava/lang/String;)V\n"
+    "    .registers 2\n"
+    "    return-void\n"
+    ".end method"
+)
 
 
 def needs_remap(cs3_path: str) -> bool:
@@ -43,6 +69,8 @@ def needs_remap(cs3_path: str) -> bool:
             if name.startswith("classes") and name.endswith(".dex"):
                 data = z.read(name)
                 if any(marker in data for marker in LEGACY_MARKERS):
+                    return True
+                if b"DonationManager" in data and b"isLaunching" in data:
                     return True
     return False
 
@@ -62,11 +90,12 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
             f for f in os.listdir(extract_dir)
             if f.startswith("classes") and f.endswith(".dex")
         )
+        file_modified = False
         for dex_name in dex_files:
             dex_path = os.path.join(extract_dir, dex_name)
             with open(dex_path, "rb") as fp:
                 raw = fp.read()
-            if not any(marker in raw for marker in LEGACY_MARKERS):
+            if not any(marker in raw for marker in LEGACY_MARKERS) and not (b"DonationManager" in raw and b"isLaunching" in raw):
                 continue
 
             smali_dir = os.path.join(tmp_dir, f"smali_{dex_name}")
@@ -76,6 +105,7 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
                 stdout=subprocess.DEVNULL,
             )
 
+            smali_changed = False
             for base, _, files in os.walk(smali_dir):
                 for fname in files:
                     if not fname.endswith(".smali"):
@@ -86,10 +116,16 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
                     out = src
                     for old, new in REPLACEMENTS:
                         out = out.replace(old, new)
+                    if fname == "DonationManager.smali":
+                        out = DONATION_CHECK_RE.sub(DONATION_STUB, out)
                     if out != src:
                         with open(spath, "w", encoding="utf-8") as f:
                             f.write(out)
+                        smali_changed = True
 
+            if not smali_changed:
+                continue
+            file_modified = True
             rebuilt_dex = os.path.join(tmp_dir, f"new_{dex_name}")
             subprocess.run(
                 ["java", "-jar", smali_jar, "assemble", "--api", "26", smali_dir, "-o", rebuilt_dex],
@@ -97,6 +133,9 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
                 stdout=subprocess.DEVNULL,
             )
             shutil.move(rebuilt_dex, dex_path)
+
+        if not file_modified:
+            return False
 
         repacked = os.path.join(tmp_dir, "out.cs3")
         with zipfile.ZipFile(repacked, "w", compression=zipfile.ZIP_DEFLATED) as zout:
