@@ -30,7 +30,7 @@ PROVIDER_SPECS = [
         "internalName": "Bollyflix",
         "displayName": "LEOVONIX Bollyflix Server",
         "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
-        "version": 302,
+        "version": 303,
         "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
         "language": "hi",
         "tvTypes": ["Movie", "TvSeries", "Anime"],
