@@ -2,7 +2,7 @@
 
 Verified, auto-pruned streaming provider repository for the **LEOVONIX** Android and Android TV application.
 
-## Active Extensions (27 Providers)
+## Active Extensions (26 Providers)
 
 ### Movies & Web Series
 - **LEOVONIX CineStream Server** — Multi-source 4K Movies, Series & Anime
@@ -20,7 +20,6 @@ Verified, auto-pruned streaming provider repository for the **LEOVONIX** Android
 - **LEOVONIX DudeFilms Server** — Multi-Language Movies & Series
 - **VegaMovies** — Dual-Audio Movies & Series (Rogmovies, GokuHD)
 - **LEOVONIX IndStream Server** — Indian OTT Movies, Series & Live Channels
-- **LEOVONIX StreamFlix Server** — Fast Direct JSON OTT Streams
 - **LEOVONIX StreamPlay Server** — Multi-Provider 4K Streams
 
 ### Anime & Animation

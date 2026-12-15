@@ -598,30 +598,6 @@
     "fileHash": "sha256-579b36897c34e344b3a4bf06555be807a860be47aa0a994608ebeb9dd24de23d"
   },
   {
-    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StreamFlixProvider.cs3",
-    "status": 1,
-    "version": 300,
-    "name": "LEOVONIX StreamFlix Server",
-    "internalName": "StreamFlixProvider",
-    "pluginClassName": "com.cncverse.StreamFlixProviderPlugin",
-    "authors": [
-      "LEOVONIX"
-    ],
-    "description": "Fast Direct JSON OTT Movies, Web Series & Anime",
-    "fileSize": 64383,
-    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "",
-    "apiVersion": 1,
-    "sha256": "f1a3e35f8fe41855b411f787a37666c53c213f7e23df85ae0ec596b8bc77e68a",
-    "fileHash": "sha256-f1a3e35f8fe41855b411f787a37666c53c213f7e23df85ae0ec596b8bc77e68a"
-  },
-  {
     "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/builds/StreamPlay.cs3",
     "status": 1,
     "version": 745,

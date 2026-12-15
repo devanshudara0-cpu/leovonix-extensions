@@ -38,7 +38,7 @@ class BollyflixProvider : MainAPI() {
         "web-series/" to "Web Series",
     )
 
-    private val mirrors = listOf(
+    private val mirrors = mutableListOf(
         "https://new1.bollyflix.tours",
         "https://bollyflix.diy",
         "https://bollyflix.wtf",
@@ -47,12 +47,52 @@ class BollyflixProvider : MainAPI() {
         "https://bollyflix.org"
     )
 
+    @Volatile
+    private var domainsSynced = false
+
     private val defaultHeaders = mapOf(
         "User-Agent" to "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Accept-Language" to "en-US,en;q=0.9"
     )
 
+    private suspend fun syncDomainsOnce() {
+        if (domainsSynced) return
+        domainsSynced = true
+        val endpoints = listOf(
+            "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json",
+            "https://cdn.jsdelivr.net/gh/devanshudara0-cpu/leovonix-extensions@main/domains.json"
+        )
+        for (ep in endpoints) {
+            val ok = runCatching {
+                val res = app.get(ep, headers = defaultHeaders, timeout = 6L)
+                if (res.code !in 200..299) return@runCatching false
+                val json = JSONObject(res.text)
+                val primary = json.optString("bollyflix").trim().trimEnd('/')
+                val extra = json.optJSONObject("mirrors")?.optJSONArray("bollyflix")
+                val list = mutableListOf<String>()
+                if (primary.startsWith("http")) {
+                    mainUrl = primary
+                    list.add(primary)
+                }
+                if (extra != null) {
+                    for (i in 0 until extra.length()) {
+                        val u = extra.optString(i).trim().trimEnd('/')
+                        if (u.startsWith("http") && !list.contains(u)) list.add(u)
+                    }
+                }
+                if (list.isNotEmpty()) {
+                    for (u in mirrors) if (!list.contains(u)) list.add(u)
+                    mirrors.clear()
+                    mirrors.addAll(list)
+                }
+                true
+            }.getOrDefault(false)
+            if (ok) break
+        }
+    }
+
     private suspend fun fetchWithMirrors(path: String): Pair<String, Document>? {
+        syncDomainsOnce()
         val candidates = (listOf(mainUrl) + mirrors).distinct()
         val suffix = path.trimStart('/')
         for (base in candidates) {
@@ -139,9 +179,10 @@ class BollyflixProvider : MainAPI() {
         val t = text.lowercase()
         if (l.startsWith("#") || l.startsWith("javascript:") || t.contains("zip") || t.contains("batch")) return false
         return listOf(
-            "ozolinks", "fxlinks", "gdflix", "fastdl", "hubcloud",
-            "vcloud", "gdshine", "pixeldrain", "driveseed", "workers.dev",
-            "filepress", "streamtape", "dood", "vidhide", ".mp4", ".mkv", ".m3u8"
+            "ozolinks", "fxlinks", "linksmod", "gdflix", "fastdl", "hubcloud",
+            "vcloud", "gdshine", "gdbox", "pixeldrain", "driveseed", "driveleech",
+            "indexserver", "goflix", "gofile", "hubcdn", "hubdrive",
+            "workers.dev", "filepress", "streamtape", "dood", "vidhide", ".mp4", ".mkv", ".m3u8"
         ).any { l.contains(it) }
     }
 
@@ -225,6 +266,7 @@ class BollyflixProvider : MainAPI() {
 
     private suspend fun resolveGDFlix(url: String, referer: String, subtitleCallback: (SubtitleFile) -> Unit, callback: (ExtractorLink) -> Unit): Boolean {
         var found = false
+        val seen = HashSet<String>()
         val res = app.get(url, headers = defaultHeaders, referer = referer, timeout = 12L)
         val doc = res.document
         val effectiveBase = originOf(res.url).ifBlank { originOf(url) }
@@ -234,39 +276,75 @@ class BollyflixProvider : MainAPI() {
         val quality = Regex("""(\d{3,4})[pP]""").find(fileName)?.groupValues?.getOrNull(1)?.toIntOrNull()
             ?: Qualities.Unknown.value
 
-        suspend fun emitDirect(link: String, server: String) {
-            if (link.isBlank() || !link.startsWith("http")) return
+        suspend fun emitDirect(link: String, server: String, linkReferer: String = effectiveBase) {
+            if (link.isBlank() || !link.startsWith("http") || !seen.add(link)) return
             callback(
                 newExtractorLink("$name $server", "$name $server [$label]", link) {
-                    this.referer = effectiveBase
+                    this.referer = linkReferer
                     this.quality = quality
                 }
             )
             found = true
         }
 
-        for (anchor in doc.select("div.text-center a[href]")) {
+        fun looksLikeDirectMedia(u: String): Boolean {
+            val l = u.lowercase()
+            return l.contains(".mkv") || l.contains(".mp4") || l.contains(".m3u8") ||
+                l.contains("indexserver") || l.contains("workers.dev") || l.contains("r2.cloudflarestorage")
+        }
+
+        val anchors = doc.select("div.text-center a[href], div.card-body a[href], a.btn[href]")
+        val candidateUrls = linkedSetOf<String>()
+        for (anchor in anchors) {
             val text = anchor.text().trim()
             val href = anchor.attr("href").trim()
-            if (href.isBlank()) continue
+            if (href.isBlank() || href.startsWith("#") || href.startsWith("javascript:") || text.contains("zip", true)) continue
             val absHref = if (href.startsWith("http")) href else "${effectiveBase.trimEnd('/')}/${href.trimStart('/')}"
+            if (!candidateUrls.add(absHref)) continue
+
             when {
-                text.contains("FSL V2", true) -> emitDirect(absHref, "FSL V2")
-                text.contains("DIRECT DL", true) || text.contains("DIRECT SERVER", true) -> emitDirect(absHref, "Direct")
-                text.contains("CLOUD DOWNLOAD", true) -> emitDirect(absHref, "Cloud R2")
-                text.contains("FAST CLOUD", true) -> runCatching {
-                    val dlink = app.get(absHref, headers = defaultHeaders, referer = res.url, timeout = 10L)
-                        .document.selectFirst("div.card-body a[href]")?.attr("href")?.trim().orEmpty()
-                    emitDirect(dlink, "FastCloud")
+                text.contains("DIRECT SERVER", true) || text.contains("DIRECT DL", true) || absHref.contains("indexserver", true) -> {
+                    emitDirect(absHref, "Direct")
+                }
+                text.contains("FSL", true) -> {
+                    emitDirect(absHref, "FSL")
+                }
+                text.contains("CLOUD DOWNLOAD", true) -> {
+                    emitDirect(absHref, "Cloud R2")
+                }
+                text.contains("FAST CLOUD", true) || absHref.contains("/cflare/", true) -> runCatching {
+                    val cfRes = app.get(absHref, headers = defaultHeaders, referer = res.url, timeout = 10L)
+                    val direct = cfRes.document.select("div.card-body a[href], div.text-center a[href], a[href]")
+                        .map { it.attr("href").trim() }
+                        .firstOrNull { looksLikeDirectMedia(it) || it.contains("drive", true) }
+                        .orEmpty()
+                    if (direct.isNotBlank()) {
+                        emitDirect(direct, "FastCloud", cfRes.url)
+                    } else if (looksLikeDirectMedia(cfRes.url)) {
+                        emitDirect(cfRes.url, "FastCloud", absHref)
+                    }
+                }
+                text.contains("Instant DL", true) || absHref.contains("instadl", true) -> runCatching {
+                    val dlRes = app.get(absHref, headers = defaultHeaders, referer = res.url, timeout = 10L)
+                    if (looksLikeDirectMedia(dlRes.url)) {
+                        emitDirect(dlRes.url, "InstantDL", absHref)
+                    } else {
+                        val inner = dlRes.document.select("div.card-body a[href], a[download], a.btn[href], source[src]")
+                            .map { it.attr("href").ifBlank { it.attr("src") }.trim() }
+                            .firstOrNull { looksLikeDirectMedia(it) }
+                            .orEmpty()
+                        emitDirect(inner, "InstantDL", dlRes.url)
+                    }
                 }
                 absHref.contains("pixeldra", true) -> {
                     val finalUrl = if (absHref.contains("download", true)) absHref
                     else "${originOf(absHref)}/api/file/${absHref.substringAfterLast("/")}?download"
                     emitDirect(finalUrl, "PixelDrain")
                 }
-                text.contains("GoFile", true) -> runCatching {
-                    val anchors = app.get(absHref, headers = defaultHeaders, timeout = 10L).document.select(".row .row a[href]")
-                    for (a in anchors) {
+                text.contains("GoFile", true) || absHref.contains("goflix", true) -> runCatching {
+                    val gfDoc = app.get(absHref, headers = defaultHeaders, referer = res.url, timeout = 10L).document
+                    val anchorsGf = gfDoc.select(".row .row a[href], a[href*='gofile.io']")
+                    for (a in anchorsGf) {
                         val gf = a.attr("href").trim()
                         if (gf.contains("gofile", true) && loadExtractor(gf, absHref, subtitleCallback, callback)) found = true
                     }
@@ -302,9 +380,9 @@ class BollyflixProvider : MainAPI() {
         }
 
         var found = false
-        for (raw in urls.filter { it.isNotBlank() }.distinct().take(10)) {
+        for (raw in urls.filter { it.isNotBlank() }.distinct().take(15)) {
             val l = raw.lowercase()
-            if (l.endsWith(".mp4") || l.endsWith(".mkv") || l.contains(".m3u8")) {
+            if (l.endsWith(".mp4") || l.endsWith(".mkv") || l.contains(".m3u8") || l.contains("indexserver")) {
                 callback(
                     newExtractorLink(name, name, raw) {
                         this.referer = referer
@@ -334,7 +412,7 @@ class BollyflixProvider : MainAPI() {
                         .map { it.attr("href").trim() }
                         .filter { isCandidateHost(it) && !it.lowercase().contains("ozolinks.") && !it.lowercase().contains("fxlinks.") && !it.lowercase().contains("linksmod.") }
                         .distinct()
-                        .take(5)
+                        .take(6)
                     for (sub in nested) {
                         val subLow = sub.lowercase()
                         if (subLow.contains("gdflix") || subLow.contains("gdlink") || subLow.contains("gdshine")) {

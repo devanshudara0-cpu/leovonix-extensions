@@ -30,7 +30,7 @@ PROVIDER_SPECS = [
         "internalName": "Bollyflix",
         "displayName": "LEOVONIX Bollyflix Server",
         "pluginClassName": "com.leovonix.bollyflix.BollyflixPlugin",
-        "version": 302,
+        "version": 303,
         "description": "Bollywood, Hollywood & South Hindi Dubbed Movies and Series",
         "language": "hi",
         "tvTypes": ["Movie", "TvSeries", "Anime"],
@@ -52,6 +52,7 @@ PROVIDER_SPECS = [
 
 # Dead, permanently shut down, SSL-expired, or Cloudflare-403-locked upstream sites
 DISABLED_PLUGINS = {
+    "StreamFlixProvider",
     "YugenAnime",
     "Kissasian",
     "Moviehab",
@@ -266,7 +267,6 @@ def regenerate_plugins_json():
             "IStreamFlare.cs3": ("IStreamFlare", "LEOVONIX IStreamFlare Server", "Multi-OTT Movies, Web Series, Anime & Hindi Dubbed Streams", "hi", ["Movie", "TvSeries", "Anime", "AsianDrama"]),
             "Animesalt.cs3": ("Animesalt", "LEOVONIX AnimeSalt Server", "Hindi Dubbed & Subbed Anime, Movies & Cartoons", "hi", ["Anime", "AnimeMovie", "Cartoon"]),
             "IndStream.cs3": ("IndStream", "LEOVONIX IndStream Server", "Indian OTT Movies, Web Series & Live Channels", "hi", ["Movie", "TvSeries", "Live"]),
-            "StreamFlixProvider.cs3": ("StreamFlixProvider", "LEOVONIX StreamFlix Server", "Fast Direct JSON OTT Movies, Web Series & Anime", "hi", ["Movie", "TvSeries", "Anime"]),
             "PikashowProvider.cs3": ("PikashowProvider", "LEOVONIX Pikashow Server", "Bollywood, Hollywood & Web Series Streaming", "hi", ["Movie", "TvSeries"]),
             "CineVoodProvider.cs3": ("CineVoodProvider", "LEOVONIX CineVood Server", "Dual Audio Bollywood, South Indian & Hollywood Movies", "hi", ["Movie", "TvSeries"]),
             "DesiSerialsProvider.cs3": ("DesiSerialsProvider", "LEOVONIX DesiSerials Server", "Indian TV Serials, Reality Shows & Daily Episodes", "hi", ["TvSeries"]),
