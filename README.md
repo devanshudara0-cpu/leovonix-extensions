@@ -1,110 +1,55 @@
-# leovonix-extensions
+# LEOVONIX Official Extensions
 
-Official High-Speed Provider Extensions for LEOVONIX OTT App
+Verified, auto-pruned streaming provider repository for the **LEOVONIX** Android and Android TV application.
 
-## Available Extensions
+## Active Extensions (27 Providers)
 
-### Bollywood & Hindi
-- **LEOVONIX Bollyflix Server** - Bollywood, Hollywood & South Movies/Series
-- **LEOVONIX HDhub4u Server** - High Speed 4K & HD HDhub4u Server
-- **LEOVONIX Hindmoviez Server** - Watch Movies & TvSeries (Multi-Lang)
-- **LEOVONIX MoviesDrive Server** - High Quality Movies and TV Shows
-- **LEOVONIX Moviesmod Server** - Includes TopMovies
-- **LEOVONIX Movies4u Server** - Movies4u
-- **LEOVONIX MultiMovies Server** - Indian Multi-language HD Provider
-- **LEOVONIX UHDmovies Server** - Indian Multi-language 4K Provider
-- **LEOVONIX VegaMovies Server** - 4K/1080p Dual Audio Movies & Series - Fast Server
-- **LEOVONIX Zinkmovies Server** - High Speed 4K & HD Zinkmovies Server
-- **LEOVONIX 4KHDHub Server** - 4K HD Hub Server
-- **LEOVONIX HDmovie2 Server** - HDmovie2 Server
-- **LEOVONIX Desicinemas Server** - Desicinemas Server
-- **LEOVONIX DudeFilms Server** - DudeFilms Server
-- **LEOVONIX Moviesmod Server** - Includes TopMovies
-- **LEOVONIX Cinefreak Server** - Cinefreak Server
-- **LEOVONIX Zinkmovies Server** - High Speed 4K & HD Zinkmovies Server
+### Movies & Web Series
+- **LEOVONIX CineStream Server** — Multi-source 4K Movies, Series & Anime
+- **LEOVONIX Bollyflix Server** — Bollywood, Hollywood & Hindi Dubbed Cinema
+- **HDhub4u** — High-Speed 4K & HD Streams
+- **Hindmoviez** — Multi-Language Movies & TV Series
+- **MoviesDrive** — High-Quality Movies & Web Series
+- **LEOVONIX Moviesmod Server** — MoviesMod & TopMovies
+- **Movies4u** — Dual Audio & HD Releases
+- **LEOVONIX MultiMovies Server** — Indian Multi-Language HD Provider
+- **LEOVONIX UHDmovies Server** — High-Bitrate 4K Provider
+- **LEOVONIX Zinkmovies Server** — Fast Dual-Audio Streaming
+- **LEOVONIX FourKHDHub Server** — 4K HDR & UHD Movies
+- **LEOVONIX HD Movies Server** — Fast Direct Streams
+- **LEOVONIX DudeFilms Server** — Multi-Language Movies & Series
+- **VegaMovies** — Dual-Audio Movies & Series (Rogmovies, GokuHD)
+- **LEOVONIX IndStream Server** — Indian OTT Movies, Series & Live Channels
+- **LEOVONIX StreamFlix Server** — Fast Direct JSON OTT Streams
+- **LEOVONIX StreamPlay Server** — Multi-Provider 4K Streams
 
-### Global
-- **LEOVONIX Goojara Server** - Movies & TV Series - Hollywood, Bollywood, Anime
-- **LEOVONIX Cinemacity Server** - Movies & TV Shows - Multi-Language, HD Quality
-- **LEOVONIX StreamPlay Server** - Multi-Source Streaming - Movies & Series
-- **LEOVONIX AllMovieLand Server** - Movies & TV Series - Hollywood, Bollywood, Dubbed
-- **LEOVONIX ShowBox Server** - ShowBox Server
-- **LEOVONIX SoraStream Server** - SoraStream Server
-- **LEOVONIX Superstream Server** - Superstream Server
-- **LEOVONIX StremioX Server** - StremioX Server
-- **LEOVONIX StremioAddon Server** - StremioAddon Server
-- **LEOVONIX Piratexplay Server** - Piratexplay Server
-- **LEOVONIX RingZ Server** - RingZ Server
-- **LEOVONIX YugenAnime Server** - YugenAnime Server
-- **LEOVONIX Kickassanime Server** - Kickassanime Server
-- **LEOVONIX Kisskh Server** - Kisskh Server
-- **LEOVONIX Kissasian Server** - Kissasian Server
-- **LEOVONIX MovieBox Server** - MovieBox Server
-- **LEOVONIX Idlix Server** - Idlix Server
-- **LEOVONIX LayarKaca Server** - LayarKaca Server
+### Anime & Animation
+- **LEOVONIX HiAnime Server** — HD & Sub/Dub Anime
+- **LEOVONIX AnimeSalt Server** — Hindi Dubbed & Subbed Anime
+- **LEOVONIX Animedubhindi Server** — Multi-Language Anime
+- **LEOVONIX AniKoto Server** — Fast Anime Streaming
+- **LEOVONIX ToonHub Server** — Multi-Language Animated Series
+- **LEOVONIX Toonstream Server** — Classic & Modern Animation
 
-### Anime
-- **LEOVONIX HiAnime Server** - HiAnime Server
-- **LEOVONIX AnimePahe Server** - AnimePahe Server
-- **LEOVONIX AnimeDekho Server** - AnimeDekho Server
-- **LEOVONIX Animedubhindi Server** - Animedubhindi Server
-- **LEOVONIX AniVortex Server** - AniVortex Server
-- **LEOVONIX Anichi Server** - Anichi Server
-- **LEOVONIX Anikage Server** - Anikage Server
-- **LEOVONIX Anikoto Server** - Anikoto Server
-- **LEOVONIX Anilight Server** - Anilight Server
+### Live Sports, Video & Advanced
+- **LEOVONIX PublicSportsIPTV Server** — Live Sports Streams
+- **LEOVONIX YouTube Server** — Trailers, Music Videos & Live Channels
+- **LEOVONIX StremioX Server** — Stremio Catalog & Stream Addon Bridge
+- **LEOVONIX TorraStream Server** — Multi-API 4K Torrent Streaming
 
-### Cartoons & Kids
-- **LEOVONIX Kartoons Server** - Kartoons Server
-- **LEOVONIX ToonHub Server** - ToonHub Server
-- **LEOVONIX ToonTales Server** - ToonTales Server
-- **LEOVONIX Toonstream Server** - Toonstream Server
-- **LEOVONIX Topcartoons Server** - Topcartoons Server
+## Setup Inside LEOVONIX App
+1. Open the **LEOVONIX** app.
+2. Navigate to **More (≡) ➔ Settings ➔ LEOVONIX Hub**.
+3. Toggle or install the extensions you want to enable for search and Home feeds.
 
-### Live TV & Sports
-- **LEOVONIX IPTVPlayer Server** - IPTVPlayer Server
-- **LEOVONIX PublicSportsIPTV Server** - PublicSportsIPTV Server
-- **LEOVONIX QuickIPTV Server** - QuickIPTV Server
-- **LEOVONIX TimefourTv Server** - TimefourTv Server
-- **LEOVONIX Tvtwofourseven Server** - Tvtwofourseven Server
-
-### Torrent & 4K
-- **LEOVONIX TorraStream Server** - Torrent Streaming - 4K Movies, Direct Play
-- **LEOVONIX YTS Server** - YIFY Movies - Small Size, High Quality Torrents
-- **LEOVONIX XDMovies Server** - XDMovies Server
-- **LEOVONIX XonProvider Server** - XonProvider Server
-- **LEOVONIX ZDKSerials Server** - ZDKSerials Server
-
-### Specialized
-- **LEOVONIX CineStream Server** - Multi-source metadata provider (Cinemeta, Kitsu, TMDB)
-- **LEOVONIX Cinefreak Server** - Cinefreak Server
-- **LEOVONIX DoraBash Server** - DoraBash Server
-- **LEOVONIX FilmPalast Server** - FilmPalast Server
-- **LEOVONIX Fivemovierulz Server** - Fivemovierulz Server
-- **LEOVONIX Kinoger Server** - Kinoger Server
-- **LEOVONIX Loklok Server** - Loklok Server
-- **LEOVONIX MassTamilan Server** - MassTamilan Server
-- **LEOVONIX Moflix Server** - Moflix Server
-- **LEOVONIX Moviehab Server** - Moviehab Server
-- **LEOVONIX Movierulzhd Server** - Movierulzhd Server
-- **LEOVONIX Topdocumentaryfilms Server** - Topdocumentaryfilms Server
-- **LEOVONIX Yomovies Server** - Yomovies Server
-
-## Installation
-
-1. Open LEOVONIX app
-2. Go to Settings > Extensions
-3. Browse available extensions
-4. Tap to install
-
-## Repository
-
-- **GitHub**: https://github.com/devanshudara0-cpu/leovonix-extensions
-- **Raw plugins.json**: https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/plugins.json
-- **Repo manifest**: https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/repo.json
+## Manifests & Links
+- **Official Website:** https://leovonix.vercel.app
+- **Main App Repository:** https://github.com/devanshudara0-cpu/LEOVONIX-Next
+- **Repo Manifest (`repo.json`):** `https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/repo.json`
+- **Plugin Index (`plugins.json`):** `https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/plugins.json`
+- **Telegram:** https://t.me/LEOVONIX
+- **Instagram:** https://www.instagram.com/leovonix_?bqrl=ZnRwZnAzb3gxaDJm
 
 ## License
-
-GNU General Public License v3.0 - See [LICENSE](LICENSE) for details.
-
-Copyright (C) 2026 Devanshu (@Dara_OG) / LEOVONIX
+GNU General Public License v3.0 — see [LICENSE](LICENSE) for details.
+Copyright (C) 2026 Devanshu (`@Dara_OG`) / LEOVONIX

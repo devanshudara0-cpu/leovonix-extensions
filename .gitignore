@@ -1,5 +1,17 @@
-
-# local build tools (auto-downloaded by repair_dex.py)
+.gradle/
+.kotlin/
+.idea/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+.cxx/
+.DS_Store
+.build-tools/
+.build-out/
 scripts/tools/
 __pycache__/
 *.pyc
