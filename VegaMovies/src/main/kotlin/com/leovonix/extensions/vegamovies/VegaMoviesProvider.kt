@@ -14,7 +14,7 @@ import org.json.JSONObject
 import java.net.URI
 
 open class VegaMoviesProvider : MainAPI() {
-    override var mainUrl = "https://vegamovies.mq"
+    override var mainUrl = "https://vegamoviez.cv"
     override var name = "VegaMovies"
     override val hasMainPage = true
     override var lang = "hi"
@@ -30,24 +30,29 @@ open class VegaMoviesProvider : MainAPI() {
 
     init {
         runBlocking {
-            basemainUrl?.let {
-                mainUrl = it
-            }
+            fetchDomain()?.let { mainUrl = it }
         }
     }
 
     companion object {
-        val basemainUrl: String? by lazy {
-            runBlocking {
+        @Volatile
+        private var cachedUrl: String? = null
+
+        private fun fetchDomain(): String? = cachedUrl ?: runBlocking {
+            for (endpoint in listOf(
+                "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json",
+                "https://cdn.jsdelivr.net/gh/devanshudara0-cpu/leovonix-extensions@main/domains.json"
+            )) {
                 try {
-                    val response = app.get("https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json")
-                    val json = response.text
-                    val jsonObject = JSONObject(json)
-                    jsonObject.optString("vegamovies")
-                } catch (e: Exception) {
-                    null
-                }
+                    val jsonObject = JSONObject(app.get(endpoint).text)
+                    val url = jsonObject.optString("vegamovies").trim()
+                    if (url.startsWith("http")) {
+                        cachedUrl = url
+                        return@runBlocking url
+                    }
+                } catch (_: Exception) { }
             }
+            null
         }
     }
 

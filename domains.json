@@ -2,24 +2,27 @@
   "4khdhub": "https://4khdhub.one",
   "hdhub4u": "https://new17.hdhub4u.cl",
   "HDHUB4u": "https://new17.hdhub4u.cl",
-  "uhdmovies": "https://uhdmovies.ceo",
-  "UHDMovies": "https://uhdmovies.ceo",
+  "uhdmovies": "https://uhdmovies.mov",
+  "UHDMovies": "https://uhdmovies.mov",
   "hdmovie2": "https://hdmovie2a.world",
   "hindmoviez": "https://v5.hindmovie.im",
   "moviesdrive": "https://new6.moviesdrive.cyou",
   "bollyflix": "https://new1.bollyflix.tours",
   "moviesmod": "https://moviesmod.free",
-  "topMovies": "https://moviesleech.help",
+  "topmovies": "https://moviesmod.free",
+  "topMovies": "https://moviesmod.free",
   "vegamovies": "https://vegamoviez.cv",
   "multimovies": "https://m1.multimovies.bar",
   "MultiMovies": "https://m1.multimovies.bar",
-  "rogmovies": "https://rogmovies.beauty",
-  "movies4u": "https://movies4u.fly",
+  "rogmovies": "https://vegamoviez.cv",
+  "movies4u": "https://movies4u.foo",
   "zinkmovies": "https://new2.zinkmovies.casa",
   "5movierulz": "https://www.5movierulz.training",
   "movierulzhd": "https://123movies9.run",
   "banglaplex": "https://banglaplex.lat",
   "toonstream": "https://toonstream.us",
+  "toonhub": "https://toonhub4u.co",
+  "animedubhindi": "https://animedubhindi.in",
   "filmycab": "https://filmycab.diy",
   "tellyhd": "https://tellyhd.im",
   "filmyfiy": "https://filmnox.com",
@@ -43,14 +46,15 @@
   "aninami": "https://www.aninami.site",
   "reanime": "https://reanime.cz",
   "miruro": "https://miruro.to",
-  "vcloud": "https://vcloud.fit",
+  "vcloud": "https://vcloud.lol",
   "gdflix": "https://new11.gdflix.io",
   "driveseed": "https://driveseed.org",
-  "driveleech": "https://driveseed.org",
+  "driveleech": "https://driveleech.net",
   "gokuhd": "https://gokuhd.my",
   "mirrors": {
     "4khdhub": [
-      "https://4khdhub.one"
+      "https://4khdhub.one",
+      "https://4khdhub.dad"
     ],
     "hdhub4u": [
       "https://new17.hdhub4u.cl",
@@ -58,14 +62,11 @@
       "https://hdhub4u.hot"
     ],
     "uhdmovies": [
-      "https://uhdmovies.ceo",
       "https://uhdmovies.mov"
     ],
     "hdmovie2": [
       "https://hdmovie2a.world",
-      "https://hdmovie2a.asia",
-      "https://hmovie2a.beer",
-      "https://hdmovie2.training"
+      "https://hdmovie2a.asia"
     ],
     "hindmoviez": [
       "https://v5.hindmovie.im"
@@ -73,15 +74,15 @@
     "moviesdrive": [
       "https://new6.moviesdrive.cyou",
       "https://new5.moviesdrive.cyou",
-      "https://moviesdrives.bid",
-      "https://moviedrive.org",
-      "https://moviesdrives.cfd"
+      "https://moviesdrives.bid"
     ],
     "bollyflix": [
-      "https://new1.bollyflix.tours",
-      "https://bollyflix.to"
+      "https://new1.bollyflix.tours"
     ],
     "moviesmod": [
+      "https://moviesmod.free"
+    ],
+    "topmovies": [
       "https://moviesmod.free"
     ],
     "vegamovies": [
@@ -94,10 +95,9 @@
       "https://m1.multimovies.courses"
     ],
     "rogmovies": [
-      "https://rogmovies.beauty"
+      "https://vegamoviez.cv"
     ],
     "movies4u": [
-      "https://movies4u.fly",
       "https://movies4u.foo"
     ],
     "zinkmovies": [
@@ -113,11 +113,26 @@
     "toonstream": [
       "https://toonstream.us"
     ],
+    "toonhub": [
+      "https://toonhub4u.co",
+      "https://toonhub4u.net"
+    ],
+    "animedubhindi": [
+      "https://animedubhindi.in"
+    ],
     "cinefreak": [
       "https://cinefreak.ch"
     ],
     "dudefilms": [
       "https://dudefilms.tours"
+    ],
+    "driveseed": [
+      "https://driveseed.org",
+      "https://driveleech.net"
+    ],
+    "driveleech": [
+      "https://driveleech.net",
+      "https://driveseed.org"
     ]
   }
 }

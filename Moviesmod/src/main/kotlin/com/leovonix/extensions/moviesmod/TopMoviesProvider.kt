@@ -8,7 +8,7 @@ import kotlinx.coroutines.runBlocking
 import org.json.JSONObject
 
 class TopmoviesProvider : MoviesmodProvider() { // all providers must be an instance of MainAPI
-    override var mainUrl = "https://topmovies.pet"
+    override var mainUrl = "https://moviesmod.free"
     override var name = "TopMovies"
     override val hasMainPage = true
     override var lang = "hi"
@@ -20,24 +20,29 @@ class TopmoviesProvider : MoviesmodProvider() { // all providers must be an inst
 
     init {
         runBlocking {
-            basemainUrl?.let {
-                mainUrl = it
-            }
+            fetchDomain()?.let { mainUrl = it }
         }
     }
 
     companion object {
-        val basemainUrl: String? by lazy {
-            runBlocking {
+        @Volatile
+        private var cachedUrl: String? = null
+
+        private fun fetchDomain(): String? = cachedUrl ?: runBlocking {
+            for (endpoint in listOf(
+                "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json",
+                "https://cdn.jsdelivr.net/gh/devanshudara0-cpu/leovonix-extensions@main/domains.json"
+            )) {
                 try {
-                    val response = app.get("https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json")
-                    val json = response.text
-                    val jsonObject = JSONObject(json)
-                    jsonObject.optString("topmovies")
-                } catch (e: Exception) {
-                    null
-                }
+                    val jsonObject = JSONObject(app.get(endpoint).text)
+                    val url = jsonObject.optString("topmovies").ifBlank { jsonObject.optString("topMovies") }.trim()
+                    if (url.startsWith("http")) {
+                        cachedUrl = url
+                        return@runBlocking url
+                    }
+                } catch (_: Exception) { }
             }
+            null
         }
     }
 

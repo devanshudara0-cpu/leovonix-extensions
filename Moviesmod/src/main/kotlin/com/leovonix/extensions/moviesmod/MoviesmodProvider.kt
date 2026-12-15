@@ -18,7 +18,7 @@ import java.util.concurrent.ConcurrentHashMap
 import com.leovonix.api.Log
 
 open class MoviesmodProvider : MainAPI() {
-    override var mainUrl = "https://moviesleech.rest"
+    override var mainUrl = "https://moviesmod.free"
     override var name = "Moviesmod"
     override val hasMainPage = true
     override var lang = "en"
@@ -34,24 +34,29 @@ open class MoviesmodProvider : MainAPI() {
 
     init {
         runBlocking {
-            basemainUrl?.let {
-                mainUrl = it
-            }
+            fetchDomain()?.let { mainUrl = it }
         }
     }
 
     companion object {
-        val basemainUrl: String? by lazy {
-            runBlocking {
+        @Volatile
+        private var cachedUrl: String? = null
+
+        private fun fetchDomain(): String? = cachedUrl ?: runBlocking {
+            for (endpoint in listOf(
+                "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json",
+                "https://cdn.jsdelivr.net/gh/devanshudara0-cpu/leovonix-extensions@main/domains.json"
+            )) {
                 try {
-                    val response = app.get("https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/main/domains.json")
-                    val json = response.text
-                    val jsonObject = JSONObject(json)
-                    jsonObject.optString("moviesmod")
-                } catch (e: Exception) {
-                    null
-                }
+                    val jsonObject = JSONObject(app.get(endpoint).text)
+                    val url = jsonObject.optString("moviesmod").trim()
+                    if (url.startsWith("http")) {
+                        cachedUrl = url
+                        return@runBlocking url
+                    }
+                } catch (_: Exception) { }
             }
+            null
         }
     }
 
