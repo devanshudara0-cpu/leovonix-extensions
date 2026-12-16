@@ -32,7 +32,19 @@ LEGACY_MARKERS = (
     b"$stable",
     b"/sdcard/Cloudstream3",
     b"toonhub4u.co",
+    b"yogesh-hacker",
+    b"github.com/phisher98",
 )
+
+SETTINGS_CREDITS_REPLACEMENTS = [
+    ('"phisher98"', '"LEOVONIX Core"'),
+    ('"For multi-source plugin inspiration"', '"Multi-source catalog engine"'),
+    ('"github.com/phisher98"', '"t.me/LEOVONIX"'),
+    ('"yogesh-hacker"', '"LEOVONIX Official"'),
+    ('"For providing reference"', '"Official updates & support"'),
+    ('"github.com/yogesh-hacker"', '"leovonix.vercel.app"'),
+    ('"GitHub"', '"Open"'),
+]
 
 REPLACEMENTS = [
     ("Lcom/lagradost/cloudstream3/CloudStreamApp", "Lcom/leovonix/core/LeoApp"),
@@ -103,6 +115,7 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
             if f.startswith("classes") and f.endswith(".dex")
         )
         file_modified = False
+        credits_updated = False
         for dex_name in dex_files:
             dex_path = os.path.join(extract_dir, dex_name)
             with open(dex_path, "rb") as fp:
@@ -128,6 +141,12 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
                     out = src
                     for old, new in REPLACEMENTS:
                         out = out.replace(old, new)
+                    if fname == "SettingsDialog.smali" or fname.startswith("SettingsDialog$"):
+                        before_credits = out
+                        for old, new in SETTINGS_CREDITS_REPLACEMENTS:
+                            out = out.replace(old, new)
+                        if out != before_credits:
+                            credits_updated = True
                     if fname == "DonationManager.smali":
                         out = DONATION_CHECK_RE.sub(DONATION_STUB, out)
                     out = STABLE_SGET_RE.sub(r"    const \1, 0x8", out)
@@ -149,6 +168,16 @@ def remap_cs3(cs3_path: str, baksmali_jar: str, smali_jar: str) -> bool:
 
         if not file_modified:
             return False
+
+        if credits_updated:
+            import json as _json
+            mpath = os.path.join(extract_dir, "manifest.json")
+            if os.path.exists(mpath):
+                with open(mpath, "r", encoding="utf-8") as mf:
+                    mdata = _json.load(mf)
+                mdata["version"] = int(mdata.get("version", 487)) + 1
+                with open(mpath, "w", encoding="utf-8") as mf:
+                    _json.dump(mdata, mf, indent=2)
 
         repacked = os.path.join(tmp_dir, "out.cs3")
         with zipfile.ZipFile(repacked, "w", compression=zipfile.ZIP_DEFLATED) as zout:
