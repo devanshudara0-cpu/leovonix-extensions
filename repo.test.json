@@ -1,0 +1,8 @@
+{
+  "name": "[TEST] LVX5 Private",
+  "description": "Isolated 5-scraper test catalog (never used by live users)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/test-scrapers/plugins.test.json"
+  ]
+}

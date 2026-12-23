@@ -1,0 +1,117 @@
+[
+  {
+    "name": "[TEST] FourKHDHub",
+    "internalName": "LVX5TestFourKHDHub",
+    "version": 4,
+    "apiVersion": 1,
+    "status": 1,
+    "pluginClassName": "lab.lvx.fourkhdhub.LabPlugin",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/test-scrapers/builds/LVX5TestFourKHDHub.cs3",
+    "authors": [
+      "LEOVONIX Private Lab"
+    ],
+    "fileSize": 75769,
+    "sha256": "09db1fb3dee74b612d40791c3b0cd6690381e2276a61d83e7f67be4239372820",
+    "fileHash": "sha256-09db1fb3dee74b612d40791c3b0cd6690381e2276a61d83e7f67be4239372820",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": null,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions/tree/test-scrapers",
+    "description": "[TEST] FourKHDHub \u2022 isolated test catalog"
+  },
+  {
+    "name": "[TEST] Bollyflix",
+    "internalName": "LVX5TestBollyflix",
+    "version": 2,
+    "apiVersion": 1,
+    "status": 1,
+    "pluginClassName": "lab.lvx.bollyflix.LabPlugin",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/test-scrapers/builds/LVX5TestBollyflix.cs3",
+    "authors": [
+      "LEOVONIX Private Lab"
+    ],
+    "fileSize": 74117,
+    "sha256": "5d36aed9d7b23ccc23a263157bbb260d4dfbc12c26264eb4c48e034133bfa635",
+    "fileHash": "sha256-5d36aed9d7b23ccc23a263157bbb260d4dfbc12c26264eb4c48e034133bfa635",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": null,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions/tree/test-scrapers",
+    "description": "[TEST] Bollyflix \u2022 isolated test catalog"
+  },
+  {
+    "name": "[TEST] MoviesDrive",
+    "internalName": "LVX5TestMoviesDrive",
+    "version": 2,
+    "apiVersion": 1,
+    "status": 1,
+    "pluginClassName": "lab.lvx.moviesdrive.LabPlugin",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/test-scrapers/builds/LVX5TestMoviesDrive.cs3",
+    "authors": [
+      "LEOVONIX Private Lab"
+    ],
+    "fileSize": 74008,
+    "sha256": "4eec4e607a4861a3e0c39ff258c3d22c8b0b982bcec6c2aff08d88f63ee728eb",
+    "fileHash": "sha256-4eec4e607a4861a3e0c39ff258c3d22c8b0b982bcec6c2aff08d88f63ee728eb",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": null,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions/tree/test-scrapers",
+    "description": "[TEST] MoviesDrive \u2022 isolated test catalog"
+  },
+  {
+    "name": "[TEST] VegaMovies",
+    "internalName": "LVX5TestVegaMovies",
+    "version": 2,
+    "apiVersion": 1,
+    "status": 1,
+    "pluginClassName": "lab.lvx.vegamovies.LabPlugin",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/test-scrapers/builds/LVX5TestVegaMovies.cs3",
+    "authors": [
+      "LEOVONIX Private Lab"
+    ],
+    "fileSize": 74037,
+    "sha256": "1b7188803f3ecb5a82de509a25a9d8f027c14fb560e1b906c84f18fe9e142119",
+    "fileHash": "sha256-1b7188803f3ecb5a82de509a25a9d8f027c14fb560e1b906c84f18fe9e142119",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": null,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions/tree/test-scrapers",
+    "description": "[TEST] VegaMovies \u2022 isolated test catalog"
+  },
+  {
+    "name": "[TEST] HDhub4u",
+    "internalName": "LVX5TestHDhub4u",
+    "version": 3,
+    "apiVersion": 1,
+    "status": 1,
+    "pluginClassName": "lab.lvx.hdhub4u.LabPlugin",
+    "url": "https://raw.githubusercontent.com/devanshudara0-cpu/leovonix-extensions/test-scrapers/builds/LVX5TestHDhub4u.cs3",
+    "authors": [
+      "LEOVONIX Private Lab"
+    ],
+    "fileSize": 75866,
+    "sha256": "aeaad9f9d34d6c819e29cbbb33b61bd8961e7922559a2994747d4f4eac696e94",
+    "fileHash": "sha256-aeaad9f9d34d6c819e29cbbb33b61bd8961e7922559a2994747d4f4eac696e94",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": null,
+    "repositoryUrl": "https://github.com/devanshudara0-cpu/leovonix-extensions/tree/test-scrapers",
+    "description": "[TEST] HDhub4u \u2022 isolated test catalog"
+  }
+]
